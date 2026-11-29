@@ -64,9 +64,9 @@ type ActivityItem struct {
 	// Runs are the game's non-planned playthroughs, the targets a card's
 	// "add as session" choice can point at.
 	Runs []model.Playthrough
-	// Extend are logged sessions the uncovered activity borders — one ending
-	// the day before First, or starting the day after Last — which a card can
-	// stretch to cover it instead of logging a separate one-day span.
+	// Extend are logged sessions near the uncovered activity — one ending up
+	// to a week before First, or starting up to a week after Last — which a
+	// card can stretch to cover it instead of logging a separate span.
 	Extend []SessionExtension
 	Guess  ActivityGuess
 }
@@ -281,7 +281,7 @@ func FindUnloggedActivity(archiveDir string, games []model.GameSummary, opts Act
 
 // guessActivity picks the card's pre-filled answer. In order:
 //
-//   - activity bordering a logged session (see borderingSessions): that
+//   - activity within a week of a logged session (see borderingSessions): that
 //     session, extended to cover it;
 //   - a one-shot game (endless/software) with a run of that kind:
 //     a session on it, spanning the uncovered activity — the run's sessions
@@ -298,8 +298,8 @@ func FindUnloggedActivity(archiveDir string, games []model.GameSummary, opts Act
 func guessActivity(it ActivityItem, staleCutoff string) ActivityGuess {
 	g := ActivityGuess{Target: -1, Started: it.First}
 	if len(it.Extend) > 0 {
-		// Play the day after (or before) a logged session is that session
-		// carrying on, not a run of its own.
+		// Play within a week of a logged session is that session carrying
+		// on, not a run of its own.
 		g.Extend, g.Finished = true, it.Last
 		return g
 	}
@@ -340,13 +340,21 @@ func guessActivity(it ActivityItem, staleCutoff string) ActivityGuess {
 	return g
 }
 
-// borderingSessions finds the closed, fully dated sessions the uncovered
-// activity touches end to end: one finishing the day before it.First, or
-// starting the day after it.Last. One whose extended range would run into
-// another logged span isn't offered — that stretch is someone else's run.
-// Sessions extended forward come first.
+// extendWindow is how far, in days, a closed session may sit from the
+// uncovered activity and still be offered as the session it carries on.
+const extendWindow = 7
+
+// borderingSessions finds the closed, fully dated sessions near the uncovered
+// activity: one finishing within extendWindow days before it.First, or
+// starting within extendWindow days after it.Last. One whose extended range
+// would run into another logged span isn't offered — that stretch is someone
+// else's run. Sessions extended forward come first, nearest first within each.
 func borderingSessions(it ActivityItem, spans spanList) []SessionExtension {
-	before, after := shiftDay(it.First, -1), shiftDay(it.Last, 1)
+	earliest, before := shiftDay(it.First, -extendWindow), shiftDay(it.First, -1)
+	after, latest := shiftDay(it.Last, 1), shiftDay(it.Last, extendWindow)
+	if before == "" || after == "" {
+		return nil
+	}
 	var fwd, back []SessionExtension
 	for _, r := range it.Runs {
 		for _, s := range r.Sessions {
@@ -354,23 +362,24 @@ func borderingSessions(it ActivityItem, spans spanList) []SessionExtension {
 				continue
 			}
 			x := SessionExtension{Run: r.Index, Session: s.Index, Started: s.Started, Finished: s.Finished}
-			switch {
-			case s.Finished == before:
-			case s.Started == after:
-			default:
+			isFwd := s.Finished >= earliest && s.Finished <= before
+			isBack := s.Started >= after && s.Started <= latest
+			if !isFwd && !isBack {
 				continue
 			}
 			start, end := x.Extended(it.First, it.Last)
 			if spans.overlapsOther(start, end, x) {
 				continue
 			}
-			if s.Finished == before {
+			if isFwd {
 				fwd = append(fwd, x)
 			} else {
 				back = append(back, x)
 			}
 		}
 	}
+	sort.SliceStable(fwd, func(i, j int) bool { return fwd[i].Finished > fwd[j].Finished })
+	sort.SliceStable(back, func(i, j int) bool { return back[i].Started < back[j].Started })
 	return append(fwd, back...)
 }
 

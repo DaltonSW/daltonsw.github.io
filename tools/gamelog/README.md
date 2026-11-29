@@ -525,8 +525,8 @@ leaving out empty sections:
   suggest panel's rules (`loggedSpans`/`coverageOf` in `coverage.go`): sessions, or a playthrough's
   own range; an open run covers everything until the next logged span; planned entries cover
   nothing. Each card carries one pre-filled form — **log as** a new playthrough, a new session on an
-  existing run, or an extension of a closed session the activity borders (one ending the day before
-  it starts, or starting the day after it ends, offered only when the stretched session wouldn't run
+  existing run, or an extension of a closed session the activity borders (one ending up to a week
+  before it starts, or starting up to a week after it ends, offered only when the stretched session wouldn't run
   into another logged span; extending is a union, so it never shrinks or reopens the session) —
   started/finished/beaten/status/notes — whose guess is, in order: extending a bordering session;
   a session on a one-shot game's run; a `finished` run ending on the last activity day when there's an uncovered award (with

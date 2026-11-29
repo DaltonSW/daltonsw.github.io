@@ -328,7 +328,7 @@ func TestActivityDay(t *testing.T) {
 	}
 }
 
-// Activity the day after (or before) a closed session is offered as that
+// Activity within a week after (or before) a closed session is offered as that
 // session extended, and pre-selected — unless stretching it would run into
 // another logged span.
 func TestFindUnloggedActivity_BorderingSession(t *testing.T) {
@@ -341,10 +341,13 @@ func TestFindUnloggedActivity_BorderingSession(t *testing.T) {
 		"playthroughs:\n  - status: paused\n    sessions:\n      - started: \"2026-11-10\"\n        finished: \"2026-11-14\"\n")
 	f.record("steam", "31", nil, "2026-11-09")
 
-	// A day's gap: not bordering, so the usual guess.
+	// A week's gap still borders; eight days doesn't.
+	f.game("week", "playing", []string{"steam_appid: 34"},
+		"playthroughs:\n  - status: paused\n    sessions:\n      - started: \"2026-11-10\"\n        finished: \"2026-11-14\"\n")
+	f.record("steam", "34", nil, "2026-11-21")
 	f.game("gap", "playing", []string{"steam_appid: 32"},
 		"playthroughs:\n  - status: paused\n    sessions:\n      - started: \"2026-11-10\"\n        finished: \"2026-11-14\"\n")
-	f.record("steam", "32", nil, "2026-11-16")
+	f.record("steam", "32", nil, "2026-11-22")
 
 	// Borders run #1, but the activity reaches past run #2's session.
 	f.game("blocked", "playing", []string{"steam_appid: 33"},
@@ -368,7 +371,10 @@ func TestFindUnloggedActivity_BorderingSession(t *testing.T) {
 		t.Errorf("before: extended to %s → %s, want 2026-11-09 → 2026-11-14", s, e)
 	}
 	if g := f.item(rep, "gap"); len(g.Extend) != 0 || g.Guess.Extend {
-		t.Errorf("gap: extend = %+v, guess = %+v; a day's gap isn't bordering", g.Extend, g.Guess)
+		t.Errorf("gap: extend = %+v, guess = %+v; an eight-day gap isn't bordering", g.Extend, g.Guess)
+	}
+	if w := f.item(rep, "week"); len(w.Extend) != 1 || !w.Guess.Extend {
+		t.Errorf("week: extend = %+v, guess = %+v; a week's gap still borders", w.Extend, w.Guess)
 	}
 	if b := f.item(rep, "blocked"); len(b.Extend) != 0 {
 		t.Errorf("blocked: extend = %+v; must not stretch over another run", b.Extend)
