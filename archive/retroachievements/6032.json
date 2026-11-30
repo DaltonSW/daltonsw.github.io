@@ -1,19 +1,19 @@
 {
  "provider": "retroachievements",
  "title": "Hotel Dusk: Room 215",
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "id": "6032",
- "fetched": "2026-11-25",
- "last_attempt": "2026-11-25",
- "unlocked": 7,
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 14,
  "total": 20,
  "first": "2026-11-16",
- "last": "2026-11-24",
+ "last": "2026-11-28",
  "platform": "Nintendo DS",
  "icon": "/Images/117254.png",
- "completion": "35.00%",
- "playtime_mins": 434,
- "last_played": "2026-11-24",
+ "completion": "70.00%",
+ "playtime_mins": 895,
+ "last_played": "2026-11-28",
  "achievements": [
   {
    "key": "447303",
@@ -24,7 +24,7 @@
    "points": 2,
    "hardcore": true,
    "icon": "504713",
-   "rarity": 97.02127659574468
+   "rarity": 97.0276008492569
   },
   {
    "key": "447304",
@@ -35,7 +35,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504714",
-   "rarity": 63.61702127659574
+   "rarity": 63.69426751592356
   },
   {
    "key": "447305",
@@ -46,7 +46,7 @@
    "points": 2,
    "hardcore": true,
    "icon": "504715",
-   "rarity": 54.04255319148936
+   "rarity": 54.14012738853503
   },
   {
    "key": "447306",
@@ -57,7 +57,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504716",
-   "rarity": 52.55319148936171
+   "rarity": 53.07855626326964
   },
   {
    "key": "447308",
@@ -68,7 +68,7 @@
    "points": 2,
    "hardcore": true,
    "icon": "504757",
-   "rarity": 43.19148936170213
+   "rarity": 43.31210191082803
   },
   {
    "key": "447310",
@@ -79,7 +79,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504762",
-   "rarity": 43.61702127659575
+   "rarity": 43.73673036093418
   },
   {
    "key": "447316",
@@ -90,7 +90,84 @@
    "points": 5,
    "hardcore": true,
    "icon": "504785",
-   "rarity": 40.85106382978723
+   "rarity": 40.976645435244166
+  },
+  {
+   "key": "447373",
+   "name": "Doll Repair",
+   "description": "Chapter 5 - Fix Melissa's doll.",
+   "unlocked": true,
+   "date": "2026-11-25T21:48:00-06:00",
+   "points": 2,
+   "hardcore": true,
+   "icon": "504837",
+   "rarity": 40.12738853503185
+  },
+  {
+   "key": "447374",
+   "name": "Daddy Issues",
+   "description": "Complete Chapter 5.",
+   "unlocked": true,
+   "date": "2026-11-26T20:54:42-06:00",
+   "points": 5,
+   "hardcore": true,
+   "icon": "504838",
+   "rarity": 39.70276008492569
+  },
+  {
+   "key": "447386",
+   "name": "Disc Jockey",
+   "description": "Change the song on the Jukebox in the Bar.",
+   "unlocked": true,
+   "date": "2026-11-27T09:17:11-06:00",
+   "points": 1,
+   "hardcore": true,
+   "icon": "504846",
+   "rarity": 37.79193205944799
+  },
+  {
+   "key": "447417",
+   "name": "Disappearing Act",
+   "description": "Complete Chapter 6.",
+   "unlocked": true,
+   "date": "2026-11-27T11:44:43-06:00",
+   "points": 5,
+   "hardcore": true,
+   "icon": "504895",
+   "rarity": 37.79193205944799
+  },
+  {
+   "key": "447477",
+   "name": "Desperate Doc",
+   "description": "Complete Chapter 7.",
+   "unlocked": true,
+   "date": "2026-11-27T21:25:36-06:00",
+   "points": 5,
+   "hardcore": true,
+   "icon": "505132",
+   "rarity": 36.30573248407643
+  },
+  {
+   "key": "447542",
+   "name": "The Search Continues",
+   "description": "Complete Chapter 8.",
+   "unlocked": true,
+   "date": "2026-11-28T15:30:20-06:00",
+   "points": 5,
+   "hardcore": true,
+   "icon": "505215",
+   "rarity": 35.6687898089172
+  },
+  {
+   "key": "447551",
+   "name": "Jenny",
+   "description": "Complete Chapter 9.",
+   "unlocked": true,
+   "date": "2026-11-28T17:02:39-06:00",
+   "points": 5,
+   "hardcore": true,
+   "icon": "505248",
+   "rarity": 35.881104033970274
   },
   {
    "key": "447315",
@@ -99,25 +176,7 @@
    "unlocked": false,
    "points": 3,
    "icon": "504784",
-   "rarity": 28.936170212765955
-  },
-  {
-   "key": "447373",
-   "name": "Doll Repair",
-   "description": "Chapter 5 - Fix Melissa's doll.",
-   "unlocked": false,
-   "points": 2,
-   "icon": "504837",
-   "rarity": 40
-  },
-  {
-   "key": "447374",
-   "name": "Daddy Issues",
-   "description": "Complete Chapter 5.",
-   "unlocked": false,
-   "points": 5,
-   "icon": "504838",
-   "rarity": 39.57446808510638
+   "rarity": 28.874734607218684
   },
   {
    "key": "447385",
@@ -126,25 +185,7 @@
    "unlocked": false,
    "points": 3,
    "icon": "504843",
-   "rarity": 26.170212765957444
-  },
-  {
-   "key": "447386",
-   "name": "Disc Jockey",
-   "description": "Change the song on the Jukebox in the Bar.",
-   "unlocked": false,
-   "points": 1,
-   "icon": "504846",
-   "rarity": 37.4468085106383
-  },
-  {
-   "key": "447417",
-   "name": "Disappearing Act",
-   "description": "Complete Chapter 6.",
-   "unlocked": false,
-   "points": 5,
-   "icon": "504895",
-   "rarity": 37.659574468085104
+   "rarity": 26.11464968152866
   },
   {
    "key": "447430",
@@ -153,34 +194,7 @@
    "unlocked": false,
    "points": 3,
    "icon": "504906",
-   "rarity": 26.80851063829787
-  },
-  {
-   "key": "447477",
-   "name": "Desperate Doc",
-   "description": "Complete Chapter 7.",
-   "unlocked": false,
-   "points": 5,
-   "icon": "505132",
-   "rarity": 36.17021276595745
-  },
-  {
-   "key": "447542",
-   "name": "The Search Continues",
-   "description": "Complete Chapter 8.",
-   "unlocked": false,
-   "points": 5,
-   "icon": "505215",
-   "rarity": 35.53191489361702
-  },
-  {
-   "key": "447551",
-   "name": "Jenny",
-   "description": "Complete Chapter 9.",
-   "unlocked": false,
-   "points": 5,
-   "icon": "505248",
-   "rarity": 35.74468085106383
+   "rarity": 26.751592356687897
   },
   {
    "key": "447558",
@@ -189,7 +203,7 @@
    "unlocked": false,
    "points": 25,
    "icon": "505281",
-   "rarity": 35.319148936170215
+   "rarity": 35.24416135881104
   },
   {
    "key": "447565",
@@ -198,7 +212,7 @@
    "unlocked": false,
    "points": 3,
    "icon": "505285",
-   "rarity": 16.80851063829787
+   "rarity": 16.772823779193207
   },
   {
    "key": "447644",
@@ -207,7 +221,7 @@
    "unlocked": false,
    "points": 25,
    "icon": "505366",
-   "rarity": 16.80851063829787
+   "rarity": 16.772823779193207
   }
  ],
  "raw": {
@@ -216,15 +230,15 @@
   "ConsoleID": 18,
   "ConsoleName": "Nintendo DS",
   "ParentGameID": null,
-  "NumDistinctPlayers": 470,
-  "NumDistinctPlayersCasual": 470,
-  "NumDistinctPlayersHardcore": 470,
+  "NumDistinctPlayers": 471,
+  "NumDistinctPlayersCasual": 471,
+  "NumDistinctPlayersHardcore": 471,
   "NumAchievements": 20,
-  "NumAwardedToUser": 7,
-  "NumAwardedToUserHardcore": 7,
-  "UserCompletion": "35.00%",
-  "UserCompletionHardcore": "35.00%",
-  "UserTotalPlaytime": 26064,
+  "NumAwardedToUser": 14,
+  "NumAwardedToUserHardcore": 14,
+  "UserCompletion": "70.00%",
+  "UserCompletionHardcore": "70.00%",
+  "UserTotalPlaytime": 53739,
   "ForumTopicID": 12648,
   "Flags": 0,
   "ImageIcon": "\/Images\/117254.png",
@@ -247,8 +261,8 @@
     "TrueRatio": 2,
     "Type": "progression",
     "BadgeName": "504713",
-    "NumAwarded": 456,
-    "NumAwardedHardcore": 283,
+    "NumAwarded": 457,
+    "NumAwardedHardcore": 284,
     "DisplayOrder": 1,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -266,8 +280,8 @@
     "TrueRatio": 8,
     "Type": "progression",
     "BadgeName": "504714",
-    "NumAwarded": 299,
-    "NumAwardedHardcore": 197,
+    "NumAwarded": 300,
+    "NumAwardedHardcore": 198,
     "DisplayOrder": 2,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -285,8 +299,8 @@
     "TrueRatio": 3,
     "Type": "progression",
     "BadgeName": "504715",
-    "NumAwarded": 254,
-    "NumAwardedHardcore": 172,
+    "NumAwarded": 255,
+    "NumAwardedHardcore": 173,
     "DisplayOrder": 3,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -304,8 +318,8 @@
     "TrueRatio": 9,
     "Type": "progression",
     "BadgeName": "504716",
-    "NumAwarded": 247,
-    "NumAwardedHardcore": 168,
+    "NumAwarded": 250,
+    "NumAwardedHardcore": 170,
     "DisplayOrder": 4,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -323,8 +337,8 @@
     "TrueRatio": 4,
     "Type": "progression",
     "BadgeName": "504757",
-    "NumAwarded": 203,
-    "NumAwardedHardcore": 146,
+    "NumAwarded": 204,
+    "NumAwardedHardcore": 147,
     "DisplayOrder": 5,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -356,11 +370,11 @@
     "Title": "Angel Opening a Door",
     "Description": "Complete Chapter 3.",
     "Points": 5,
-    "TrueRatio": 11,
+    "TrueRatio": 10,
     "Type": "progression",
     "BadgeName": "504762",
-    "NumAwarded": 205,
-    "NumAwardedHardcore": 144,
+    "NumAwarded": 206,
+    "NumAwardedHardcore": 145,
     "DisplayOrder": 6,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -395,8 +409,8 @@
     "TrueRatio": 11,
     "Type": "progression",
     "BadgeName": "504785",
-    "NumAwarded": 192,
-    "NumAwardedHardcore": 138,
+    "NumAwarded": 193,
+    "NumAwardedHardcore": 139,
     "DisplayOrder": 7,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -414,14 +428,16 @@
     "TrueRatio": 4,
     "Type": "progression",
     "BadgeName": "504837",
-    "NumAwarded": 188,
-    "NumAwardedHardcore": 135,
+    "NumAwarded": 189,
+    "NumAwardedHardcore": 136,
     "DisplayOrder": 8,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-09 20:32:08",
     "DateModified": "2024-07-09 20:32:08",
-    "MemAddr": "01e0f9019a9d959c4aa1e2bba3651547"
+    "MemAddr": "01e0f9019a9d959c4aa1e2bba3651547",
+    "DateEarned": "2026-11-26 03:48:00",
+    "DateEarnedHardcore": "2026-11-26 03:48:00"
    },
    "447374": {
     "ID": 447374,
@@ -431,14 +447,16 @@
     "TrueRatio": 11,
     "Type": "progression",
     "BadgeName": "504838",
-    "NumAwarded": 186,
-    "NumAwardedHardcore": 134,
+    "NumAwarded": 187,
+    "NumAwardedHardcore": 135,
     "DisplayOrder": 9,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-09 20:32:08",
     "DateModified": "2024-07-10 21:17:54",
-    "MemAddr": "aea278b8d626180520f124887e2e755a"
+    "MemAddr": "aea278b8d626180520f124887e2e755a",
+    "DateEarned": "2026-11-27 02:54:42",
+    "DateEarnedHardcore": "2026-11-27 02:54:42"
    },
    "447386": {
     "ID": 447386,
@@ -448,14 +466,16 @@
     "TrueRatio": 2,
     "Type": "missable",
     "BadgeName": "504846",
-    "NumAwarded": 176,
-    "NumAwardedHardcore": 130,
+    "NumAwarded": 178,
+    "NumAwardedHardcore": 131,
     "DisplayOrder": 11,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-09 22:15:22",
     "DateModified": "2024-07-09 22:15:22",
-    "MemAddr": "3234ff19191cf15034b9fc610edcff17"
+    "MemAddr": "3234ff19191cf15034b9fc610edcff17",
+    "DateEarned": "2026-11-27 15:17:11",
+    "DateEarnedHardcore": "2026-11-27 15:17:11"
    },
    "447417": {
     "ID": 447417,
@@ -465,14 +485,16 @@
     "TrueRatio": 12,
     "Type": "progression",
     "BadgeName": "504895",
-    "NumAwarded": 177,
-    "NumAwardedHardcore": 127,
+    "NumAwarded": 178,
+    "NumAwardedHardcore": 128,
     "DisplayOrder": 12,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-10 00:51:13",
     "DateModified": "2024-07-10 21:17:54",
-    "MemAddr": "c50f66c9035ab189197de5f86c978dcd"
+    "MemAddr": "c50f66c9035ab189197de5f86c978dcd",
+    "DateEarned": "2026-11-27 17:44:43",
+    "DateEarnedHardcore": "2026-11-27 17:44:43"
    },
    "447430": {
     "ID": 447430,
@@ -499,14 +521,16 @@
     "TrueRatio": 12,
     "Type": "progression",
     "BadgeName": "505132",
-    "NumAwarded": 170,
-    "NumAwardedHardcore": 120,
+    "NumAwarded": 171,
+    "NumAwardedHardcore": 121,
     "DisplayOrder": 14,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-10 03:36:31",
     "DateModified": "2024-07-10 21:17:54",
-    "MemAddr": "351aacb32464712fbc8d20536a314355"
+    "MemAddr": "351aacb32464712fbc8d20536a314355",
+    "DateEarned": "2026-11-28 03:25:36",
+    "DateEarnedHardcore": "2026-11-28 03:25:36"
    },
    "447385": {
     "ID": 447385,
@@ -533,14 +557,16 @@
     "TrueRatio": 12,
     "Type": "progression",
     "BadgeName": "505215",
-    "NumAwarded": 167,
-    "NumAwardedHardcore": 119,
+    "NumAwarded": 168,
+    "NumAwardedHardcore": 120,
     "DisplayOrder": 17,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-10 13:42:45",
     "DateModified": "2024-07-10 21:17:54",
-    "MemAddr": "ab0ac143a46d816abe7583a4a87a7e55"
+    "MemAddr": "ab0ac143a46d816abe7583a4a87a7e55",
+    "DateEarned": "2026-11-28 21:30:20",
+    "DateEarnedHardcore": "2026-11-28 21:30:20"
    },
    "447551": {
     "ID": 447551,
@@ -550,21 +576,23 @@
     "TrueRatio": 12,
     "Type": "progression",
     "BadgeName": "505248",
-    "NumAwarded": 168,
-    "NumAwardedHardcore": 120,
+    "NumAwarded": 169,
+    "NumAwardedHardcore": 121,
     "DisplayOrder": 18,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-10 14:51:55",
     "DateModified": "2024-07-10 21:17:54",
-    "MemAddr": "5401699f0270149d5b836e7936b9cf6e"
+    "MemAddr": "5401699f0270149d5b836e7936b9cf6e",
+    "DateEarned": "2026-11-28 23:02:39",
+    "DateEarnedHardcore": "2026-11-28 23:02:39"
    },
    "447644": {
     "ID": 447644,
     "Title": "Treasure Hunt",
     "Description": "Chapter 10 - Obtain Mila's Treasure from  Room 220 on NG+.",
     "Points": 25,
-    "TrueRatio": 93,
+    "TrueRatio": 94,
     "Type": "missable",
     "BadgeName": "505366",
     "NumAwarded": 79,

@@ -2,7 +2,12 @@
 # preserved: the tool rewrites this file whole. Prose belongs in _index.md.
 playthroughs:
   - status: endless
-    tags: [multiplayer]
     sessions:
       - started: "2015-09-19"
         finished: "2015-09-19"
+    tags:
+      - multiplayer
+  - status: unfinished
+    sessions:
+      - started: "2017-04-06"
+        finished: "2017-04-06"

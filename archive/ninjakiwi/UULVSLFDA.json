@@ -2,24 +2,23 @@
  "provider": "ninjakiwi",
  "title": "Bloons TD 6",
  "id": "UULVSLFDA",
- "updated": "2026-11-25",
- "fetched": "2026-11-25",
- "last_attempt": "2026-11-25",
- "monkey_money": 3197,
+ "updated": "2026-11-28",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "monkey_money": 3442,
  "trophies": 150,
  "xp": 114609087,
  "rank": 149,
  "lifetime_trophies": 1535,
  "highest_seen_round": 163,
  "games_played": 2326,
- "daily_reward_count": 359,
- "total_daily_challenges_completed": 179,
+ "daily_reward_count": 361,
+ "total_daily_challenges_completed": 181,
  "total_races_entered": 4,
- "challenges_played": 214,
+ "challenges_played": 216,
  "total_completed_odysseys": 30,
  "continues_used": 473,
  "collection_event_crates_opened": 131,
- "consecutive_daily_challenges_completed": 1,
  "primary_hero": "Psi",
  "unlocked_heroes": {
   "AdmiralBrickell": true,
@@ -1085,6 +1084,7 @@
    "002": 2,
    "010": 2,
    "014": 1,
+   "020": 1,
    "023": 1,
    "032": 1,
    "040": 1,
@@ -1244,7 +1244,7 @@
    "130": 1,
    "300": 1,
    "302": 1,
-   "310": 1
+   "310": 2
   },
   "Druid": {
    "000": 3,
@@ -1632,7 +1632,7 @@
  },
  "powers": {
   "BananaFarmer": {
-   "quantity": 19
+   "quantity": 20
   },
   "BattleCat": {
    "quantity": 8
@@ -1656,8 +1656,7 @@
    "quantity": 21
   },
   "MonkeyBoost": {
-   "quantity": 45,
-   "is_new": true
+   "quantity": 45
   },
   "MonkeyBoostPro": {
    "quantity": 1
@@ -7808,7 +7807,8 @@
     "042": 1,
     "040": 1,
     "002": 2,
-    "014": 1
+    "014": 1,
+    "020": 1
    },
    "MonkeyBuccaneer": {
     "100": 2,
@@ -8094,7 +8094,7 @@
     "130": 1,
     "300": 1,
     "302": 1,
-    "310": 1,
+    "310": 2,
     "030": 1,
     "003": 1,
     "020": 3,
@@ -8120,7 +8120,7 @@
     "010": 1
    }
   },
-  "monkeyMoney": 3197,
+  "monkeyMoney": 3442,
   "xp": 114609087,
   "rank": 149,
   "veteranXp": 0,
@@ -8245,10 +8245,10 @@
    },
    "MonkeyBoost": {
     "quantity": 45,
-    "isNew": true
+    "isNew": false
    },
    "BananaFarmer": {
-    "quantity": 19,
+    "quantity": 20,
     "isNew": false
    },
    "CamoTrap": {
@@ -8352,11 +8352,11 @@
    }
   },
   "highestSeenRound": 163,
-  "dailyRewardCount": 359,
-  "totalDailyChallengesCompleted": 179,
-  "consecutiveDailyChallengesCompleted": 1,
+  "dailyRewardCount": 361,
+  "totalDailyChallengesCompleted": 181,
+  "consecutiveDailyChallengesCompleted": 0,
   "totalRacesEntered": 4,
-  "challengesPlayed": 214,
+  "challengesPlayed": 216,
   "challengesShared": 0,
   "totalCompletedOdysseys": 30,
   "unlockedBigBloons": true,

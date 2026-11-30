@@ -1,5 +1,96 @@
 # gamelog Catch up state: when "Load what's new" last ran, and provider
 # activity reviewed and deliberately left unlogged (through the given day).
 # Remove a reviewed entry and that activity is offered again.
-last_run: "2026-11-25T18:55:28-06:00"
-previous_run: "2026-11-25T15:13:02-06:00"
+last_run: "2026-11-28T17:56:00-06:00"
+previous_run: "2026-11-25T18:55:28-06:00"
+reviewed:
+    - provider: steam
+      id: "105600"
+      title: Terraria
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "1145360"
+      title: Hades
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "210970"
+      title: The Witness
+      through: "2024-04-07"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "212680"
+      title: 'FTL: Faster Than Light'
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "26800"
+      title: Braid
+      through: "2025-03-23"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "294100"
+      title: RimWorld
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "298110"
+      title: Far Cry 4
+      through: "2026-08-15"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "367520"
+      title: Hollow Knight
+      through: "2026-05-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "40800"
+      title: Super Meat Boy
+      through: "2024-04-07"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "413150"
+      title: Stardew Valley
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "413410"
+      title: 'Danganronpa: Trigger Happy Havoc'
+      through: "2026-10-05"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "457140"
+      title: Oxygen Not Included
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "49520"
+      title: Borderlands 2
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "501300"
+      title: What Remains of Edith Finch
+      through: "2026-02-07"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "632470"
+      title: Disco Elysium
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "72850"
+      title: 'The Elder Scrolls V: Skyrim'
+      through: "2026-08-02"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "731490"
+      title: Crash Bandicoot™ N. Sane Trilogy
+      through: "2022-05-14"
+      reviewed_on: "2026-11-28"
+    - provider: steam
+      id: "996580"
+      title: Spyro™ Reignited Trilogy
+      through: "2025-08-02"
+      reviewed_on: "2026-11-28"

@@ -1,14 +1,14 @@
-unlocked: 42
+unlocked: 43
 total: 56
-playtime_mins: 6549
-last_played: "2026-11-25"
+playtime_mins: 7496
+last_played: "2026-11-28"
 providers:
     - provider: steam
       platform: PC
-      unlocked: 42
+      unlocked: 43
       total: 56
-      playtime_mins: 6549
-      last_played: "2026-11-25"
+      playtime_mins: 7496
+      last_played: "2026-11-28"
 earned:
     - id: "2161700"
       key: ACH_ORPHEUS_GET
@@ -398,3 +398,12 @@ earned:
       platform: PC
       hidden: true
       rarity: 34.9
+    - id: "2161700"
+      key: ACH_ALL_COMMU_OPEN
+      name: People Person
+      description: Unlocked all Social Links.
+      date: "2026-11-26T09:18:05-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2161700/7ef1f9ef4e48b8c15b9dd83c7b5b7013a19d56ba.jpg
+      provider: steam
+      platform: PC
+      rarity: 26.5

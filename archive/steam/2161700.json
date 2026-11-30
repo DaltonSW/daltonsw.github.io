@@ -1,21 +1,21 @@
 {
  "provider": "steam",
  "title": "Persona 3 Reload",
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "id": "2161700",
- "fetched": "2026-11-25",
- "last_attempt": "2026-11-25",
- "unlocked": 42,
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 43,
  "total": 56,
  "first": "2026-10-09",
- "last": "2026-11-23",
+ "last": "2026-11-26",
  "platform": "PC",
  "icon": "2aeb189b126f766bb5930f725fbdcdd171a93c56",
- "playtime_mins": 6549,
+ "playtime_mins": 7496,
  "playtime": {
-  "linux": 6549
+  "linux": 7496
  },
- "last_played": "2026-11-25",
+ "last_played": "2026-11-28",
  "achievements": [
   {
    "key": "ACH_ORPHEUS_GET",
@@ -406,20 +406,21 @@
    "rarity": 34.9
   },
   {
+   "key": "ACH_ALL_COMMU_OPEN",
+   "name": "People Person",
+   "description": "Unlocked all Social Links.",
+   "unlocked": true,
+   "date": "2026-11-26T09:18:05-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2161700/7ef1f9ef4e48b8c15b9dd83c7b5b7013a19d56ba.jpg",
+   "rarity": 26.5
+  },
+  {
    "key": "ACH_ALL_COMMU_MAX",
    "name": "A Legacy of Friendships",
    "description": "Maxed out all Social Links.",
    "unlocked": false,
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2161700/e13241f5d81d1c58f11e58a934da02e7afe9c1c7.jpg",
    "rarity": 9.5
-  },
-  {
-   "key": "ACH_ALL_COMMU_OPEN",
-   "name": "People Person",
-   "description": "Unlocked all Social Links.",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2161700/7ef1f9ef4e48b8c15b9dd83c7b5b7013a19d56ba.jpg",
-   "rarity": 26.5
   },
   {
    "key": "ACH_DEFEAT_NUXE",
@@ -639,8 +640,8 @@
     },
     {
      "apiname": "ACH_ALL_COMMU_OPEN",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795706285,
      "name": "People Person",
      "description": "Unlocked all Social Links."
     },

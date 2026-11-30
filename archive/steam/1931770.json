@@ -1,21 +1,22 @@
 {
  "provider": "steam",
  "title": "Chants of Sennaar",
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "id": "1931770",
- "fetched": "2026-11-25",
- "last_attempt": "2026-11-25",
- "unlocked": 17,
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 25,
  "total": 25,
  "first": "2026-11-14",
- "last": "2026-11-21",
+ "last": "2026-11-28",
+ "award_kind": "all achievements",
  "platform": "PC",
  "icon": "99618001a2111dd020f1fc957c5c47c0d6d5d327",
- "playtime_mins": 483,
+ "playtime_mins": 525,
  "playtime": {
-  "linux": 483
+  "linux": 525
  },
- "last_played": "2026-11-21",
+ "last_played": "2026-11-28",
  "achievements": [
   {
    "key": "PROGRESS_FIRST_PAGE",
@@ -179,43 +180,18 @@
    "key": "END_GOOD",
    "name": "In this together",
    "description": "Reaching the real end of the game",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-11-28T13:44:42-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/d8996495a1afa977c8b9052c254ab31d518c31ef.jpg",
    "hidden": true,
    "rarity": 51
   },
   {
-   "key": "META_RESULT_1-2",
-   "name": "Open door",
-   "description": "See the Great Door of the Abbey open",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/e072a6394ee4c31745326a9fdfbf5d8d3ae9b561.jpg",
-   "hidden": true,
-   "rarity": 46.5
-  },
-  {
-   "key": "META_RESULT_1-3",
-   "name": "Free at last",
-   "description": "Meet a Serf in the Abbey",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/6c4863e04d4239c65ce457ac7e86f7def35ac3d1.jpg",
-   "hidden": true,
-   "rarity": 42.5
-  },
-  {
-   "key": "META_RESULT_2-3",
-   "name": "A great audience",
-   "description": "Attend the Bards' show in the Fortress",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/cad237299c917fe1acfd18312c77cd834d54df28.jpg",
-   "hidden": true,
-   "rarity": 36.4
-  },
-  {
    "key": "META_RESULT_2-4",
    "name": "For its own good",
    "description": "See the captured monster in the Laboratories",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-11-28T13:53:59-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/ee7a4cc3ff4c9b688a01c2f650ddef1fd225150c.jpg",
    "hidden": true,
    "rarity": 36.2
@@ -224,28 +200,69 @@
    "key": "META_RESULT_3-4",
    "name": "A Link to the Past",
    "description": "Meet Bards in the Library",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-11-28T13:55:27-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/4274e36e5753e867b8e33138b5406cc82c7d7598.jpg",
    "hidden": true,
    "rarity": 39.6
   },
   {
-   "key": "OPTIONNAL_BELL",
-   "name": "Rascal",
-   "description": "Ring the Abbey bell three times",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/9c733c21247b41dcfcf2dbaa0f828342a55560a2.jpg",
+   "key": "META_RESULT_2-3",
+   "name": "A great audience",
+   "description": "Attend the Bards' show in the Fortress",
+   "unlocked": true,
+   "date": "2026-11-28T14:03:32-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/cad237299c917fe1acfd18312c77cd834d54df28.jpg",
    "hidden": true,
-   "rarity": 54.3
+   "rarity": 36.4
   },
   {
    "key": "OPTIONNAL_WEAPONS",
    "name": "Fashion victim",
    "description": "Leave the Armory with the wrong disguise once the Call is made",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-11-28T14:04:49-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/5a48cabfd3254c33a1e1a2c931287832cf22c69b.jpg",
    "hidden": true,
    "rarity": 27.7
+  },
+  {
+   "key": "META_RESULT_1-2",
+   "name": "Open door",
+   "description": "See the Great Door of the Abbey open",
+   "unlocked": true,
+   "date": "2026-11-28T14:06:17-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/e072a6394ee4c31745326a9fdfbf5d8d3ae9b561.jpg",
+   "hidden": true,
+   "rarity": 46.5
+  },
+  {
+   "key": "OPTIONNAL_BELL",
+   "name": "Rascal",
+   "description": "Ring the Abbey bell three times",
+   "unlocked": true,
+   "date": "2026-11-28T14:07:07-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/9c733c21247b41dcfcf2dbaa0f828342a55560a2.jpg",
+   "hidden": true,
+   "rarity": 54.3
+  },
+  {
+   "key": "META_RESULT_1-3",
+   "name": "Free at last",
+   "description": "Meet a Serf in the Abbey",
+   "unlocked": true,
+   "date": "2026-11-28T14:16:01-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1931770/6c4863e04d4239c65ce457ac7e86f7def35ac3d1.jpg",
+   "hidden": true,
+   "rarity": 42.5
+  }
+ ],
+ "mastery": [
+  {
+   "scope": "all",
+   "date": "2026-11-28",
+   "unlocked": 25,
+   "basis": "100%"
   }
  ],
  "raw": {
@@ -318,8 +335,8 @@
     },
     {
      "apiname": "END_GOOD",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795895082,
      "name": "In this together",
      "description": ""
     },
@@ -360,36 +377,36 @@
     },
     {
      "apiname": "META_RESULT_1-2",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795896377,
      "name": "Open door",
      "description": ""
     },
     {
      "apiname": "META_RESULT_1-3",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795896961,
      "name": "Free at last",
      "description": ""
     },
     {
      "apiname": "META_RESULT_2-3",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795896212,
      "name": "A great audience",
      "description": ""
     },
     {
      "apiname": "META_RESULT_2-4",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795895639,
      "name": "For its own good",
      "description": ""
     },
     {
      "apiname": "META_RESULT_3-4",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795895727,
      "name": "A Link to the Past",
      "description": ""
     },
@@ -402,15 +419,15 @@
     },
     {
      "apiname": "OPTIONNAL_BELL",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795896427,
      "name": "Rascal",
      "description": ""
     },
     {
      "apiname": "OPTIONNAL_WEAPONS",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1795896289,
      "name": "Fashion victim",
      "description": ""
     },
