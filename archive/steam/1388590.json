@@ -1,0 +1,916 @@
+{
+ "provider": "steam",
+ "title": "Yakuza 6: The Song of Life",
+ "updated": "2026-11-28",
+ "id": "1388590",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 59,
+ "platform": "PC",
+ "icon": "c50ac73856c541e2d6bab955369a12b1c8dceeae",
+ "achievements": [
+  {
+   "key": "OGFAC01",
+   "name": "The Song of Life",
+   "description": "Obtained all other achievements. ",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/8c796995ebaeb6b07bd699213b2619350f23f2f6.jpg",
+   "rarity": 5.3
+  },
+  {
+   "key": "OGFAC02",
+   "name": "Welcome Back",
+   "description": "Arrived in Kamurocho for the first time.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/10ae206b7f48de9d5d8b9a792c883d6f273829de.jpg",
+   "hidden": true,
+   "rarity": 84.9
+  },
+  {
+   "key": "OGFAC03",
+   "name": "Hiroshiman Shadows",
+   "description": "Completed Chapter 2. ",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/d76f11607a6c1be2e775ff83695c4b1fac0ba405.jpg",
+   "hidden": true,
+   "rarity": 75.2
+  },
+  {
+   "key": "OGFAC04",
+   "name": "Her Secret Life",
+   "description": "Completed Chapter 4. ",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/7fe4f1821b890c180e35bbcdfde998ac60b7a8f8.jpg",
+   "hidden": true,
+   "rarity": 71.9
+  },
+  {
+   "key": "OGFAC05",
+   "name": "A Dead End",
+   "description": "Completed Chapter 6.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/e2aef71f96bfe15abe2c770a610b4baac7c4d92c.jpg",
+   "hidden": true,
+   "rarity": 69.1
+  },
+  {
+   "key": "OGFAC06",
+   "name": "Priceless Child",
+   "description": "Completed Chapter 8.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/b59668f2434ba44b062def38b230c596a3ff050d.jpg",
+   "hidden": true,
+   "rarity": 66.5
+  },
+  {
+   "key": "OGFAC07",
+   "name": "The Secret of Onomichi",
+   "description": "Completed Chapter 10.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/351f7ea521e86bb2ac955fcbbed3ed12de32fa8d.jpg",
+   "hidden": true,
+   "rarity": 65.3
+  },
+  {
+   "key": "OGFAC08",
+   "name": "Cycle of Blood",
+   "description": "Completed Chapter 12.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/ec6d1fb93d62e4b795ee159ccf395a41ba4229cb.jpg",
+   "hidden": true,
+   "rarity": 63.3
+  },
+  {
+   "key": "OGFAC09",
+   "name": "Thank You.",
+   "description": "Completed all of the main story.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/35ed7f09ea2a43fd5e23de5842b629c8d0bad9c4.jpg",
+   "hidden": true,
+   "rarity": 60.2
+  },
+  {
+   "key": "OGFAC10",
+   "name": "Dragon of Legend",
+   "description": "Completed the game on LEGEND difficulty.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/e2deab2e0f2e048ab10dcc2467f17c8587f4eedc.jpg",
+   "rarity": 7.1
+  },
+  {
+   "key": "OGFAC11",
+   "name": "Tell Me a Story",
+   "description": "Completed 10 substories.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/26876909ea022f62d5771c05bab7765e09c056da.jpg",
+   "rarity": 49.5
+  },
+  {
+   "key": "OGFAC12",
+   "name": "Hero of the Story",
+   "description": "Completed 40 substories.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/ba68a98e58124d478e1d4f912d9169525be554fd.jpg",
+   "rarity": 15.9
+  },
+  {
+   "key": "OGFAC13",
+   "name": "Story of My Life",
+   "description": "Completed all substories.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/cc40f7665874f10451ac06ba8dba091429c2c24d.jpg",
+   "rarity": 9.2
+  },
+  {
+   "key": "OGFAC14",
+   "name": "Troubleshooter",
+   "description": "Completed 5 types of Trouble Missions.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/6adcbc71f46aaed10d9e01c0ccf09aecf5c2cf4b.jpg",
+   "rarity": 54.1
+  },
+  {
+   "key": "OGFAC15",
+   "name": "This Is My City",
+   "description": "Completed 20 types of Trouble Missions.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/07c52f0d607cbbdf6a3eb8777c2c29e763c22241.jpg",
+   "rarity": 30
+  },
+  {
+   "key": "OGFAC16",
+   "name": "Feeling the Heat",
+   "description": "Activated Extreme Heat Mode 10 times.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/3187e751c8bf0ba6cd0fca9efbdf9720436c17fa.jpg",
+   "rarity": 74.9
+  },
+  {
+   "key": "OGFAC17",
+   "name": "Live to Fight Another Day",
+   "description": "Ran away from 10 encounters successfully.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/72faaaaf355b09b23fc54b944ec0b979bfe5bfb1.jpg",
+   "rarity": 11
+  },
+  {
+   "key": "OGFAC18",
+   "name": "Skill Dabbler",
+   "description": "Obtained 10 skills.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/3e0c0499d7f8a01ad1f17320415dc988aca146d9.jpg",
+   "rarity": 75.7
+  },
+  {
+   "key": "OGFAC19",
+   "name": "Skill Pro",
+   "description": "Obtained 25 skills.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/28852d3116d6a7de8242c2b98a0433f58ba8b648.jpg",
+   "rarity": 72.1
+  },
+  {
+   "key": "OGFAC20",
+   "name": "Skill Master",
+   "description": "Obtained all skills.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/744bdc4c435273c68c1316ae504fb99b8d765cfe.jpg",
+   "rarity": 18.9
+  },
+  {
+   "key": "OGFAC21",
+   "name": "Life of the Dragon",
+   "description": "Raised Health to a natural 150.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/9b63f77fe808cd6714d48541f12143fb0a28ec84.jpg",
+   "rarity": 71.5
+  },
+  {
+   "key": "OGFAC22",
+   "name": "Strength of the Dragon",
+   "description": "Raised Attack to a natural 150.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/bd3a0d2f08663a474b007a10ac162f254084e0ee.jpg",
+   "rarity": 71.5
+  },
+  {
+   "key": "OGFAC23",
+   "name": "Vitality of the Dragon",
+   "description": "Raised Defense to a natural 150.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/ed6137f9e0b19e94b224670160db7c5532d7fe01.jpg",
+   "rarity": 65.5
+  },
+  {
+   "key": "OGFAC24",
+   "name": "Speed of the Dragon",
+   "description": "Raised Evade to a natural 150.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/30018ee1939f24108175a8bd46e51536eb8d644d.jpg",
+   "rarity": 70.3
+  },
+  {
+   "key": "OGFAC25",
+   "name": "Heat of the Dragon",
+   "description": "Raised the Heat Gauge to a natural 150.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/9973db067adc45322d558ca9d31cd9d63fd79614.jpg",
+   "rarity": 60.1
+  },
+  {
+   "key": "OGFAC26",
+   "name": "Limit Breaker",
+   "description": "Raised all stats to a natural 200.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/06baa29a13a5ce3e7e451ca09c16a74cb82bb71d.jpg",
+   "rarity": 32.8
+  },
+  {
+   "key": "OGFAC27",
+   "name": "Peak Kiryu",
+   "description": "Raised all stats to a natural 300.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/2c2fb08152bff75000ab0bfa3b1b0839a7f57ca1.jpg",
+   "rarity": 15.1
+  },
+  {
+   "key": "OGFAC28",
+   "name": "Amon Defeated",
+   "description": "Defeated Amon on any difficulty.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/166afaf2ef364e310ae260453bfeac15cdd3a6b6.jpg",
+   "rarity": 14.1
+  },
+  {
+   "key": "OGFAC29",
+   "name": "A Man's Experience",
+   "description": "Obtained 1,000 total experience points.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/e8eeccf648ca527f1757cf889df4ae842c28cb00.jpg",
+   "rarity": 79.8
+  },
+  {
+   "key": "OGFAC30",
+   "name": "A Fighter's Experience",
+   "description": "Obtained 10,000 total experience points.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/1d29eec873e4ca9ac9891a40d7940faddb1614ca.jpg",
+   "rarity": 73
+  },
+  {
+   "key": "OGFAC31",
+   "name": "A Dragon's Experience",
+   "description": "Obtained 100,000 total experience points.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/06cb41d5f10f4e1fb960b1f209cec369f10ae4f5.jpg",
+   "rarity": 34
+  },
+  {
+   "key": "OGFAC32",
+   "name": "Just Getting Started",
+   "description": "Completed 10 items on the Completion List.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/b56dc89e2a95186f25f08a0f1216b8b568fd87bb.jpg",
+   "rarity": 76.5
+  },
+  {
+   "key": "OGFAC33",
+   "name": "Maybe You Can Do It",
+   "description": "Completed 31 items on the Completion List.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/381e98dc45f319791e8ebb782bb0565c9e1d40af.jpg",
+   "rarity": 70
+  },
+  {
+   "key": "OGFAC34",
+   "name": "You Did It",
+   "description": "Completed 100 items on the Completion List.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/b35c4df3261adbbc2af2d055e1909c1a8e900b42.jpg",
+   "rarity": 32
+  },
+  {
+   "key": "OGFAC35",
+   "name": "Kiryu Clan Founder",
+   "description": "Assembled the Kiryu Clan.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/2818c6569e453c234a362452fad27333bac85648.jpg",
+   "rarity": 52.2
+  },
+  {
+   "key": "OGFAC36",
+   "name": "Kiryu Clan Captain",
+   "description": "Reached level 3 in the Kiryu Clan.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/1f46ab0325e680227ccc2e571e3d8a81559a18c8.jpg",
+   "rarity": 34
+  },
+  {
+   "key": "OGFAC37",
+   "name": "Kiryu Clan Patriarch",
+   "description": "Completed the Clan Creator storyline.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/f2f4612ea2e712714db326068481cb8ac22bf08b.jpg",
+   "rarity": 26.7
+  },
+  {
+   "key": "OGFAC38",
+   "name": "Word on the Streets",
+   "description": "Raised the Kiryu Clan's influence to 10,000.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/cf5e3720358bbdaa480f72f520cb595fc3faf46c.jpg",
+   "rarity": 40.3
+  },
+  {
+   "key": "OGFAC39",
+   "name": "Kiryu Clan Enforcer",
+   "description": "Maxed out a Kiryu Clan leader's stats.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/443a78577849c2a82917abcbf2de6699a2ef06bd.jpg",
+   "rarity": 10.5
+  },
+  {
+   "key": "OGFAC40",
+   "name": "On the Winning Team",
+   "description": "Achieved 100 victories with the Kiryu Clan.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/efd6ef2864c6c5055d57a241479fa94281560c29.jpg",
+   "rarity": 6.6
+  },
+  {
+   "key": "OGFAC41",
+   "name": "What a Player",
+   "description": "Played every minigame.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/a914c5698f610186d0cbb9b1a9d3761a0bc97065.jpg",
+   "rarity": 7.3
+  },
+  {
+   "key": "OGFAC42",
+   "name": "Dragon of DoGYMa",
+   "description": "Experienced every RIZAP training. ",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/932bd36bee77e226f398013316f669b5e8dff703.jpg",
+   "rarity": 22.8
+  },
+  {
+   "key": "OGFAC43",
+   "name": "I'll Have the Calamari",
+   "description": "Defeated the Emperor Squid.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/871b70dc19e01bdd6e710783ac029728e6a5d25c.jpg",
+   "rarity": 29.6
+  },
+  {
+   "key": "OGFAC44",
+   "name": "Where Everybody Knows Your Name",
+   "description": "Reached Beloved Customer rank at Snack New Gaudi.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/7c3561605074785e99cf1b5b3c482c59b4f74038.jpg",
+   "rarity": 18.3
+  },
+  {
+   "key": "OGFAC45",
+   "name": "Club Shine Star",
+   "description": "Requested every hostess.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/2c655c0672657a7c1c3d021d89cb935532050cce.jpg",
+   "rarity": 13.6
+  },
+  {
+   "key": "OGFAC46",
+   "name": "The Internet's Real Purpose",
+   "description": "Chatted with both lovely Live Chat ladies.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/132967fddde41ee29290f2d903b9f113485b7c29.jpg",
+   "rarity": 26.1
+  },
+  {
+   "key": "OGFAC47",
+   "name": "To Be This Good Takes AGES",
+   "description": "Played every Club SEGA game.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/3bbd32e2df1bc986f86a6add6497cc9efbad60f7.jpg",
+   "rarity": 8.8
+  },
+  {
+   "key": "OGFAC48",
+   "name": "That's Purrecious",
+   "description": "Rescued three stray cats.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/a473cc25ec0d4b125674b64ea279ddb7b962c448.jpg",
+   "rarity": 31.8
+  },
+  {
+   "key": "OGFAC49",
+   "name": "Play Ball!",
+   "description": "Won a baseball game.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/6657516ea6093dc91af2ab1795e4bd19fd25a3a6.jpg",
+   "rarity": 23.6
+  },
+  {
+   "key": "OGFAC50",
+   "name": "Dandling Dragon",
+   "description": "Experienced the trials of raising a baby.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/b4a55eb21f5906456957de8fb39f090ecbca9213.jpg",
+   "rarity": 74.3
+  },
+  {
+   "key": "OGFAC51",
+   "name": "How Fortuitous",
+   "description": "Pulled \"Great Blessing\" at the temple.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/ae45c9cd9ac738e9aac207cf0aa7006efc65bfef.jpg",
+   "rarity": 21.9
+  },
+  {
+   "key": "OGFAC52",
+   "name": "Get Out and Stay Out!",
+   "description": "Made a store employee angry at you.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/a823afbc238953c1fb69643986e12c5c4a30ad56.jpg",
+   "rarity": 40.9
+  },
+  {
+   "key": "OGFAC53",
+   "name": "Off the Beaten Path",
+   "description": "Found a secret passage.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/1ebfb1e5df4fe8906ae9ee9e91bc32c96fe8c23b.jpg",
+   "rarity": 71
+  },
+  {
+   "key": "OGFAC54",
+   "name": "Not the Brightest Idea",
+   "description": "Jumped from a dangerously high place.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/bf6e973f8df43eb3d8fb0b320fa03b040a79c5f4.jpg",
+   "rarity": 67.9
+  },
+  {
+   "key": "OGFAC55",
+   "name": "Pretty Tasty",
+   "description": "Activated five types of eatery combos.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/c2cbccb9ff8378695229dabce2f2fc8d48ce2d32.jpg",
+   "rarity": 44.6
+  },
+  {
+   "key": "OGFAC56",
+   "name": "Commemorative Photo",
+   "description": "Took a photo of Ono Michio-kun.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/da40376f1eb9d5c72308477e71e7a6e1921727d6.jpg",
+   "rarity": 15.4
+  },
+  {
+   "key": "OGFAC57",
+   "name": "Can of Whoop Ass",
+   "description": "Engaged enemies while a drink's effect is active.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/8556488931f02caed6d1aef568676527bd2566e2.jpg",
+   "rarity": 62.8
+  },
+  {
+   "key": "OGFAC58",
+   "name": "Life Through Kiryu's Eyes",
+   "description": "Walked 30 seconds in first-person mode.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/82f1c75abd53bce0d63a29edb24820b6619bb2e9.jpg",
+   "rarity": 23.9
+  },
+  {
+   "key": "OGFAC59",
+   "name": "No Photos!",
+   "description": "Got surrounded by enemies while trying to take a picture.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1388590/13e67195a578405be4d7d99084b7dc4f6dcdcaf0.jpg",
+   "rarity": 16.7
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Yakuza 6: The Song of Life",
+   "achievements": [
+    {
+     "apiname": "OGFAC01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Song of Life",
+     "description": "Obtained all other achievements. "
+    },
+    {
+     "apiname": "OGFAC02",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Welcome Back",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC03",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hiroshiman Shadows",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC04",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Her Secret Life",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC05",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A Dead End",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC06",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Priceless Child",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC07",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Secret of Onomichi",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC08",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Cycle of Blood",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC09",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Thank You.",
+     "description": ""
+    },
+    {
+     "apiname": "OGFAC10",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Dragon of Legend",
+     "description": "Completed the game on LEGEND difficulty."
+    },
+    {
+     "apiname": "OGFAC11",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Tell Me a Story",
+     "description": "Completed 10 substories."
+    },
+    {
+     "apiname": "OGFAC12",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hero of the Story",
+     "description": "Completed 40 substories."
+    },
+    {
+     "apiname": "OGFAC13",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Story of My Life",
+     "description": "Completed all substories."
+    },
+    {
+     "apiname": "OGFAC14",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Troubleshooter",
+     "description": "Completed 5 types of Trouble Missions."
+    },
+    {
+     "apiname": "OGFAC15",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "This Is My City",
+     "description": "Completed 20 types of Trouble Missions."
+    },
+    {
+     "apiname": "OGFAC16",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Feeling the Heat",
+     "description": "Activated Extreme Heat Mode 10 times."
+    },
+    {
+     "apiname": "OGFAC17",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Live to Fight Another Day",
+     "description": "Ran away from 10 encounters successfully."
+    },
+    {
+     "apiname": "OGFAC18",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Skill Dabbler",
+     "description": "Obtained 10 skills."
+    },
+    {
+     "apiname": "OGFAC19",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Skill Pro",
+     "description": "Obtained 25 skills."
+    },
+    {
+     "apiname": "OGFAC20",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Skill Master",
+     "description": "Obtained all skills."
+    },
+    {
+     "apiname": "OGFAC21",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Life of the Dragon",
+     "description": "Raised Health to a natural 150."
+    },
+    {
+     "apiname": "OGFAC22",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Strength of the Dragon",
+     "description": "Raised Attack to a natural 150."
+    },
+    {
+     "apiname": "OGFAC23",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Vitality of the Dragon",
+     "description": "Raised Defense to a natural 150."
+    },
+    {
+     "apiname": "OGFAC24",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Speed of the Dragon",
+     "description": "Raised Evade to a natural 150."
+    },
+    {
+     "apiname": "OGFAC25",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Heat of the Dragon",
+     "description": "Raised the Heat Gauge to a natural 150."
+    },
+    {
+     "apiname": "OGFAC26",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Limit Breaker",
+     "description": "Raised all stats to a natural 200."
+    },
+    {
+     "apiname": "OGFAC27",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Peak Kiryu",
+     "description": "Raised all stats to a natural 300."
+    },
+    {
+     "apiname": "OGFAC28",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Amon Defeated",
+     "description": "Defeated Amon on any difficulty."
+    },
+    {
+     "apiname": "OGFAC29",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A Man's Experience",
+     "description": "Obtained 1,000 total experience points."
+    },
+    {
+     "apiname": "OGFAC30",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A Fighter's Experience",
+     "description": "Obtained 10,000 total experience points."
+    },
+    {
+     "apiname": "OGFAC31",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A Dragon's Experience",
+     "description": "Obtained 100,000 total experience points."
+    },
+    {
+     "apiname": "OGFAC32",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Just Getting Started",
+     "description": "Completed 10 items on the Completion List."
+    },
+    {
+     "apiname": "OGFAC33",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Maybe You Can Do It",
+     "description": "Completed 31 items on the Completion List."
+    },
+    {
+     "apiname": "OGFAC34",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You Did It",
+     "description": "Completed 100 items on the Completion List."
+    },
+    {
+     "apiname": "OGFAC35",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Kiryu Clan Founder",
+     "description": "Assembled the Kiryu Clan."
+    },
+    {
+     "apiname": "OGFAC36",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Kiryu Clan Captain",
+     "description": "Reached level 3 in the Kiryu Clan."
+    },
+    {
+     "apiname": "OGFAC37",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Kiryu Clan Patriarch",
+     "description": "Completed the Clan Creator storyline."
+    },
+    {
+     "apiname": "OGFAC38",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Word on the Streets",
+     "description": "Raised the Kiryu Clan's influence to 10,000."
+    },
+    {
+     "apiname": "OGFAC39",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Kiryu Clan Enforcer",
+     "description": "Maxed out a Kiryu Clan leader's stats."
+    },
+    {
+     "apiname": "OGFAC40",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "On the Winning Team",
+     "description": "Achieved 100 victories with the Kiryu Clan."
+    },
+    {
+     "apiname": "OGFAC41",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "What a Player",
+     "description": "Played every minigame."
+    },
+    {
+     "apiname": "OGFAC42",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Dragon of DoGYMa",
+     "description": "Experienced every RIZAP training. "
+    },
+    {
+     "apiname": "OGFAC43",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "I'll Have the Calamari",
+     "description": "Defeated the Emperor Squid."
+    },
+    {
+     "apiname": "OGFAC44",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Where Everybody Knows Your Name",
+     "description": "Reached Beloved Customer rank at Snack New Gaudi."
+    },
+    {
+     "apiname": "OGFAC45",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Club Shine Star",
+     "description": "Requested every hostess."
+    },
+    {
+     "apiname": "OGFAC46",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Internet's Real Purpose",
+     "description": "Chatted with both lovely Live Chat ladies."
+    },
+    {
+     "apiname": "OGFAC47",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "To Be This Good Takes AGES",
+     "description": "Played every Club SEGA game."
+    },
+    {
+     "apiname": "OGFAC48",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "That's Purrecious",
+     "description": "Rescued three stray cats."
+    },
+    {
+     "apiname": "OGFAC49",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Play Ball!",
+     "description": "Won a baseball game."
+    },
+    {
+     "apiname": "OGFAC50",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Dandling Dragon",
+     "description": "Experienced the trials of raising a baby."
+    },
+    {
+     "apiname": "OGFAC51",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "How Fortuitous",
+     "description": "Pulled \"Great Blessing\" at the temple."
+    },
+    {
+     "apiname": "OGFAC52",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Get Out and Stay Out!",
+     "description": "Made a store employee angry at you."
+    },
+    {
+     "apiname": "OGFAC53",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Off the Beaten Path",
+     "description": "Found a secret passage."
+    },
+    {
+     "apiname": "OGFAC54",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Not the Brightest Idea",
+     "description": "Jumped from a dangerously high place."
+    },
+    {
+     "apiname": "OGFAC55",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pretty Tasty",
+     "description": "Activated five types of eatery combos."
+    },
+    {
+     "apiname": "OGFAC56",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Commemorative Photo",
+     "description": "Took a photo of Ono Michio-kun."
+    },
+    {
+     "apiname": "OGFAC57",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Can of Whoop Ass",
+     "description": "Engaged enemies while a drink's effect is active."
+    },
+    {
+     "apiname": "OGFAC58",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Life Through Kiryu's Eyes",
+     "description": "Walked 30 seconds in first-person mode."
+    },
+    {
+     "apiname": "OGFAC59",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "No Photos!",
+     "description": "Got surrounded by enemies while trying to take a picture."
+    }
+   ],
+   "success": true
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "provider": "steam",
+ "title": "Superliminal",
+ "updated": "2026-11-28",
+ "id": "1049410",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 27,
+ "platform": "PC",
+ "icon": "94dafc4a3469aff1c47c5f03f0114e2db2e99e9a",
+ "achievements": [
+  {
+   "key": "AppleOnHead",
+   "name": "Son of Man",
+   "description": "An apple for a head",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/b0253d51274567554d75870fd5d4ef564b73251f.jpg",
+   "rarity": 35.9
+  },
+  {
+   "key": "BeatTheGame",
+   "name": "Wake Up",
+   "description": "Beat the game",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/0934960fedec58ae335ecae489056a4d514af267.jpg",
+   "rarity": 49.9
+  },
+  {
+   "key": "BeatTheGame30Minutes",
+   "name": "Superluminal",
+   "description": "Beat the game in under 30 minutes",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/59a400d6023fccb86a154245ea5c36fa38d4e385.jpg",
+   "rarity": 2
+  },
+  {
+   "key": "BeatTheGame60Minutes",
+   "name": "Speed Runner",
+   "description": "Beat the game in under an hour",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/0cf60006a92211d76e13dd5e30aac9796d394165.jpg",
+   "rarity": 4.1
+  },
+  {
+   "key": "BreakSodaCan",
+   "name": "Sugar Crash",
+   "description": "Break a soda can",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/37f73186b7ecf5947e44a1f9ee94ed6179475645.jpg",
+   "rarity": 42.2
+  },
+  {
+   "key": "ChallengeModeComplete",
+   "name": "Mindful",
+   "description": "Finish all challenges in Challenge Mode",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/e7dd8629386e05e8f7eebebebda00f5b30f6ebca.jpg",
+   "rarity": 2.5
+  },
+  {
+   "key": "ClickAllBlueprints",
+   "name": "Feeling Blue",
+   "description": "Find all blueprints",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/8bbe6f09d3daa02208927d77e18f15d0233663d4.jpg",
+   "hidden": true,
+   "rarity": 2.6
+  },
+  {
+   "key": "ClickAllFireExtinguishers",
+   "name": "Fires Extinguished",
+   "description": "Empty all fire extinguishers",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/f80db2afd64d9ac1d7667c19dbd2f29ea1eb71e0.jpg",
+   "rarity": 2.4
+  },
+  {
+   "key": "CloneAlot",
+   "name": "Why Are You Like This?",
+   "description": "Clone an object way too many times",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/8ac64e41de9ad5bbd67febd64d2b237ab06d7a91.jpg",
+   "rarity": 32.6
+  },
+  {
+   "key": "CollectAllChessPieces",
+   "name": "Chess Master",
+   "description": "Find all secret chess pieces",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/d958fe31aef43bef7dd062cbdd26e2d6021c5675.jpg",
+   "hidden": true,
+   "rarity": 2.6
+  },
+  {
+   "key": "CompleteConstellations",
+   "name": "Stars Align",
+   "description": "Complete all constellations",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/574e5a8e423124d15219fe0e2deb2104f38bd62c.jpg",
+   "hidden": true,
+   "rarity": 2.8
+  },
+  {
+   "key": "DevCommComplete",
+   "name": "Biggest Fan",
+   "description": "Finish the game with developer commentary enabled",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/93a54fd48e5efbce6d2270510223ece8bca8a30e.jpg",
+   "rarity": 3.4
+  },
+  {
+   "key": "DrinkAllSodas",
+   "name": "Soda Connaisseur",
+   "description": "Drink all sodas",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/9d08411b816291b401b2645f82d4cfac5f9d2179.jpg",
+   "rarity": 16.9
+  },
+  {
+   "key": "GrabTrophy",
+   "name": "Polite Recognition",
+   "description": "Find the hidden trophy",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/a6038fe3d9ff1e14a714415da4b89fda9d23e314.jpg",
+   "rarity": 2.7
+  },
+  {
+   "key": "ImportObject",
+   "name": "Contraband",
+   "description": "Import a 3D model into the game",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/909bdd21c59b2350d6f34790abed6b7bf64b516e.jpg",
+   "rarity": 2.4
+  },
+  {
+   "key": "OpticalNook",
+   "name": "Please Use Other Door",
+   "description": "Find the nook in Optical",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/ed5c2fd58729844f1dcbf4d4e162ea39fa14b3f0.jpg",
+   "rarity": 42.4
+  },
+  {
+   "key": "PlayDream",
+   "name": "Dream within a Dream",
+   "description": "Play someone else's dream",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/ecb98f2e7a7a6a0919cf645c9e658fa7f3e0e53f.jpg",
+   "rarity": 3.1
+  },
+  {
+   "key": "PullAllAlarms",
+   "name": "Fire Safety Achieved",
+   "description": "Pull all the fire alarms",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/05232321fc5c27471f59d0605322ea6ef4f22562.jpg",
+   "rarity": 2.4
+  },
+  {
+   "key": "PullOneFireAlarm",
+   "name": "Fire Alarmist",
+   "description": "Pull one fire alarm",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/5432cae4f8a9f449912914ba8de7b1be2edfd763.jpg",
+   "rarity": 82.9
+  },
+  {
+   "key": "PullXFireAlarms",
+   "name": "Expert Fire Alarmist",
+   "description": "Pull enough fire alarms",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/a04e316c84f044d61614871aee7a59e16d0ab6a4.jpg",
+   "rarity": 58.8
+  },
+  {
+   "key": "SodaInRecycling",
+   "name": "Environment Saved!",
+   "description": "Place a soda can in a recycling bin",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/83620183b24a56a15d0636864b3af3dca2effe48.jpg",
+   "hidden": true,
+   "rarity": 17.6
+  },
+  {
+   "key": "SodaInTrash",
+   "name": "Please Recycle",
+   "description": "Put a soda can in the wrong place instead of recycling",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/80cc7d1951f5ea1742388cc31706b04b12750fc9.jpg",
+   "hidden": true,
+   "rarity": 29.1
+  },
+  {
+   "key": "TrashCanReject",
+   "name": "Take Your Trash Elsewhere",
+   "description": "Fail at throwing away trash",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/1c7939dd74929676f0abd5f2816bf86c3da5f6cb.jpg",
+   "rarity": 20.1
+  },
+  {
+   "key": "UploadDream",
+   "name": "Dream Sculptor",
+   "description": "Upload a dream to the workshop",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/3a0a676755bb3ade772461fad7bdc0a86311d9c1.jpg",
+   "rarity": 1.9
+  },
+  {
+   "key": "UploadObject",
+   "name": "Dr. Pierce's Protege",
+   "description": "Contribute an item to the Workshop",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/e18140abe9cb7c643f8d2bf8db5b86d84148f83f.jpg",
+   "rarity": 1.8
+  },
+  {
+   "key": "VaguelyActivated",
+   "name": "Vaguely Activated Achievement",
+   "description": "Congratulations on doing something!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/cce53ea11e18f4cc376fd07df934b736a6688a8d.jpg",
+   "rarity": 7.1
+  },
+  {
+   "key": "WinChessGame",
+   "name": "Kasparov",
+   "description": "Make the last move",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1049410/3d66af697a04c4510ae024a51f16393768a332ea.jpg",
+   "hidden": true,
+   "rarity": 2.4
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Superliminal",
+   "achievements": [
+    {
+     "apiname": "AppleOnHead",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Son of Man",
+     "description": "An apple for a head"
+    },
+    {
+     "apiname": "BreakSodaCan",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sugar Crash",
+     "description": "Break a soda can"
+    },
+    {
+     "apiname": "OpticalNook",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Please Use Other Door",
+     "description": "Find the nook in Optical"
+    },
+    {
+     "apiname": "PullAllAlarms",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fire Safety Achieved",
+     "description": "Pull all the fire alarms"
+    },
+    {
+     "apiname": "PullOneFireAlarm",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fire Alarmist",
+     "description": "Pull one fire alarm"
+    },
+    {
+     "apiname": "SodaInRecycling",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Environment Saved!",
+     "description": ""
+    },
+    {
+     "apiname": "SodaInTrash",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Please Recycle",
+     "description": ""
+    },
+    {
+     "apiname": "TrashCanReject",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Take Your Trash Elsewhere",
+     "description": "Fail at throwing away trash"
+    },
+    {
+     "apiname": "ClickAllFireExtinguishers",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fires Extinguished",
+     "description": "Empty all fire extinguishers"
+    },
+    {
+     "apiname": "ClickAllBlueprints",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Feeling Blue",
+     "description": ""
+    },
+    {
+     "apiname": "CollectAllChessPieces",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Chess Master",
+     "description": ""
+    },
+    {
+     "apiname": "DrinkAllSodas",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Soda Connaisseur",
+     "description": "Drink all sodas"
+    },
+    {
+     "apiname": "BeatTheGame",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Wake Up",
+     "description": "Beat the game"
+    },
+    {
+     "apiname": "BeatTheGame30Minutes",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Superluminal",
+     "description": "Beat the game in under 30 minutes"
+    },
+    {
+     "apiname": "BeatTheGame60Minutes",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Speed Runner",
+     "description": "Beat the game in under an hour"
+    },
+    {
+     "apiname": "VaguelyActivated",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Vaguely Activated Achievement",
+     "description": "Congratulations on doing something!"
+    },
+    {
+     "apiname": "CloneAlot",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Why Are You Like This?",
+     "description": "Clone an object way too many times"
+    },
+    {
+     "apiname": "GrabTrophy",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Polite Recognition",
+     "description": "Find the hidden trophy"
+    },
+    {
+     "apiname": "PullXFireAlarms",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Expert Fire Alarmist",
+     "description": "Pull enough fire alarms"
+    },
+    {
+     "apiname": "WinChessGame",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Kasparov",
+     "description": ""
+    },
+    {
+     "apiname": "CompleteConstellations",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Stars Align",
+     "description": ""
+    },
+    {
+     "apiname": "DevCommComplete",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Biggest Fan",
+     "description": "Finish the game with developer commentary enabled"
+    },
+    {
+     "apiname": "ChallengeModeComplete",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mindful",
+     "description": "Finish all challenges in Challenge Mode"
+    },
+    {
+     "apiname": "UploadObject",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Dr. Pierce's Protege",
+     "description": "Contribute an item to the Workshop"
+    },
+    {
+     "apiname": "ImportObject",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Contraband",
+     "description": "Import a 3D model into the game"
+    },
+    {
+     "apiname": "PlayDream",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Dream within a Dream",
+     "description": "Play someone else's dream"
+    },
+    {
+     "apiname": "UploadDream",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Dream Sculptor",
+     "description": "Upload a dream to the workshop"
+    }
+   ],
+   "success": true
+  }
+ }
+}

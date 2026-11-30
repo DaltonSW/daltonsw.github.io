@@ -1,0 +1,739 @@
+{
+ "provider": "steam",
+ "title": "SteamWorld Heist",
+ "updated": "2026-11-28",
+ "id": "322190",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 47,
+ "platform": "PC",
+ "icon": "5838d342266d56bdf4416d59d35939df5d52b2f0",
+ "achievements": [
+  {
+   "key": "ach_area_heal",
+   "name": "Oh Captain! My Captain!",
+   "description": "Use Area Heal on crew mates other than Piper 10 times.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/147d1173d7d901261a12a0db1322a5386eba1d07.jpg",
+   "rarity": 21.1
+  },
+  {
+   "key": "ach_boss_royalists",
+   "name": "Down with the Queen",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/7e08999a673cfa7ed6ea7e348401432ad1343257.jpg",
+   "hidden": true,
+   "rarity": 23
+  },
+  {
+   "key": "ach_boss_scrappers",
+   "name": "Drop the Chop",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/f0ca3bd95628b4cbeb3fc17bfc627f18677aac27.jpg",
+   "hidden": true,
+   "rarity": 34.1
+  },
+  {
+   "key": "ach_boss_vectron",
+   "name": "Savior of the Universe",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/b8d9dc29dc16f1ce81df2f9e5ccd961302a1a304.jpg",
+   "hidden": true,
+   "rarity": 17.2
+  },
+  {
+   "key": "ach_cause_stun",
+   "name": "Stunning",
+   "description": "Stun 25 enemies.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/3885232e6c86360f1beb28a4cdce68ace744f55b.jpg",
+   "rarity": 4.4
+  },
+  {
+   "key": "ach_deal_damage",
+   "name": "Mayhem",
+   "description": "With one attack: Deal at least 40 damage to enemies.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/19c912cf821ef5a4d8eaf566066841645158ddb0.jpg",
+   "rarity": 8.2
+  },
+  {
+   "key": "ach_difficulty_1",
+   "name": "Easy Like Sunday Morning",
+   "description": "Complete the game in Casual mode.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/eb94072dec7f358ca5cb59c11501b8d2fcad96ae.jpg",
+   "rarity": 17.2
+  },
+  {
+   "key": "ach_difficulty_2",
+   "name": "Ordinary World",
+   "description": "Complete the game in Regular mode.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/7cdf40ea46ccfa19bc09ca3cc2812221e31c4374.jpg",
+   "rarity": 13.7
+  },
+  {
+   "key": "ach_difficulty_3",
+   "name": "Are You Experienced?",
+   "description": "Complete the game in Experienced mode.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/a83bc1cd2ba2aeb6df1e57857959e9ace28b30fa.jpg",
+   "rarity": 9.9
+  },
+  {
+   "key": "ach_difficulty_4",
+   "name": "Shut Out The Light",
+   "description": "Complete the game in Veteran mode.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/3e7865300fbae467eb932fa71197f7ba680d120a.jpg",
+   "rarity": 3.2
+  },
+  {
+   "key": "ach_difficulty_5",
+   "name": "You're The Best Around",
+   "description": "Complete the game in Elite mode.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/6c5ae87e1daeb75024d364173d1bae197d6db5b6.jpg",
+   "rarity": 1.6
+  },
+  {
+   "key": "ach_fen_lightning_dlc01",
+   "name": "Thunderstruck",
+   "description": "Use Fen's Lightning Coil ability to kill 4 enemies with one shot.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/9c9c94da30e139ea103f8efd2be37f21fe27c2cb.jpg",
+   "rarity": 3.1
+  },
+  {
+   "key": "ach_flanker_kill",
+   "name": "Backscratcher",
+   "description": "Use the Flanker ability to kill 50 enemies.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/efe86543016291645ee06f193da2581bf6fa2611.jpg",
+   "rarity": 5.6
+  },
+  {
+   "key": "ach_guts",
+   "name": "No Guts, No Glory",
+   "description": "Get saved by the Guts ability 3 times during one mission.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/616f509011e51742a1d787e053462c9551419955.jpg",
+   "rarity": 1.1
+  },
+  {
+   "key": "ach_hat_collect_1",
+   "name": "Well Hatted",
+   "description": "Collect 15 hats.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/42bbcbd74cabeb7150250e319e66ab5e2ee33f9f.jpg",
+   "rarity": 37.8
+  },
+  {
+   "key": "ach_hat_collect_2",
+   "name": "Mad as a Hatter",
+   "description": "Collect 30 hats.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/ffaa2d72004f5bded10f053c6145e0a461f48be2.jpg",
+   "rarity": 15.6
+  },
+  {
+   "key": "ach_hat_collect_3",
+   "name": "Hats, hats, hats!",
+   "description": "Collect 60 hats.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/2216c198575f94c6faa1f0529c622f0e41f3b4d0.jpg",
+   "rarity": 2.8
+  },
+  {
+   "key": "ach_hat_hunter",
+   "name": "Headgear-hunter",
+   "description": "Shoot off and pick up a rare hat.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/307a3540cc7729df3c3e19d11c6a6493921893e6.jpg",
+   "rarity": 16.4
+  },
+  {
+   "key": "ach_hat_off_hat_on",
+   "name": "Hat-off, Hat-on",
+   "description": "Pick up a hat after yours has been shot off.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/bdadd61d2212c09acb2d9b2c3f21cb78d248c19d.jpg",
+   "rarity": 63.9
+  },
+  {
+   "key": "ach_hat_trick",
+   "name": "Hat-Trick",
+   "description": "Shoot off 3 hats with one attack.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/05c392a9d91d6fc44a25c767b938a38f6a307b44.jpg",
+   "rarity": 4.5
+  },
+  {
+   "key": "ach_hats_animal",
+   "name": "Animal Planet",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/372f1fca99d43e1207ddb0e95f7e2095d98bb9d1.jpg",
+   "hidden": true,
+   "rarity": 1.1
+  },
+  {
+   "key": "ach_hats_dlc01",
+   "name": "Fashionista",
+   "description": "Collect all hats from The Outsider DLC.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/24faa07fbeaf8f090d56fe201f2e90e6921f2f53.jpg",
+   "rarity": 0.9
+  },
+  {
+   "key": "ach_hats_indie_love",
+   "name": "Indie love",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/ca10c56ca87fd410d83e9a8a44c53bc22fe5d515.jpg",
+   "hidden": true,
+   "rarity": 0.8
+  },
+  {
+   "key": "ach_hats_japan",
+   "name": "Big in Japan",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/ac86979f7a580c7c3c44c435e965ccd16bceb4fd.jpg",
+   "hidden": true,
+   "rarity": 1.3
+  },
+  {
+   "key": "ach_hats_kawaii",
+   "name": "Kawaii",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/cd3671c965e2aab29aa92e4a2b986d95c64cf2b5.jpg",
+   "hidden": true,
+   "rarity": 1
+  },
+  {
+   "key": "ach_hats_military",
+   "name": "In a military style",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/b4af42ef594ce5fa058d91cff30c3d492c43b830.jpg",
+   "hidden": true,
+   "rarity": 17.3
+  },
+  {
+   "key": "ach_hats_royal",
+   "name": "Cog save the Queen",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/866e74c582d690d6bf41fb3232380f51f50968a3.jpg",
+   "hidden": true,
+   "rarity": 1.8
+  },
+  {
+   "key": "ach_hats_south_park",
+   "name": "They shunned Kenny :(",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/2416978f4468d86897d40245d56a8f16a6e7abbd.jpg",
+   "hidden": true,
+   "rarity": 0.7
+  },
+  {
+   "key": "ach_jester_dlc01",
+   "name": "Well worth it",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/602aac57e0583fa862f15499bc6b38147ec61810.jpg",
+   "hidden": true,
+   "rarity": 7.3
+  },
+  {
+   "key": "ach_mad_dog",
+   "name": "Just Like Back At The Farm",
+   "description": "During one turn, use Sally's Mad Dog ability to kill 5 enemies.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/07e2e3ead4f0ee90549e03c3f477405c7de56150.jpg",
+   "rarity": 8.4
+  },
+  {
+   "key": "ach_max_level_all",
+   "name": "Madly Maxed",
+   "description": "Reach level 10 with all characters. (DLC not included)",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/936678bc5dd95b3255d2f78ea48bd7782d4afcdc.jpg",
+   "rarity": 2.6
+  },
+  {
+   "key": "ach_max_level_one",
+   "name": "It’s over 9...!",
+   "description": "Reach level 10 with one character. (DLC not included)",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/1de52cbd125e5bde407b083715f6cde9c53e9ac9.jpg",
+   "rarity": 18.8
+  },
+  {
+   "key": "ach_max_ranking_any",
+   "name": "Fields Of Gold",
+   "description": "Complete the game with an all Gold SteamWorld Ranking on any difficulty.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/a14d007aef2f80c56fa5898ae04b4b29ed3487bd.jpg",
+   "rarity": 1.2
+  },
+  {
+   "key": "ach_max_ranking_elite",
+   "name": "Higher Than The Sun",
+   "description": "Complete the game with an all Gold SteamWorld Ranking on Elite.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/dfd4cc9581d34d4ce61b8da399d2eb7379f22bab.jpg",
+   "rarity": 0.8
+  },
+  {
+   "key": "ach_payback_double_shot",
+   "name": "Brass Effect",
+   "description": "Use Payback and Double Shot to kill the foe who triggered Payback.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/88758240f0e1be47d4cf3b583ccf8213befbfe2e.jpg",
+   "rarity": 15.2
+  },
+  {
+   "key": "ach_piercing_shot",
+   "name": "Mr Pierce Pierce Bang Bang",
+   "description": "Damage 5 enemies with the same shot using Valentine’s Piercing Shot ability.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/296ac88709e8c4a786ed845d27f71cd225e6a4d9.jpg",
+   "rarity": 3.9
+  },
+  {
+   "key": "ach_recruit_all",
+   "name": "Full House",
+   "description": "Recruit all available crew mates. (DLC not included)",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/901753d95681e656a5079ecbeb576b3b37d910fc.jpg",
+   "rarity": 21.5
+  },
+  {
+   "key": "ach_recruit_fen_dlc01",
+   "name": "The Outsider",
+   "description": "Recruit Fen.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/cc042ef5b542941094d08091e9d697d2f8d52489.jpg",
+   "rarity": 12.3
+  },
+  {
+   "key": "ach_reputation_dlc01",
+   "name": "Gosh, it’s full of stars!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/38725a8baa9b96064f76e47a745eabd62222f1b5.jpg",
+   "hidden": true,
+   "rarity": 5.5
+  },
+  {
+   "key": "ach_reputation_royalists",
+   "name": "Crème de la Crème",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/6d5c8cf4a639543ecab714e5d9a12c35d2352678.jpg",
+   "hidden": true,
+   "rarity": 17.4
+  },
+  {
+   "key": "ach_reputation_scrappers",
+   "name": "Top of the Heap",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/91df1b1526fa1fd81fe3f35e9a3c4d0d002d3619.jpg",
+   "hidden": true,
+   "rarity": 24
+  },
+  {
+   "key": "ach_reputation_vectron",
+   "name": "Deep Space Superstar",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/b30c57f62fa146974c1c507f8d8d0de77e61f300.jpg",
+   "hidden": true,
+   "rarity": 11.9
+  },
+  {
+   "key": "ach_ricochet_kills",
+   "name": "Bullet Bouncer",
+   "description": "Kill 20 enemies by bouncing bullets, one count per attack.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/26c2011c8a8f637413292ce12636d02923fc638b.jpg",
+   "rarity": 34.3
+  },
+  {
+   "key": "ach_tutorial_complete",
+   "name": "Tutorial Grind",
+   "description": "Complete the tutorial.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/22b427664afc18c09a1970ca9c854dd9794bf730.jpg",
+   "rarity": 82.7
+  },
+  {
+   "key": "ach_tutorial_skip",
+   "name": "Too Cool For School",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/96d45d44491d9cb2fdfb5d658ae73d19eb305ac2.jpg",
+   "hidden": true,
+   "rarity": 3.2
+  },
+  {
+   "key": "ach_unicorn",
+   "name": "(Space) Unicorn",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/6b55ad20e786c52fab9b661dbd57362d27928edf.jpg",
+   "hidden": true,
+   "rarity": 0.9
+  },
+  {
+   "key": "ach_vampire",
+   "name": "Nosferatu",
+   "description": "Use the Vampire ability to restore 10 health during one mission.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/322190/b9344eeff75101f7b2d0d3e08a6faac372601800.jpg",
+   "rarity": 1.7
+  }
+ ],
+ "stats": [
+  {
+   "key": "cntr_flanker_kill"
+  },
+  {
+   "key": "cntr_ricochet_kills"
+  },
+  {
+   "key": "cntr_cause_stun"
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "SteamWorld Heist",
+   "achievements": [
+    {
+     "apiname": "ach_tutorial_complete",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Tutorial Grind",
+     "description": "Complete the tutorial."
+    },
+    {
+     "apiname": "ach_tutorial_skip",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Too Cool For School",
+     "description": ""
+    },
+    {
+     "apiname": "ach_boss_scrappers",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Drop the Chop",
+     "description": ""
+    },
+    {
+     "apiname": "ach_boss_royalists",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Down with the Queen",
+     "description": ""
+    },
+    {
+     "apiname": "ach_boss_vectron",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Savior of the Universe",
+     "description": ""
+    },
+    {
+     "apiname": "ach_difficulty_1",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Easy Like Sunday Morning",
+     "description": "Complete the game in Casual mode."
+    },
+    {
+     "apiname": "ach_difficulty_2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ordinary World",
+     "description": "Complete the game in Regular mode."
+    },
+    {
+     "apiname": "ach_difficulty_3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Are You Experienced?",
+     "description": "Complete the game in Experienced mode."
+    },
+    {
+     "apiname": "ach_difficulty_4",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Shut Out The Light",
+     "description": "Complete the game in Veteran mode."
+    },
+    {
+     "apiname": "ach_difficulty_5",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You're The Best Around",
+     "description": "Complete the game in Elite mode."
+    },
+    {
+     "apiname": "ach_max_ranking_any",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fields Of Gold",
+     "description": "Complete the game with an all Gold SteamWorld Ranking on any difficulty."
+    },
+    {
+     "apiname": "ach_max_ranking_elite",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Higher Than The Sun",
+     "description": "Complete the game with an all Gold SteamWorld Ranking on Elite."
+    },
+    {
+     "apiname": "ach_reputation_scrappers",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Top of the Heap",
+     "description": ""
+    },
+    {
+     "apiname": "ach_reputation_royalists",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Crème de la Crème",
+     "description": ""
+    },
+    {
+     "apiname": "ach_reputation_vectron",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Deep Space Superstar",
+     "description": ""
+    },
+    {
+     "apiname": "ach_recruit_all",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Full House",
+     "description": "Recruit all available crew mates. (DLC not included)"
+    },
+    {
+     "apiname": "ach_max_level_one",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "It’s over 9...!",
+     "description": "Reach level 10 with one character. (DLC not included)"
+    },
+    {
+     "apiname": "ach_max_level_all",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Madly Maxed",
+     "description": "Reach level 10 with all characters. (DLC not included)"
+    },
+    {
+     "apiname": "ach_piercing_shot",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mr Pierce Pierce Bang Bang",
+     "description": "Damage 5 enemies with the same shot using Valentine’s Piercing Shot ability."
+    },
+    {
+     "apiname": "ach_area_heal",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Oh Captain! My Captain!",
+     "description": "Use Area Heal on crew mates other than Piper 10 times."
+    },
+    {
+     "apiname": "ach_payback_double_shot",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Brass Effect",
+     "description": "Use Payback and Double Shot to kill the foe who triggered Payback."
+    },
+    {
+     "apiname": "ach_mad_dog",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Just Like Back At The Farm",
+     "description": "During one turn, use Sally's Mad Dog ability to kill 5 enemies."
+    },
+    {
+     "apiname": "ach_flanker_kill",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Backscratcher",
+     "description": "Use the Flanker ability to kill 50 enemies."
+    },
+    {
+     "apiname": "ach_guts",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "No Guts, No Glory",
+     "description": "Get saved by the Guts ability 3 times during one mission."
+    },
+    {
+     "apiname": "ach_vampire",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Nosferatu",
+     "description": "Use the Vampire ability to restore 10 health during one mission."
+    },
+    {
+     "apiname": "ach_ricochet_kills",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bullet Bouncer",
+     "description": "Kill 20 enemies by bouncing bullets, one count per attack."
+    },
+    {
+     "apiname": "ach_deal_damage",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mayhem",
+     "description": "With one attack: Deal at least 40 damage to enemies."
+    },
+    {
+     "apiname": "ach_cause_stun",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Stunning",
+     "description": "Stun 25 enemies."
+    },
+    {
+     "apiname": "ach_hat_off_hat_on",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hat-off, Hat-on",
+     "description": "Pick up a hat after yours has been shot off."
+    },
+    {
+     "apiname": "ach_hat_hunter",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Headgear-hunter",
+     "description": "Shoot off and pick up a rare hat."
+    },
+    {
+     "apiname": "ach_hat_collect_1",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Well Hatted",
+     "description": "Collect 15 hats."
+    },
+    {
+     "apiname": "ach_hat_collect_2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mad as a Hatter",
+     "description": "Collect 30 hats."
+    },
+    {
+     "apiname": "ach_hat_collect_3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hats, hats, hats!",
+     "description": "Collect 60 hats."
+    },
+    {
+     "apiname": "ach_hat_trick",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hat-Trick",
+     "description": "Shoot off 3 hats with one attack."
+    },
+    {
+     "apiname": "ach_hats_south_park",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "They shunned Kenny :(",
+     "description": ""
+    },
+    {
+     "apiname": "ach_hats_indie_love",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Indie love",
+     "description": ""
+    },
+    {
+     "apiname": "ach_hats_kawaii",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Kawaii",
+     "description": ""
+    },
+    {
+     "apiname": "ach_hats_japan",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Big in Japan",
+     "description": ""
+    },
+    {
+     "apiname": "ach_hats_royal",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Cog save the Queen",
+     "description": ""
+    },
+    {
+     "apiname": "ach_hats_animal",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Animal Planet",
+     "description": ""
+    },
+    {
+     "apiname": "ach_hats_military",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "In a military style",
+     "description": ""
+    },
+    {
+     "apiname": "ach_unicorn",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "(Space) Unicorn",
+     "description": ""
+    },
+    {
+     "apiname": "ach_jester_dlc01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Well worth it",
+     "description": ""
+    },
+    {
+     "apiname": "ach_reputation_dlc01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Gosh, it’s full of stars!",
+     "description": ""
+    },
+    {
+     "apiname": "ach_recruit_fen_dlc01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Outsider",
+     "description": "Recruit Fen."
+    },
+    {
+     "apiname": "ach_fen_lightning_dlc01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Thunderstruck",
+     "description": "Use Fen's Lightning Coil ability to kill 4 enemies with one shot."
+    },
+    {
+     "apiname": "ach_hats_dlc01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fashionista",
+     "description": "Collect all hats from The Outsider DLC."
+    }
+   ],
+   "success": true
+  }
+ }
+}

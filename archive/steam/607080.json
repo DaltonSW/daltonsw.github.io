@@ -1,0 +1,898 @@
+{
+ "provider": "steam",
+ "title": "Psychonauts 2",
+ "updated": "2026-11-28",
+ "id": "607080",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 57,
+ "platform": "PC",
+ "icon": "ac07e34abbee5e3bc4a3b50877effe61ee76b0d9",
+ "achievements": [
+  {
+   "key": "ACH_ALL_BAGGAGE",
+   "name": "You're it!",
+   "description": "Tag all Emotional Baggage",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/4488d5eefc71241ff7e6d5d5326c9629b9c69fac.jpg",
+   "rarity": 13.2
+  },
+  {
+   "key": "ACH_ALL_FIGMENTS",
+   "name": "Figheaded",
+   "description": "Find all Figments",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/d8919f30b73f6207394230a941a0f3dae0079832.jpg",
+   "rarity": 12.9
+  },
+  {
+   "key": "ACH_ALL_VAULTS",
+   "name": "Safecracker",
+   "description": "Crack all Vaults",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/cca478cf7fabc4215991ad227e2a75e459f02b8f.jpg",
+   "rarity": 13.7
+  },
+  {
+   "key": "ACH_ASTRALATHE",
+   "name": "The Relic Room",
+   "description": "Discover the Astralathe",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/18678e01c18e4b4ed9b54ae5eff56de3113546a1.jpg",
+   "hidden": true,
+   "rarity": 40.3
+  },
+  {
+   "key": "ACH_BOBS_BOTTLES",
+   "name": "Bob's Your Uncle",
+   "description": "Empty Bob's Bottles",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/1d11bfc69c6fab0a664cf91a4401116a88914a39.jpg",
+   "hidden": true,
+   "rarity": 37.9
+  },
+  {
+   "key": "ACH_BREAK_3_GRISTOL_GRAMMAPHONES",
+   "name": "Make It Stop!",
+   "description": "Break all 3 Gramaphones in Fatherland Follies",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/eb4e52b8072f0c1923403b471182bc642de8dfee.jpg",
+   "hidden": true,
+   "rarity": 19.6
+  },
+  {
+   "key": "ACH_BURN_3_ENEMIES",
+   "name": "Pyromania",
+   "description": "Pyro 3 enemies at once",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/97da16383f704a69ab5649712068a98a7beb127f.jpg",
+   "rarity": 40.6
+  },
+  {
+   "key": "ACH_BUY_ALL_FILTERS",
+   "name": "You Otto be in Pictures",
+   "description": "Purchase all Otto Shot Filters",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/db38f85650733f873940c42bc39f2d136c1b2de9.jpg",
+   "rarity": 17.4
+  },
+  {
+   "key": "ACH_BUY_ALL_PINS",
+   "name": "Kingpin",
+   "description": "Purchase all Pins",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/60b1bd214542cdbda5eda7102a8cd46654380cf0.jpg",
+   "rarity": 14.3
+  },
+  {
+   "key": "ACH_BUY_ALL_UPGRADES",
+   "name": "Unlimited Power!",
+   "description": "Acquire all Upgrades",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/9103542b1a946fc07447f2d779c623319f06967f.jpg",
+   "rarity": 12.2
+  },
+  {
+   "key": "ACH_BUY_FIRST_UPGRADE",
+   "name": "Extra Credit",
+   "description": "Upgrade your first Badge",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/0dbd350598f6163c681d3e9752407078e286af50.jpg",
+   "rarity": 60.8
+  },
+  {
+   "key": "ACH_CASSIES_COLLECTION",
+   "name": "Archetypal Victory",
+   "description": "Peruse Cassie's Collection",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/f23eb1120cbf85191196b33eb8af9cac4a91081a.jpg",
+   "hidden": true,
+   "rarity": 37.8
+  },
+  {
+   "key": "ACH_COLLECTIVE_UNCONSCIOUS",
+   "name": "Jung at Heart",
+   "description": "Visit the Collective Unconscious",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/fb848d610702cfc6a1b87c66c1e5a690509874f7.jpg",
+   "hidden": true,
+   "rarity": 52.7
+  },
+  {
+   "key": "ACH_COMBINE_CORE",
+   "name": "Core Strength",
+   "description": "Combine PSI Cards with a PSI Core at the Otto-Matic",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/479165d9c1bd21128effdbf981d0a3cbcd49bac7.jpg",
+   "rarity": 67.6
+  },
+  {
+   "key": "ACH_COMPTONS_COOKOFF",
+   "name": "Ram It Down",
+   "description": "Plate Compton's Cookoff",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/2bb516cd385b888c71685ee886c5694a01724efc.jpg",
+   "hidden": true,
+   "rarity": 43.3
+  },
+  {
+   "key": "ACH_CRULLERS_CORRESPONDENCE",
+   "name": "To the Letter",
+   "description": "Deliver Cruller's Correspondence",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/4d3981cc58a1faf1cc54b7c06f859c43a53ee9e2.jpg",
+   "hidden": true,
+   "rarity": 42.2
+  },
+  {
+   "key": "ACH_DELUGE_OF_GRULOVIA",
+   "name": "Finish What Was Started",
+   "description": "Dissolve the Deluge of Grulovia",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/0a43b4775dc4200857eb7ee8ab1ba14b6b01f011.jpg",
+   "hidden": true,
+   "rarity": 35.3
+  },
+  {
+   "key": "ACH_EAT_A_PSIPOP",
+   "name": "Take a Lickin'",
+   "description": "Consume a PSI Pop to restore some mental energy",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/103c06496dc10fcf196f908ee59d69b403aa0042.jpg",
+   "rarity": 71.9
+  },
+  {
+   "key": "ACH_EQUIP_A_PIN",
+   "name": "Pin Drop",
+   "description": "Equip your first Pin",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/74c2d81677ddf83163f3d0db8ed5375426731bc5.jpg",
+   "rarity": 65.1
+  },
+  {
+   "key": "ACH_EQUIP_THREE_PINS",
+   "name": "Pinhead",
+   "description": "Equip 3 Pins at once",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/b1bdfbf4919f0dcd1b9a9d27eb22a48340c372cc.jpg",
+   "rarity": 43.6
+  },
+  {
+   "key": "ACH_FATHERLAND_FOLLIES",
+   "name": "Deluginist Darkness",
+   "description": "Frequent Fatherland Follies",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/a666d44e2cd04b51533e2634ed4cf7ff3039e97d.jpg",
+   "hidden": true,
+   "rarity": 35.7
+  },
+  {
+   "key": "ACH_FILL_BIG_WALLET",
+   "name": "Nest Egg",
+   "description": "Completely fill your Astral Wallet",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/ae96e89366d534ec1421c99d875bf267d1765c2b.jpg",
+   "rarity": 12.2
+  },
+  {
+   "key": "ACH_FIND_A_STRAY_THOUGHT",
+   "name": "Fine Tuning",
+   "description": "Tune in to a Stray Thought",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/5ae0dc81b145b4aeced9afd520a53e5ef6d938ab.jpg",
+   "rarity": 42.4
+  },
+  {
+   "key": "ACH_FIND_FAMILY_CAMP",
+   "name": "Home Run",
+   "description": "Find the Family Camp",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/eefa7ef2d812c8e8cea8e6f4075f217c16e5a7d4.jpg",
+   "rarity": 47.4
+  },
+  {
+   "key": "ACH_FIND_REAL_PANIC_ATTACK",
+   "name": "Duck, Duck, Goose",
+   "description": "Find the real Panic Attack during his Phantom attack",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/2d4932308ef97f1a37aff47ac8017cb91cf54203.jpg",
+   "rarity": 39.9
+  },
+  {
+   "key": "ACH_FORDS_FOLLICLES",
+   "name": "A Little Off the Top",
+   "description": "Treat Ford's Follicles",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/7acd7bfd4858509656752ff8de46c7ebb62b530e.jpg",
+   "hidden": true,
+   "rarity": 44.6
+  },
+  {
+   "key": "ACH_FORD_FRACTURED",
+   "name": "Sane in the Membrane",
+   "description": "Repair Ford Fractured",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/def6cdfa62e057c7ee83c49f196bce26deefadfd.jpg",
+   "hidden": true,
+   "rarity": 40.6
+  },
+  {
+   "key": "ACH_FULLY_UPGRADED_BADGE",
+   "name": "Power Play",
+   "description": "Fully upgrade a Badge",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/d0e80955fee8b8376f73b08a395c42b7331e8ab1.jpg",
+   "rarity": 44.1
+  },
+  {
+   "key": "ACH_FULLY_UPGRADE_DREAMFLUFF_POCKET",
+   "name": "Fluff Nutter",
+   "description": "Max out your Dream Fluff capacity",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/7a9b2556bdb71ead4d22e6d2260ead191837d25a.jpg",
+   "rarity": 22.8
+  },
+  {
+   "key": "ACH_FULLY_UPGRADE_PSIPOP_POCKET",
+   "name": "King of Pop",
+   "description": "Max out your PSI Pop capacity",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/9c540b73ff574b8784f5b925c0aab96dcdb9e046.jpg",
+   "rarity": 22.2
+  },
+  {
+   "key": "ACH_FULLY_UPGRADE_PSITANIUM_POCKET",
+   "name": "PSI Roller",
+   "description": "Upgrade to the Astral Wallet",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/f6195b3d998d9e25066667b693442b2e478263fe.jpg",
+   "rarity": 37.1
+  },
+  {
+   "key": "ACH_GISU_SIDEQUEST",
+   "name": "Good Vibes Only",
+   "description": "Complete Gisu's Psychoseismometer Quest",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/9e477f9524f87f01fb82457016d5ba340d30f30e.jpg",
+   "rarity": 23.7
+  },
+  {
+   "key": "ACH_HIT_ENEMY_WITH_REGRET_ANVIL",
+   "name": "Shared Regret",
+   "description": "Throw a Regret's anvil at another enemy",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/3bbe31e9b6abcccd874428128d579c9ab0d969c2.jpg",
+   "rarity": 45.4
+  },
+  {
+   "key": "ACH_HOLLIS_CLASSROOM",
+   "name": "EVERYBODY Hates Socks with Sandals",
+   "description": "Make a connection in Hollis' Classroom",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/e95e503cf438e38eb67885e0f70cb381a53bf886.jpg",
+   "hidden": true,
+   "rarity": 61
+  },
+  {
+   "key": "ACH_HOLLIS_HOT_STREAK",
+   "name": "High Roller Revelations ",
+   "description": "Cool Hollis' Hot Streak",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/6a3cd8c14d917c9234234b0bd0071cfcea452b6e.jpg",
+   "hidden": true,
+   "rarity": 53.5
+  },
+  {
+   "key": "ACH_LILI_SIDEQUEST",
+   "name": "A Fungus Among Us",
+   "description": "Complete Lili's Request",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/f67ada5617a17f1268b1867ba0727686ea6da273.jpg",
+   "rarity": 26.3
+  },
+  {
+   "key": "ACH_LOBOTOS_LABYRINTH",
+   "name": "Employee of the Year!",
+   "description": "Navigate Loboto's Labyrinth",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/31fd7f5345c55999aed81e1cdcb742473b679d71.jpg",
+   "hidden": true,
+   "rarity": 74.9
+  },
+  {
+   "key": "ACH_LUCKTOPUS",
+   "name": "Know When to Fold'em",
+   "description": "Shut Down the Luctopus",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/0ffebedddaa040e9c3f5fa23ef0115c0a3a908b3.jpg",
+   "hidden": true,
+   "rarity": 54.2
+  },
+  {
+   "key": "ACH_LUCRECIAS_LAMENT",
+   "name": "Tattered Family",
+   "description": "Soothe Lucrecia's Lament",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/53bfcebaffc3200dd9fa2c2b57f49c3903783392.jpg",
+   "hidden": true,
+   "rarity": 36.2
+  },
+  {
+   "key": "ACH_MAILROOM",
+   "name": "Mentee Fresh",
+   "description": "Receive your first assignment",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/06d26f5112e6457513c58bcea91394db00983f00.jpg",
+   "hidden": true,
+   "rarity": 65.9
+  },
+  {
+   "key": "ACH_PSI_KINGS_SENSORIUM",
+   "name": "Feast of the Senses",
+   "description": "Complete PSI King's Sensorium",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/494d34a69e1ef03c1f32be3abfd2a64724cd9653.jpg",
+   "hidden": true,
+   "rarity": 43.3
+  },
+  {
+   "key": "ACH_QUEEPIE_SIDEQUEST",
+   "name": "Dance, Baby, Dance",
+   "description": "Complete Queepie Quest",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/895dfd36925f740603891f074d1e58570cc69db4.jpg",
+   "rarity": 27
+  },
+  {
+   "key": "ACH_RANK10",
+   "name": "Junior Intern",
+   "description": "Achieve Rank 10",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/1a6104e24f06d0f999ae216576572da4dbf5b37b.jpg",
+   "rarity": 58.6
+  },
+  {
+   "key": "ACH_RANK100",
+   "name": "Principal Intern",
+   "description": "Achieve Rank 100",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/720bbecd1b5110ae3d7a445da5affa8f8e39d956.jpg",
+   "rarity": 12.9
+  },
+  {
+   "key": "ACH_RANK2",
+   "name": "Associate Intern",
+   "description": "Achieve Rank 2",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/bf89e1783840b736321a78be72847787107de1e7.jpg",
+   "rarity": 69.3
+  },
+  {
+   "key": "ACH_RANK50",
+   "name": "Senior Intern",
+   "description": "Achieve Rank 50",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/bc73bc0c0bc00f1ec788a2e22c626d82f35e8c86.jpg",
+   "rarity": 37.1
+  },
+  {
+   "key": "ACH_RETURN_JUDGE_GAVEL",
+   "name": "Objection!",
+   "description": "Throw a Judge's gavel back at him",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/0cd41d1aa4a156515d4282139e7b8327f62abc36.jpg",
+   "rarity": 41.3
+  },
+  {
+   "key": "ACH_REVISIT_BRAIN",
+   "name": "Forgot My Keys",
+   "description": "Revisit a brain through the Collective Unconscious",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/ccd7ea2066816ffffbbc92f2ca62767c8987c0b8.jpg",
+   "rarity": 40.6
+  },
+  {
+   "key": "ACH_SCAVENGER_HUNT",
+   "name": "Keep Your Shirt On",
+   "description": "Scavenge all MISSION CRITICAL PSYCHONAUTS ASSETS",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/64328f76a9183071d5806091c740e51ca4c64fda.jpg",
+   "rarity": 15.8
+  },
+  {
+   "key": "ACH_SETUP_AQUATODOME",
+   "name": "Family is in Tents",
+   "description": "Help Dion Setup Aquatodome",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/87255966bd3ac0b6f3089a131085258f7613c227.jpg",
+   "rarity": 39.5
+  },
+  {
+   "key": "ACH_STRIKE_CITY",
+   "name": "Perfect Game",
+   "description": "Bowl Strike City",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/d4bf737ee8bde78ae4e5a57d464bb559a5eefa60.jpg",
+   "hidden": true,
+   "rarity": 42.1
+  },
+  {
+   "key": "ACH_STUN_WITH_TK",
+   "name": "TK-O",
+   "description": "TK throw an object to stun an enemy",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/2351e3979c433daf5a1dd96ae500b5f65ce7cd43.jpg",
+   "rarity": 85.1
+  },
+  {
+   "key": "ACH_TAKE_A_PHOTO",
+   "name": "Shutterbug",
+   "description": "Take a photo with the Otto Shot",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/99f57b84964523f6a917392a1e7e1b73b2b8459c.jpg",
+   "rarity": 27.2
+  },
+  {
+   "key": "ACH_TALK_TO_MILLA",
+   "name": "I'm always here for you, darling!",
+   "description": "Talk to Milla in her Office",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/33d54d3f3f0ef39ffae8a68282f91ccc483526bf.jpg",
+   "rarity": 55.7
+  },
+  {
+   "key": "ACH_TALK_TO_POSTGAME_NONA",
+   "name": "Making Peace",
+   "description": "Return to where it all started",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/0fbe1834597316dc460c788a8e83e5077fab5b18.jpg",
+   "rarity": 18.7
+  },
+  {
+   "key": "ACH_TOMB_OF_THE_SHARKOPHAGUS",
+   "name": "Buried Memories",
+   "description": "Raid the Tomb of the Sharkophagus",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/c5b75efffcd2f190d22621b6cbc9b8cf5e477ddc.jpg",
+   "hidden": true,
+   "rarity": 40.6
+  },
+  {
+   "key": "ACH_USE_DREAMFLUFF",
+   "name": "Hiccup in the Giddyup",
+   "description": "Recover your mental energy with a Dream Fluff",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/607080/d4e3ab932a18a03a2bc660403451ed1c69630246.jpg",
+   "rarity": 30.8
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Psychonauts 2",
+   "achievements": [
+    {
+     "apiname": "ACH_LOBOTOS_LABYRINTH",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Employee of the Year!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_MAILROOM",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mentee Fresh",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_HOLLIS_CLASSROOM",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "EVERYBODY Hates Socks with Sandals",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_LUCKTOPUS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Know When to Fold'em",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_HOLLIS_HOT_STREAK",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "High Roller Revelations ",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_COLLECTIVE_UNCONSCIOUS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Jung at Heart",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_FORD_FRACTURED",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sane in the Membrane",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_COMPTONS_COOKOFF",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ram It Down",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_PSI_KINGS_SENSORIUM",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Feast of the Senses",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_FORDS_FOLLICLES",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A Little Off the Top",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_STRIKE_CITY",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Perfect Game",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_CRULLERS_CORRESPONDENCE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "To the Letter",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_TOMB_OF_THE_SHARKOPHAGUS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Buried Memories",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_ASTRALATHE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Relic Room",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_CASSIES_COLLECTION",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Archetypal Victory",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_BOBS_BOTTLES",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bob's Your Uncle",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_LUCRECIAS_LAMENT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Tattered Family",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_FATHERLAND_FOLLIES",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Deluginist Darkness",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_DELUGE_OF_GRULOVIA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Finish What Was Started",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_FIND_FAMILY_CAMP",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Home Run",
+     "description": "Find the Family Camp"
+    },
+    {
+     "apiname": "ACH_SETUP_AQUATODOME",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Family is in Tents",
+     "description": "Help Dion Setup Aquatodome"
+    },
+    {
+     "apiname": "ACH_QUEEPIE_SIDEQUEST",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Dance, Baby, Dance",
+     "description": "Complete Queepie Quest"
+    },
+    {
+     "apiname": "ACH_GISU_SIDEQUEST",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Good Vibes Only",
+     "description": "Complete Gisu's Psychoseismometer Quest"
+    },
+    {
+     "apiname": "ACH_LILI_SIDEQUEST",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A Fungus Among Us",
+     "description": "Complete Lili's Request"
+    },
+    {
+     "apiname": "ACH_SCAVENGER_HUNT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Keep Your Shirt On",
+     "description": "Scavenge all MISSION CRITICAL PSYCHONAUTS ASSETS"
+    },
+    {
+     "apiname": "ACH_RANK2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Associate Intern",
+     "description": "Achieve Rank 2"
+    },
+    {
+     "apiname": "ACH_RANK10",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Junior Intern",
+     "description": "Achieve Rank 10"
+    },
+    {
+     "apiname": "ACH_RANK50",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Senior Intern",
+     "description": "Achieve Rank 50"
+    },
+    {
+     "apiname": "ACH_RANK100",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Principal Intern",
+     "description": "Achieve Rank 100"
+    },
+    {
+     "apiname": "ACH_BUY_FIRST_UPGRADE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Extra Credit",
+     "description": "Upgrade your first Badge"
+    },
+    {
+     "apiname": "ACH_FULLY_UPGRADED_BADGE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Power Play",
+     "description": "Fully upgrade a Badge"
+    },
+    {
+     "apiname": "ACH_BUY_ALL_UPGRADES",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Unlimited Power!",
+     "description": "Acquire all Upgrades"
+    },
+    {
+     "apiname": "ACH_ALL_VAULTS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Safecracker",
+     "description": "Crack all Vaults"
+    },
+    {
+     "apiname": "ACH_ALL_FIGMENTS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Figheaded",
+     "description": "Find all Figments"
+    },
+    {
+     "apiname": "ACH_ALL_BAGGAGE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You're it!",
+     "description": "Tag all Emotional Baggage"
+    },
+    {
+     "apiname": "ACH_EQUIP_A_PIN",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pin Drop",
+     "description": "Equip your first Pin"
+    },
+    {
+     "apiname": "ACH_EQUIP_THREE_PINS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pinhead",
+     "description": "Equip 3 Pins at once"
+    },
+    {
+     "apiname": "ACH_BUY_ALL_PINS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Kingpin",
+     "description": "Purchase all Pins"
+    },
+    {
+     "apiname": "ACH_USE_DREAMFLUFF",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hiccup in the Giddyup",
+     "description": "Recover your mental energy with a Dream Fluff"
+    },
+    {
+     "apiname": "ACH_FULLY_UPGRADE_PSITANIUM_POCKET",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "PSI Roller",
+     "description": "Upgrade to the Astral Wallet"
+    },
+    {
+     "apiname": "ACH_FULLY_UPGRADE_DREAMFLUFF_POCKET",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fluff Nutter",
+     "description": "Max out your Dream Fluff capacity"
+    },
+    {
+     "apiname": "ACH_FULLY_UPGRADE_PSIPOP_POCKET",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "King of Pop",
+     "description": "Max out your PSI Pop capacity"
+    },
+    {
+     "apiname": "ACH_BUY_ALL_FILTERS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You Otto be in Pictures",
+     "description": "Purchase all Otto Shot Filters"
+    },
+    {
+     "apiname": "ACH_TAKE_A_PHOTO",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Shutterbug",
+     "description": "Take a photo with the Otto Shot"
+    },
+    {
+     "apiname": "ACH_FIND_A_STRAY_THOUGHT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fine Tuning",
+     "description": "Tune in to a Stray Thought"
+    },
+    {
+     "apiname": "ACH_FILL_BIG_WALLET",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Nest Egg",
+     "description": "Completely fill your Astral Wallet"
+    },
+    {
+     "apiname": "ACH_EAT_A_PSIPOP",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Take a Lickin'",
+     "description": "Consume a PSI Pop to restore some mental energy"
+    },
+    {
+     "apiname": "ACH_COMBINE_CORE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Core Strength",
+     "description": "Combine PSI Cards with a PSI Core at the Otto-Matic"
+    },
+    {
+     "apiname": "ACH_RETURN_JUDGE_GAVEL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Objection!",
+     "description": "Throw a Judge's gavel back at him"
+    },
+    {
+     "apiname": "ACH_STUN_WITH_TK",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "TK-O",
+     "description": "TK throw an object to stun an enemy"
+    },
+    {
+     "apiname": "ACH_FIND_REAL_PANIC_ATTACK",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Duck, Duck, Goose",
+     "description": "Find the real Panic Attack during his Phantom attack"
+    },
+    {
+     "apiname": "ACH_HIT_ENEMY_WITH_REGRET_ANVIL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Shared Regret",
+     "description": "Throw a Regret's anvil at another enemy"
+    },
+    {
+     "apiname": "ACH_BURN_3_ENEMIES",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pyromania",
+     "description": "Pyro 3 enemies at once"
+    },
+    {
+     "apiname": "ACH_TALK_TO_MILLA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "I'm always here for you, darling!",
+     "description": "Talk to Milla in her Office"
+    },
+    {
+     "apiname": "ACH_REVISIT_BRAIN",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Forgot My Keys",
+     "description": "Revisit a brain through the Collective Unconscious"
+    },
+    {
+     "apiname": "ACH_BREAK_3_GRISTOL_GRAMMAPHONES",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Make It Stop!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_TALK_TO_POSTGAME_NONA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Making Peace",
+     "description": "Return to where it all started"
+    }
+   ],
+   "success": true
+  }
+ }
+}

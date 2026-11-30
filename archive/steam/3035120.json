@@ -1,0 +1,428 @@
+{
+ "provider": "steam",
+ "title": "Is This Seat Taken?",
+ "updated": "2026-11-28",
+ "id": "3035120",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 26,
+ "platform": "PC",
+ "icon": "faa2296db1c74a0fdb43a45595f923578585ae11",
+ "achievements": [
+  {
+   "key": "ACH_ALLPERFECT",
+   "name": "Movie star!",
+   "description": "Complete all levels with a perfect score",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/87db6c666e83d5079e7ab89252e3a6c988bd684d.jpg",
+   "hidden": true,
+   "rarity": 28.5
+  },
+  {
+   "key": "ACH_BALL",
+   "name": "You'll never walk alone",
+   "description": "Make the fans chant and kick the ball",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/45fefa7d021a9f0f8be33eba89402f3e33476aab.jpg",
+   "rarity": 28.1
+  },
+  {
+   "key": "ACH_COM_CITY_01",
+   "name": "A tour of Barcelona",
+   "description": "Complete 5 levels in Barcelona",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/265d3a98c63eef95b45c05c32971033e5a707a56.jpg",
+   "hidden": true,
+   "rarity": 93.3
+  },
+  {
+   "key": "ACH_COM_CITY_02",
+   "name": "A tour of Brussels",
+   "description": "Complete 5 levels in Brussels",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/92edbedb092985e7bf5d6107fdf50633d0a7e21e.jpg",
+   "hidden": true,
+   "rarity": 73.7
+  },
+  {
+   "key": "ACH_COM_CITY_03",
+   "name": "A tour of London",
+   "description": "Complete 6 levels in London",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/47c3fc191f4d3c7b6e646bce9d4f0f8a3c6851f0.jpg",
+   "hidden": true,
+   "rarity": 52.7
+  },
+  {
+   "key": "ACH_COM_CITY_04",
+   "name": "A tour of New York",
+   "description": "Complete 6 levels in New York",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/cc05dee155f88f51b43079c6fa6f8ec4291f5cd2.jpg",
+   "hidden": true,
+   "rarity": 38.8
+  },
+  {
+   "key": "ACH_COM_CITY_05",
+   "name": "My first movie!",
+   "description": "Complete all main story levels",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/b6ab007956e9a5c61612693225804facb024eaa3.jpg",
+   "hidden": true,
+   "rarity": 30.9
+  },
+  {
+   "key": "ACH_DRAWER",
+   "name": "Grab a pen",
+   "description": "Open the desk drawer in the classroom",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/e1eae50b6ff8f2bcfcd91ffd1cae0acc6fb37cbf.jpg",
+   "rarity": 32.6
+  },
+  {
+   "key": "ACH_DUCK",
+   "name": "Duck, duck, goose!",
+   "description": "Turn the duck around",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/edd78841282e6490cca282f952056bc63cb13931.jpg",
+   "rarity": 35.9
+  },
+  {
+   "key": "ACH_MEET_ALEXIS",
+   "name": "Meet Alexis!",
+   "description": "View any scene with Alexis",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/9b9b95e1d9d66c7179923e3fc1d07802f0f118b7.jpg",
+   "rarity": 96.4
+  },
+  {
+   "key": "ACH_MEET_DREW",
+   "name": "Meet Drew!",
+   "description": "View any scene with Drew",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/8aaa244d85a2577ea2583046ab8fa929890b1c1b.jpg",
+   "hidden": true,
+   "rarity": 40.7
+  },
+  {
+   "key": "ACH_MEET_KODA",
+   "name": "Meet Koda!",
+   "description": "View any scene with Koda",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/bc7c8b42c12083aa8536a1e10ebc293a8912d2ce.jpg",
+   "hidden": true,
+   "rarity": 55.7
+  },
+  {
+   "key": "ACH_MEET_LUCA",
+   "name": "Meet Luca!",
+   "description": "View any scene with Luca",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/80a4730c05699f66a042493b7fda7547ad2a4313.jpg",
+   "hidden": true,
+   "rarity": 81.5
+  },
+  {
+   "key": "ACH_MEET_NAT",
+   "name": "Meet Nat!",
+   "description": "View any scene with Nat",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/df1930023f037ca1d61b73a3a5f5f4ce3637605a.jpg",
+   "rarity": 97.6
+  },
+  {
+   "key": "ACH_MEET_VAL",
+   "name": "Meet Val!",
+   "description": "View any scene with Val",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/934353de59b464dbd4acaa3a39ae9a7faecd3ed5.jpg",
+   "hidden": true,
+   "rarity": 80.8
+  },
+  {
+   "key": "ACH_MUSIC_BAD",
+   "name": "Make some noise!",
+   "description": "Make the concert sound bad",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/59d81202d3bb09acef7706dc89a345b68541449b.jpg",
+   "rarity": 30.1
+  },
+  {
+   "key": "ACH_SANDCASTLE",
+   "name": "Do you wanna build a sandcastle?",
+   "description": "Build a sandcastle",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/f042b1de1fe26fc21b2d9b173e2dfd9287d8925b.jpg",
+   "rarity": 25
+  },
+  {
+   "key": "ACH_SPECIAL_CITY_01",
+   "name": "Another level? Cool!",
+   "description": "Unlock Barcelona's special level",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/47b690cd4573c2e5f58be84527eb070f7ce20086.jpg",
+   "hidden": true,
+   "rarity": 91.6
+  },
+  {
+   "key": "ACH_SPECIAL_CITY_02",
+   "name": "A day at the park",
+   "description": "Unlock Brussels's special level",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/3d764312175c9797a2500fe4aaba706065aefd83.jpg",
+   "hidden": true,
+   "rarity": 71.3
+  },
+  {
+   "key": "ACH_SPECIAL_CITY_03",
+   "name": "Night at the Museum",
+   "description": "Unlock London's special level",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/d4ed28e4f037ff0d9dcf914117e19839711ae3bb.jpg",
+   "hidden": true,
+   "rarity": 50.4
+  },
+  {
+   "key": "ACH_SPECIAL_CITY_04",
+   "name": "First dates",
+   "description": "Unlock New York's special level",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/d6bb1e0673731f2f6b87b5caa37fb3004d875e81.jpg",
+   "hidden": true,
+   "rarity": 37.3
+  },
+  {
+   "key": "ACH_SPECIAL_CITY_05",
+   "name": "Mediterranean",
+   "description": "Unlock the final city's special level",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/07437596f330a6bb2995fd18708ac51b49a38609.jpg",
+   "hidden": true,
+   "rarity": 30.1
+  },
+  {
+   "key": "ACH_TOUCH_INT",
+   "name": "Boing!",
+   "description": "Interact with an object",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/7994d8e5d281227dc1529035d7303d51c6a8f616.jpg",
+   "rarity": 82.8
+  },
+  {
+   "key": "ACH_TRASH",
+   "name": "Time to take out the trash!",
+   "description": "Interact with a trash can repeatedly",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/019bad5b2b0d93ee4c24b17fd0f4fd2eddacb405.jpg",
+   "rarity": 43.4
+  },
+  {
+   "key": "ACH_WAKE_UP",
+   "name": "Are we there yet?",
+   "description": "Wake a sleeping person",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/e7139320481006467fe0a75d80dc332f05d8d610.jpg",
+   "rarity": 93.3
+  },
+  {
+   "key": "ACH_WINE",
+   "name": "Whoops!",
+   "description": "Knock over a bottle",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3035120/0bbd5e019b602449a567856c69573c85ca81c0c1.jpg",
+   "rarity": 38.5
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Is This Seat Taken?",
+   "achievements": [
+    {
+     "apiname": "ACH_SPECIAL_CITY_01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Another level? Cool!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_COM_CITY_01",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A tour of Barcelona",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_COM_CITY_02",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A tour of Brussels",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_SPECIAL_CITY_02",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A day at the park",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_COM_CITY_03",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A tour of London",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_SPECIAL_CITY_03",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Night at the Museum",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_COM_CITY_04",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A tour of New York",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_SPECIAL_CITY_04",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "First dates",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_COM_CITY_05",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "My first movie!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_SPECIAL_CITY_05",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mediterranean",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_ALLPERFECT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Movie star!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_MEET_NAT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Meet Nat!",
+     "description": "View any scene with Nat"
+    },
+    {
+     "apiname": "ACH_MEET_ALEXIS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Meet Alexis!",
+     "description": "View any scene with Alexis"
+    },
+    {
+     "apiname": "ACH_MEET_VAL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Meet Val!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_MEET_LUCA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Meet Luca!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_MEET_KODA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Meet Koda!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_MEET_DREW",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Meet Drew!",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_TOUCH_INT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Boing!",
+     "description": "Interact with an object"
+    },
+    {
+     "apiname": "ACH_TRASH",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Time to take out the trash!",
+     "description": "Interact with a trash can repeatedly"
+    },
+    {
+     "apiname": "ACH_WINE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Whoops!",
+     "description": "Knock over a bottle"
+    },
+    {
+     "apiname": "ACH_DUCK",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Duck, duck, goose!",
+     "description": "Turn the duck around"
+    },
+    {
+     "apiname": "ACH_DRAWER",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Grab a pen",
+     "description": "Open the desk drawer in the classroom"
+    },
+    {
+     "apiname": "ACH_SANDCASTLE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Do you wanna build a sandcastle?",
+     "description": "Build a sandcastle"
+    },
+    {
+     "apiname": "ACH_MUSIC_BAD",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Make some noise!",
+     "description": "Make the concert sound bad"
+    },
+    {
+     "apiname": "ACH_WAKE_UP",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Are we there yet?",
+     "description": "Wake a sleeping person"
+    },
+    {
+     "apiname": "ACH_BALL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You'll never walk alone",
+     "description": "Make the fans chant and kick the ball"
+    }
+   ],
+   "success": true
+  }
+ }
+}

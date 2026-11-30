@@ -1,0 +1,417 @@
+{
+ "provider": "steam",
+ "title": "Whispers of a Machine",
+ "updated": "2026-11-28",
+ "id": "631570",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 25,
+ "platform": "PC",
+ "icon": "724e915a82f479235e9edcba1b0efde0abe8b594",
+ "achievements": [
+  {
+   "key": "CaffeineAddict",
+   "name": "Whispers of a Coffee Machine",
+   "description": "Had at least one daily cup of joe",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/b9175ddd27917aa43e2f4e06f768a143a707fb26.jpg",
+   "hidden": true,
+   "rarity": 10.3
+  },
+  {
+   "key": "Careerist",
+   "name": "Careerist",
+   "description": "Parenthood wasn't in the cards",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/d7781d322aa1072a6d6f28e902b9d331ba112879.jpg",
+   "hidden": true,
+   "rarity": 8
+  },
+  {
+   "key": "Caregiver",
+   "name": "Caregiver",
+   "description": "Gave the child a loving home",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/b76dc66558eb7d7502d1a626a643597ff8122218.jpg",
+   "hidden": true,
+   "rarity": 22.5
+  },
+  {
+   "key": "CaseClosed",
+   "name": "Case Closed",
+   "description": "Finished the game",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/f9509ec5bab95848090c53e72e0499129841c33a.jpg",
+   "rarity": 38.7
+  },
+  {
+   "key": "CloseCall",
+   "name": "Close Call",
+   "description": "Alex almost had his way",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/e44b266d7c5a2e3c2e77f4435b3da1ad3cb2688b.jpg",
+   "hidden": true,
+   "rarity": 3.9
+  },
+  {
+   "key": "CompulsiveReturner",
+   "name": "Serial Returner",
+   "description": "That was anti-kleptoclimactic",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/73726d4e35563e39fe364cca067cf0b0166c368f.jpg",
+   "hidden": true,
+   "rarity": 6.6
+  },
+  {
+   "key": "Environmentalist",
+   "name": "Environmentalist",
+   "description": "Left the recycling center in an eco-friendly fashion",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/a4902b098646ecbe9d83fdba23536b51add21947.jpg",
+   "hidden": true,
+   "rarity": 17.7
+  },
+  {
+   "key": "Harbinger",
+   "name": "Singularity-Minded",
+   "description": "Hail Huldra",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/e32ab9a317b88038403c9e050a0ccfbe936e4060.jpg",
+   "hidden": true,
+   "rarity": 16.2
+  },
+  {
+   "key": "Memento",
+   "name": "Memento",
+   "description": "Katarina will remember that",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/c257dab1a9f5e3c3c3a40546c2c5b71a80681f2f.jpg",
+   "hidden": true,
+   "rarity": 25
+  },
+  {
+   "key": "MixedMethods",
+   "name": "Mixed Methods",
+   "description": "Mismatched augs were your cup of tea",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/5b5d41cddc9323bae3125d09e93792e78f7cecf5.jpg",
+   "hidden": true,
+   "rarity": 14
+  },
+  {
+   "key": "Museophile",
+   "name": "Museophile",
+   "description": "Took your sweet time at the exhibition",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/216cf2737881fab28cc2bdec9d0c912a3b76219a.jpg",
+   "hidden": true,
+   "rarity": 24.5
+  },
+  {
+   "key": "NoSodaForYou",
+   "name": "Whispers of a Soda Machine",
+   "description": "Failed to get that hundred-year-old soda",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/8f8ef5b6c449b193f17fe7ae388dd608e300996f.jpg",
+   "hidden": true,
+   "rarity": 13.1
+  },
+  {
+   "key": "PassiveSmoking",
+   "name": "Passive Smoking Redux",
+   "description": "Passively smoked whatever Rolf was having",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/522d14fccda1a2d2de49bdd875370d387707f2c1.jpg",
+   "hidden": true,
+   "rarity": 11.3
+  },
+  {
+   "key": "PathOfBaldr",
+   "name": "Path of Baldr",
+   "description": "Finished the game empathically",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/f0d73a662eb5d9c6ed8d0f6601455f82907660ba.jpg",
+   "rarity": 23
+  },
+  {
+   "key": "PathOfFrigg",
+   "name": "Path of Frigg",
+   "description": "Finished the game analytically",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/2ebc2172f0add6389b2bcfdb5097519a2339e6ef.jpg",
+   "rarity": 15.3
+  },
+  {
+   "key": "PathOfTyr",
+   "name": "Path of Tyr",
+   "description": "Finished the game assertively",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/09ec75af99cb37979d714d14026fd771b51bfc27.jpg",
+   "rarity": 7.6
+  },
+  {
+   "key": "PickTheBaby",
+   "name": "Pick the Baby",
+   "description": "Gave the baby a name fit for a pet",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/c598696dcea9236a1d6cb51147b1bf0796e4b306.jpg",
+   "hidden": true,
+   "rarity": 31
+  },
+  {
+   "key": "Reassembled",
+   "name": "Reassembled",
+   "description": "Gave Karl the finger",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/a0b3e00165a646bb2a4ab1102e3107d603db2f1e.jpg",
+   "hidden": true,
+   "rarity": 5.2
+  },
+  {
+   "key": "SharpEyed",
+   "name": "Sharp-Eyed",
+   "description": "Discovered a devious device of death",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/addd74d17ac307c51d95f7da67da7241705cd303.jpg",
+   "hidden": true,
+   "rarity": 39.4
+  },
+  {
+   "key": "SneakAttack",
+   "name": "Sneak Attack",
+   "description": "Ambushed the ambusher",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/08236171726e3384673cc9ed3a6b146912bd1c1a.jpg",
+   "hidden": true,
+   "rarity": 6
+  },
+  {
+   "key": "UnleashTheWolf",
+   "name": "Unleash the Wolf",
+   "description": "Wiped the mainframe with the Fenrir Protocol",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/59090188841e78ba3e3d77273164e20a7dbe3c47.jpg",
+   "hidden": true,
+   "rarity": 27.2
+  },
+  {
+   "key": "UnlockAugs",
+   "name": "Power Overwhelming",
+   "description": "Unlocked a full set of augmentations",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/4b90eabab8ff44585511ae80baa2a6c364e8bd22.jpg",
+   "rarity": 39.6
+  },
+  {
+   "key": "UnlockTier2",
+   "name": "Hidden Potential",
+   "description": "Unlocked a new augmentation",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/d53edf90edbc6ac04cca1ad1108a3c2e2f1ad7cc.jpg",
+   "rarity": 47.5
+  },
+  {
+   "key": "WhatSuspect",
+   "name": "Babysitter",
+   "description": "Prioritized installing the nutrient canister over pursuing Katarina",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/c2fd0415002b5b6a9656b461a97dc917f4229d39.jpg",
+   "hidden": true,
+   "rarity": 24.5
+  },
+  {
+   "key": "Whodunnit",
+   "name": "Whodunnit",
+   "description": "What monster could be responsible for such a heinous crime?",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/631570/606fb729ea46bb841b09a03831495803c618153d.jpg",
+   "hidden": true,
+   "rarity": 11.6
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Whispers of a Machine",
+   "achievements": [
+    {
+     "apiname": "CaseClosed",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Case Closed",
+     "description": "Finished the game"
+    },
+    {
+     "apiname": "PathOfTyr",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Path of Tyr",
+     "description": "Finished the game assertively"
+    },
+    {
+     "apiname": "PathOfFrigg",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Path of Frigg",
+     "description": "Finished the game analytically"
+    },
+    {
+     "apiname": "PathOfBaldr",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Path of Baldr",
+     "description": "Finished the game empathically"
+    },
+    {
+     "apiname": "UnlockTier2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hidden Potential",
+     "description": "Unlocked a new augmentation"
+    },
+    {
+     "apiname": "UnlockAugs",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Power Overwhelming",
+     "description": "Unlocked a full set of augmentations"
+    },
+    {
+     "apiname": "Harbinger",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Singularity-Minded",
+     "description": ""
+    },
+    {
+     "apiname": "UnleashTheWolf",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Unleash the Wolf",
+     "description": ""
+    },
+    {
+     "apiname": "Caregiver",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Caregiver",
+     "description": ""
+    },
+    {
+     "apiname": "Careerist",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Careerist",
+     "description": ""
+    },
+    {
+     "apiname": "MixedMethods",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mixed Methods",
+     "description": ""
+    },
+    {
+     "apiname": "NoSodaForYou",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Whispers of a Soda Machine",
+     "description": ""
+    },
+    {
+     "apiname": "PassiveSmoking",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Passive Smoking Redux",
+     "description": ""
+    },
+    {
+     "apiname": "Reassembled",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Reassembled",
+     "description": ""
+    },
+    {
+     "apiname": "SharpEyed",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sharp-Eyed",
+     "description": ""
+    },
+    {
+     "apiname": "Environmentalist",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Environmentalist",
+     "description": ""
+    },
+    {
+     "apiname": "WhatSuspect",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Babysitter",
+     "description": ""
+    },
+    {
+     "apiname": "PickTheBaby",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pick the Baby",
+     "description": ""
+    },
+    {
+     "apiname": "Museophile",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Museophile",
+     "description": ""
+    },
+    {
+     "apiname": "SneakAttack",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sneak Attack",
+     "description": ""
+    },
+    {
+     "apiname": "Memento",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Memento",
+     "description": ""
+    },
+    {
+     "apiname": "CompulsiveReturner",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Serial Returner",
+     "description": ""
+    },
+    {
+     "apiname": "CaffeineAddict",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Whispers of a Coffee Machine",
+     "description": ""
+    },
+    {
+     "apiname": "Whodunnit",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Whodunnit",
+     "description": ""
+    },
+    {
+     "apiname": "CloseCall",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Close Call",
+     "description": ""
+    }
+   ],
+   "success": true
+  }
+ }
+}

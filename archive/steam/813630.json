@@ -1,0 +1,1527 @@
+{
+ "provider": "steam",
+ "title": "Supraland",
+ "updated": "2026-11-28",
+ "id": "813630",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 98,
+ "platform": "PC",
+ "icon": "e5def2d820a777ad0408249b8fa5deffae645d19",
+ "achievements": [
+  {
+   "key": "AllChests",
+   "name": "All Chests",
+   "description": "OCD fixed",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/323be58eedf118bbb581649b48719f7d2f5c4cb3.jpg",
+   "rarity": 10.7
+  },
+  {
+   "key": "AllGraves",
+   "name": "Poor ancestors",
+   "description": "All Spawn Points Destroyed",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/92df05ba93e3df17535ed6d8864be53043820b01.jpg",
+   "rarity": 11
+  },
+  {
+   "key": "AllHeroes",
+   "name": "Shelf filled",
+   "description": "Found all dead heroes",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/9ec383c4973b9a6ec5d268a817c5a35210af5d8f.jpg",
+   "rarity": 11.7
+  },
+  {
+   "key": "All_Shells",
+   "name": "All Shells",
+   "description": "Found all magic shells",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/611862f163dfa0624fc651ebd8d08c4400c44e12.jpg",
+   "rarity": 36.7
+  },
+  {
+   "key": "Armor",
+   "name": "Armor",
+   "description": "Found Armor",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/e4f55f96325610acb274df0922947fed063dff9d.jpg",
+   "rarity": 57.1
+  },
+  {
+   "key": "BallShooter",
+   "name": "DLC: Green Bird",
+   "description": "The power of the green ball throw",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/f3c37197b05985b00b21d199504a2a216672b1e7.jpg",
+   "hidden": true,
+   "rarity": 58.5
+  },
+  {
+   "key": "BasementRobbery",
+   "name": "DLC: Basement Robbery",
+   "description": "Monsters cleared",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/10ed263dfb682ab85cde80e102305ec4c40f8bd0.jpg",
+   "hidden": true,
+   "rarity": 52.7
+  },
+  {
+   "key": "Beam",
+   "name": "Beam",
+   "description": "I can now draw purple lines",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/be3ed236023b53fbbd7044b8785e0843e28d03d2.jpg",
+   "rarity": 37.1
+  },
+  {
+   "key": "BeatTheBigOne",
+   "name": "Rattle Hag",
+   "description": "He was just big",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ae839c2b7c5969687a76a83e46845ba2fa8d8716.jpg",
+   "rarity": 39.5
+  },
+  {
+   "key": "BirdsongCourier",
+   "name": "DLC: Birds",
+   "description": "Good to have!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/f3c37197b05985b00b21d199504a2a216672b1e7.jpg",
+   "rarity": 39.1
+  },
+  {
+   "key": "BlueKing",
+   "name": "Blue King's lair",
+   "description": "Arrived in the throne room, finally...",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/9961ea9f316cafbf36779a15b025f2544c1988d0.jpg",
+   "rarity": 31.3
+  },
+  {
+   "key": "Buckle",
+   "name": "Buckle",
+   "description": "Found yourself a shiny new accessoire",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/11618de58dc8675066518f4dfeaf6da257fa7043.jpg",
+   "rarity": 42.6
+  },
+  {
+   "key": "Burglar1",
+   "name": "DLC: Rooftop Chase",
+   "description": "Burglar got away",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ff640959c3589aa796db091db5105122fe5a5752.jpg",
+   "hidden": true,
+   "rarity": 54.1
+  },
+  {
+   "key": "Burglar2",
+   "name": "DLC: Home Invasion",
+   "description": "Burglar got away again",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ff640959c3589aa796db091db5105122fe5a5752.jpg",
+   "hidden": true,
+   "rarity": 52.3
+  },
+  {
+   "key": "Burglar3",
+   "name": "DLC: The palace job",
+   "description": "Burglar got away again again",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ff640959c3589aa796db091db5105122fe5a5752.jpg",
+   "hidden": true,
+   "rarity": 51.3
+  },
+  {
+   "key": "Burglar4",
+   "name": "DLC: A Criminal Revealed",
+   "description": "Burglar did not get away!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ff640959c3589aa796db091db5105122fe5a5752.jpg",
+   "hidden": true,
+   "rarity": 46
+  },
+  {
+   "key": "Carrotgarden",
+   "name": "Payback",
+   "description": "Nom nom nom nom",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/7e84dd4d74f3c798d15feb10b68d0e982a8e0be6.jpg",
+   "rarity": 31
+  },
+  {
+   "key": "CoinsBack",
+   "name": "Got the coins back",
+   "description": "So many coins...",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ed11d75400b0f7233400dc32c251924253a5c97f.jpg",
+   "rarity": 31.2
+  },
+  {
+   "key": "Crash2",
+   "name": "DLC: Crashed again",
+   "description": "But I saw the credits rolling...",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/6441dfbabc37e4b86790e216652a9a9f3003149f.jpg",
+   "hidden": true,
+   "rarity": 54
+  },
+  {
+   "key": "Crash3",
+   "name": "DLC: Crashed again (again)",
+   "description": "Professionals",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/8d3143394d9659c56ddf8df548d4e495349ad7a9.jpg",
+   "hidden": true,
+   "rarity": 52
+  },
+  {
+   "key": "Crash4",
+   "name": "DLC: Crashed for the final time!",
+   "description": "It's science",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/5d2b910450c7e6ee3718095a04abf2bb6a9bbf58.jpg",
+   "hidden": true,
+   "rarity": 49.6
+  },
+  {
+   "key": "Crash5",
+   "name": "DLC: Crashed for the final time (again)",
+   "description": "Rocket Science",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/2b2f53f8a62fd2693109589f199037ae595a2e54.jpg",
+   "hidden": true,
+   "rarity": 47.7
+  },
+  {
+   "key": "Crashed",
+   "name": "DLC: Crashed",
+   "description": "The start of the adventure",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ad482b99baac912539ecd162a75f8494c89449a1.jpg",
+   "hidden": true,
+   "rarity": 63.8
+  },
+  {
+   "key": "CrossedWall",
+   "name": "DLC: South of the wall",
+   "description": "Crossed the wall",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/dd4065e0b322ebb2b21b24c1ee19aa7c6e4857c0.jpg",
+   "hidden": true,
+   "rarity": 47
+  },
+  {
+   "key": "Deserved",
+   "name": "Well deserved",
+   "description": "He had it coming...",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/58a3259f672513800a3532bdec32a3d96262130a.jpg",
+   "rarity": 21
+  },
+  {
+   "key": "DiscoveringtheGlobe",
+   "name": "DLC: Discovering the Globe",
+   "description": "So round...",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/3a0ce3ca01c552886b9ce132bd13735b8ce7d0fc.jpg",
+   "hidden": true,
+   "rarity": 58.3
+  },
+  {
+   "key": "DoubleHealth",
+   "name": "Double Health",
+   "description": "Fruits give you double health",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/b6cdca12dcfc057dd815f706c33d21aae1267538.jpg",
+   "rarity": 40.7
+  },
+  {
+   "key": "Doublejump",
+   "name": "Double Jump",
+   "description": "Bought Double Jump Upgrade",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/3fc4a46dfc76d1060d2ed9ec7b00892cd6f688e8.jpg",
+   "rarity": 73.4
+  },
+  {
+   "key": "FireFlies",
+   "name": "Fire Flies",
+   "description": "Burned some wood",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/3045ecad10f5a932c7c6a2c048055b5c106a0a49.jpg",
+   "rarity": 29.1
+  },
+  {
+   "key": "Firepipe",
+   "name": "Through the fire pipe",
+   "description": "The first secret area in the game",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/8e67416dfb53accf7edf477d7b81356267214082.jpg",
+   "rarity": 58.4
+  },
+  {
+   "key": "FliesBeam",
+   "name": "Cave Flies",
+   "description": "Managed to handle the cave flies",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ab7fcef50343264ced371db171230a175a1e77e8.jpg",
+   "rarity": 29.7
+  },
+  {
+   "key": "Force_Cube_Catapult",
+   "name": "Force Cube Catapult",
+   "description": "Opened the way to the blue crystal",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/5a6b30669232e7289bfcc61bbac09e31226076c0.jpg",
+   "rarity": 52.4
+  },
+  {
+   "key": "Forcecube",
+   "name": "Force Cube",
+   "description": "Bought a Force Cube",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/7f078d8d0b6f8f8ec7f8c94f723705b9467f438d.jpg",
+   "rarity": 76.7
+  },
+  {
+   "key": "Freed_from_Prison",
+   "name": "Freed from prison",
+   "description": "Freed yourself with the new gun",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/0f179c288bc0e0bb8c2c635c2cc5273c1ec6d5a0.jpg",
+   "rarity": 48.1
+  },
+  {
+   "key": "GiantWorkshop",
+   "name": "DLC: The Giant's Workshop",
+   "description": "How you're made",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/f6214f98660b20c24b7988ea6aa9cc3e180456fb.jpg",
+   "rarity": 32.5
+  },
+  {
+   "key": "GirlMagnet",
+   "name": "Groupies",
+   "description": "Got yourself 2 groupies at home",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/e2d5960e52e2398af064d97bf1f7ede2c0ccb459.jpg",
+   "rarity": 10.6
+  },
+  {
+   "key": "GoldScam",
+   "name": "Gold Scam",
+   "description": "Scam someone with fake gold",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/efa165a02e22106559996f7a59d860ccccc90fdb.jpg",
+   "rarity": 30.2
+  },
+  {
+   "key": "GoldScam2",
+   "name": "Gold Scam Uncovered",
+   "description": "Identified fake gold",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/066a3bb6dd2bc980d13d1db4b774cd95c73673ce.jpg",
+   "rarity": 29.9
+  },
+  {
+   "key": "GottaJumpHigh",
+   "name": "DLC: Gotta Jump High",
+   "description": "Higher",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/929ae38077cd25bac860557cedb0d236fe819118.jpg",
+   "hidden": true,
+   "rarity": 61
+  },
+  {
+   "key": "GottaRunFast",
+   "name": "DLC: Gotta Run Fast",
+   "description": "Faster",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/78617cc93554fa78bdbb2295848cd4d91b7ed34d.jpg",
+   "hidden": true,
+   "rarity": 61
+  },
+  {
+   "key": "GreenKeycard",
+   "name": "Green Keycard",
+   "description": "Crafted a green keycard",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/a856a16723bd080aa34230d1c2e808f47a2a3dfb.jpg",
+   "rarity": 39.8
+  },
+  {
+   "key": "GreenMoonDoor",
+   "name": "Moon Door",
+   "description": "Opened the moon door",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/8a94258e400cef7b8e1a6ec609fa3fc8f2da13e7.jpg",
+   "rarity": 27.8
+  },
+  {
+   "key": "GunBack",
+   "name": "Got the gun back",
+   "description": "The favourite of all MacGuffins",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/704359b6c74964f46e47068ef6081054ec5b74ab.jpg",
+   "rarity": 31.2
+  },
+  {
+   "key": "Happiness",
+   "name": "Happiness",
+   "description": "All you could ever want...",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/0d0e69412e28c662eeefefb2332bf3eeacf48cf4.jpg",
+   "rarity": 13.9
+  },
+  {
+   "key": "HealthDrink",
+   "name": "Health Drink",
+   "description": "Nom nom",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/0c907de0dea51e56de89bb9434027651a8784ffa.jpg",
+   "rarity": 32.5
+  },
+  {
+   "key": "Healthbar",
+   "name": "Healthbar",
+   "description": "Found a healthbar",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/c1d92b3ddb39fbde9eabcefd9f2b686a5acfdf69.jpg",
+   "rarity": 75.9
+  },
+  {
+   "key": "Healthregen",
+   "name": "Regeneration",
+   "description": "Got Health Regeneration Upgrade",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/4af984f5f8fa972d159a7d60c6dab1cd394820a2.jpg",
+   "rarity": 72
+  },
+  {
+   "key": "HelpedAStar",
+   "name": "Helped a star",
+   "description": "He is probably gay",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/94971a5eeab9167d93f957f69037b0ecf04e7391.jpg",
+   "rarity": 33.6
+  },
+  {
+   "key": "Hillclimb",
+   "name": "Climb the hill",
+   "description": "Reached top of the hill",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/39cd416b5ea5c38b775a8fa5847c11bbc6b7fe24.jpg",
+   "rarity": 69.2
+  },
+  {
+   "key": "Holy_Sword",
+   "name": "Holy Sword",
+   "description": "Found holy sword upgrade",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/b028b3da9f579a62195d724bf756cf70c0b61163.jpg",
+   "rarity": 48.6
+  },
+  {
+   "key": "Horticultural",
+   "name": "DLC: Horticultural",
+   "description": "Watered!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/6259b1f7f07d472e930e70789cc69a478ed61727.jpg",
+   "rarity": 40.5
+  },
+  {
+   "key": "Hulk",
+   "name": "DLC: Tough Guy, Eh?",
+   "description": "You look different",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/0a8ecb05874e7987208b3a32564e66dffc60828d.jpg",
+   "hidden": true,
+   "rarity": 43.6
+  },
+  {
+   "key": "Infiltrated",
+   "name": "Infiltrated",
+   "description": "Sneaked into Blue Ville",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/f0629ad2157719266a0c3aba5615a574548d3e81.jpg",
+   "rarity": 31.9
+  },
+  {
+   "key": "InvisibleWall",
+   "name": "Invisible Wall",
+   "description": "Meet the adventurer at the big blue pipe",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/db3632b3bd1e4fe23c8e33f63b321712b62481b2.jpg",
+   "rarity": 12.2
+  },
+  {
+   "key": "JesusSuperstar",
+   "name": "Jesus Christ Suprastar",
+   "description": "Get Mr. Miracle some groupies",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/cf4ff059400bf5883421f3729e964839117ccd1b.jpg",
+   "rarity": 9.9
+  },
+  {
+   "key": "Just_once",
+   "name": "Just once",
+   "description": "Not even once? Nothing is being cooked.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/77f45568fbcd67f42d713e2fa8654b037278d0d4.jpg",
+   "rarity": 63.9
+  },
+  {
+   "key": "MacGuffin",
+   "name": "MacGuffin",
+   "description": "Drive the plot forward",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/fb28c8dc55eb3de9272854d38a089722b91e38ab.jpg",
+   "rarity": 65.6
+  },
+  {
+   "key": "Magic",
+   "name": "The real real teleported man",
+   "description": "The Prestige",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/1b6394c27b878efc9899767b655e029782d727bc.jpg",
+   "rarity": 20.5
+  },
+  {
+   "key": "Mime",
+   "name": "DLC: Invisible Wall",
+   "description": "Fake wall",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/5aa1f8778238f2bacee536030074e94de45d8fb2.jpg",
+   "rarity": 27.4
+  },
+  {
+   "key": "Momentum",
+   "name": "Momentum",
+   "description": "Learned how to use Ball Momentum",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/a0554222216950a64764cb3848421247ac091372.jpg",
+   "rarity": 27.9
+  },
+  {
+   "key": "MonsterMaker",
+   "name": "DLC: Monster Maker",
+   "description": "Bones!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/2b7f68fc2caaa5dc9bca96947a7f4c920940dc81.jpg",
+   "hidden": true,
+   "rarity": 55
+  },
+  {
+   "key": "Nine",
+   "name": "9",
+   "description": "Perfect 5/7 experience",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/f66f92e5b574758a18f335cae5cec3ee7e49adc0.jpg",
+   "rarity": 31.1
+  },
+  {
+   "key": "NonNPC",
+   "name": "DLC: Non-NPC",
+   "description": "Prepared!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/4ecbfc785be781b03312afde7af102242db2b411.jpg",
+   "rarity": 39
+  },
+  {
+   "key": "Obvious",
+   "name": "DLC: Obvious Area",
+   "description": "No one ever hides anything behind a waterfall.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/6184113d60724606962be0f6205a899861022fd0.jpg",
+   "rarity": 51.9
+  },
+  {
+   "key": "Out_of_bed",
+   "name": "Out of bed",
+   "description": "Made your first step",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/e042b21f2a266bea5c08a24b1048ad8f84629a9e.jpg",
+   "rarity": 92
+  },
+  {
+   "key": "PanicLights",
+   "name": "Panic Lights",
+   "description": "Made the coward run faster",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/2c33b29d6b604016d4ab0cd84e9c13b11b31dd80.jpg",
+   "rarity": 29
+  },
+  {
+   "key": "Purple_Cube",
+   "name": "Purple Cube",
+   "description": "Solved the facility secret puzzle",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/39dc1580af3315f9bc524955882bd9397d8d90a6.jpg",
+   "rarity": 34.9
+  },
+  {
+   "key": "Race1",
+   "name": "DLC: Race the First",
+   "description": "Pretty sure you cheated!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/cfdb20a44fdb5c24ef7820bc45d989a8e18a8a40.jpg",
+   "hidden": true,
+   "rarity": 54.1
+  },
+  {
+   "key": "Race2",
+   "name": "DLC: No-ball Winner",
+   "description": "Not sure this was legal",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/cfdb20a44fdb5c24ef7820bc45d989a8e18a8a40.jpg",
+   "hidden": true,
+   "rarity": 52.1
+  },
+  {
+   "key": "Race3",
+   "name": "DLC: Race the Gauntlet",
+   "description": "Better routing",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/cfdb20a44fdb5c24ef7820bc45d989a8e18a8a40.jpg",
+   "hidden": true,
+   "rarity": 49.7
+  },
+  {
+   "key": "Race4",
+   "name": "DLC: City Sprinter",
+   "description": "Hackjob",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/cfdb20a44fdb5c24ef7820bc45d989a8e18a8a40.jpg",
+   "hidden": true,
+   "rarity": 48.1
+  },
+  {
+   "key": "Race5",
+   "name": "DLC: Knocked him out",
+   "description": "Listen to daddy",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/cfdb20a44fdb5c24ef7820bc45d989a8e18a8a40.jpg",
+   "hidden": true,
+   "rarity": 44.6
+  },
+  {
+   "key": "RedCoins",
+   "name": "DLC: A good cause!",
+   "description": "Red coins",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/cc4553d4dc94dff414e288ec2fd979d045eb8c3b.jpg",
+   "rarity": 29.4
+  },
+  {
+   "key": "Red_Keycard",
+   "name": "That's how electronics work obviously",
+   "description": "1337 Hacker",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/3c0775c612d32b728b81a025faf5085567d8da6e.jpg",
+   "rarity": 54
+  },
+  {
+   "key": "RedstonePickaxe",
+   "name": "Redstone Pickaxe",
+   "description": "How did you even craft this?",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/c6e22a5cdac7865f074db0d4ae6220a220248b8d.jpg",
+   "rarity": 10.9
+  },
+  {
+   "key": "Robbed",
+   "name": "Robbed",
+   "description": "Oh no, all my stuff!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/33d761e3861f5cef59a54ff5b887196323b42663.jpg",
+   "rarity": 31.9
+  },
+  {
+   "key": "Shady",
+   "name": "DLC: Shady stick",
+   "description": "Fake news",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/3b5500cecaaaffdd6be4333c7ac729a41df06e47.jpg",
+   "rarity": 31.2
+  },
+  {
+   "key": "Sideburg",
+   "name": "DLC: Finding Sideburg",
+   "description": "At the side of Orangeburg",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/b008ac5516dfda7c2f7be76589b607076ce6aa68.jpg",
+   "hidden": true,
+   "rarity": 51.2
+  },
+  {
+   "key": "Smash_Down",
+   "name": "Stomp",
+   "description": "Got the Stomp upgrade",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ed2c4ae7dcbedce5075e9713dd3857212076fc66.jpg",
+   "rarity": 47.8
+  },
+  {
+   "key": "Speedx2",
+   "name": "Fast",
+   "description": "Unlocked Speed x2",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ae465a158de95ce5424954b52ee7e8687f60ef29.jpg",
+   "rarity": 82.2
+  },
+  {
+   "key": "Strong",
+   "name": "Strong",
+   "description": "Lots of Muscles",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/65868a42d3cd54c3c549c4f8379111439d5f355a.jpg",
+   "rarity": 33.2
+  },
+  {
+   "key": "SuperSword",
+   "name": "Super Sword",
+   "description": "Moons delivered",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/246bd4ee29a509750f758192a48e24e70c544b50.jpg",
+   "rarity": 15.2
+  },
+  {
+   "key": "SupraNoob",
+   "name": "Supraball Noob",
+   "description": "That ain't gonna impress the ladies",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/4de339c63f28107684c7bc0657d0b5e428bc8ffc.jpg",
+   "rarity": 35.5
+  },
+  {
+   "key": "Telefrag",
+   "name": "Telefrag",
+   "description": "Found Telefrag Upgrade",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/856169d99b9e78de2eb0e9d5a7f8a12532acf44c.jpg",
+   "rarity": 46.5
+  },
+  {
+   "key": "The_Blues",
+   "name": "The Blues",
+   "description": "Find out what they are up to",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/5497c90cc1969d45ccbb7728a9781d3281e6a730.jpg",
+   "rarity": 88.6
+  },
+  {
+   "key": "ThroughPipe",
+   "name": "Through the tiny pipe",
+   "description": "Wow.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/e7d6bd4d6fbf1bec2bbd6d36b3edb8a6dd3ecfad.jpg",
+   "rarity": 27.2
+  },
+  {
+   "key": "Thrown",
+   "name": "DLC: Thrown",
+   "description": "One Small Throw for a Boy",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/7a62b64ef53e38fa8e8e23ef65e0f05dde0be317.jpg",
+   "hidden": true,
+   "rarity": 43.7
+  },
+  {
+   "key": "ToTheHouse",
+   "name": "DLC: To the House",
+   "description": "You did it!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/e08953838269b7207c476b90c932c1e77ec56133.jpg",
+   "hidden": true,
+   "rarity": 43.3
+  },
+  {
+   "key": "Translocator",
+   "name": "Translocator",
+   "description": "Got your cousins mysterious gun",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/590ba26ff6055e46366e25b7ef5dfa7c242c982f.jpg",
+   "rarity": 30.2
+  },
+  {
+   "key": "Triplejump",
+   "name": "Triple Jump",
+   "description": "Bought Triple Jump Upgrade",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/6c52e90089b6ada7b67589ae9030ca16e517dacf.jpg",
+   "rarity": 69.7
+  },
+  {
+   "key": "True_Holy_Spirit",
+   "name": "True holy spirit",
+   "description": "Infiltrated the unholy spirit",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/6966b75d68a3b117b45fd4b18ba207ebee412beb.jpg",
+   "rarity": 55.4
+  },
+  {
+   "key": "Waldoh",
+   "name": "DLC: There he is!",
+   "description": "Found you!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/02fb30c7bd5a95feddc024996f5f9c05504a8b88.jpg",
+   "rarity": 23.2
+  },
+  {
+   "key": "WaterBack",
+   "name": "Win!",
+   "description": "You brought water back to your people",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/8708e2e13f0b6a64002d237a2c078670f1f47387.jpg",
+   "rarity": 27.1
+  },
+  {
+   "key": "WelcometoOrangeburg",
+   "name": "DLC: Welcome to Orangeburg",
+   "description": "Temporary!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/97db8ee2cf73d6d1e81e869319017542a80d44b8.jpg",
+   "hidden": true,
+   "rarity": 54.6
+  },
+  {
+   "key": "WrinkleInSpacetime",
+   "name": "DLC: A Wrinkle in Spacetime",
+   "description": "Got my translocator back!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/3dc16ff14c0b858abbe7ee3fd4efdf765be5b4ef.jpg",
+   "hidden": true,
+   "rarity": 54.3
+  },
+  {
+   "key": "YellowShot",
+   "name": "Yellow Shot Button",
+   "description": "Activated a yellow button",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/5a9ee55c0343741d74fad9fa8497f40e134d41a8.jpg",
+   "rarity": 30.3
+  },
+  {
+   "key": "notholyenough",
+   "name": "DLC: Knock, Knock, Knockin' on Wooden Doors",
+   "description": "Still not holy enough",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/64a3309c1b77a14fb5bddbc1022b248bdf020d68.jpg",
+   "hidden": true,
+   "rarity": 48
+  },
+  {
+   "key": "topoftheworld",
+   "name": "DLC: Top of the world",
+   "description": "North Pole",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/813630/ddbb838aaf4ee865b0e17164c79118815fb54469.jpg",
+   "rarity": 25.8
+  }
+ ],
+ "stats": [
+  {
+   "key": "WaldohCount",
+   "name": "Found him!"
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Supraland",
+   "achievements": [
+    {
+     "apiname": "Firepipe",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Through the fire pipe",
+     "description": "The first secret area in the game"
+    },
+    {
+     "apiname": "The_Blues",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Blues",
+     "description": "Find out what they are up to"
+    },
+    {
+     "apiname": "Speedx2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fast",
+     "description": "Unlocked Speed x2"
+    },
+    {
+     "apiname": "Healthregen",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Regeneration",
+     "description": "Got Health Regeneration Upgrade"
+    },
+    {
+     "apiname": "Healthbar",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Healthbar",
+     "description": "Found a healthbar"
+    },
+    {
+     "apiname": "Forcecube",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Force Cube",
+     "description": "Bought a Force Cube"
+    },
+    {
+     "apiname": "Doublejump",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Double Jump",
+     "description": "Bought Double Jump Upgrade"
+    },
+    {
+     "apiname": "Triplejump",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Triple Jump",
+     "description": "Bought Triple Jump Upgrade"
+    },
+    {
+     "apiname": "Hillclimb",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Climb the hill",
+     "description": "Reached top of the hill"
+    },
+    {
+     "apiname": "Telefrag",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Telefrag",
+     "description": "Found Telefrag Upgrade"
+    },
+    {
+     "apiname": "Armor",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Armor",
+     "description": "Found Armor"
+    },
+    {
+     "apiname": "MacGuffin",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "MacGuffin",
+     "description": "Drive the plot forward"
+    },
+    {
+     "apiname": "All_Shells",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "All Shells",
+     "description": "Found all magic shells"
+    },
+    {
+     "apiname": "Just_once",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Just once",
+     "description": "Not even once? Nothing is being cooked."
+    },
+    {
+     "apiname": "Holy_Sword",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Holy Sword",
+     "description": "Found holy sword upgrade"
+    },
+    {
+     "apiname": "True_Holy_Spirit",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "True holy spirit",
+     "description": "Infiltrated the unholy spirit"
+    },
+    {
+     "apiname": "Red_Keycard",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "That's how electronics work obviously",
+     "description": "1337 Hacker"
+    },
+    {
+     "apiname": "Force_Cube_Catapult",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Force Cube Catapult",
+     "description": "Opened the way to the blue crystal"
+    },
+    {
+     "apiname": "Smash_Down",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Stomp",
+     "description": "Got the Stomp upgrade"
+    },
+    {
+     "apiname": "Freed_from_Prison",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Freed from prison",
+     "description": "Freed yourself with the new gun"
+    },
+    {
+     "apiname": "Purple_Cube",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Purple Cube",
+     "description": "Solved the facility secret puzzle"
+    },
+    {
+     "apiname": "Out_of_bed",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Out of bed",
+     "description": "Made your first step"
+    },
+    {
+     "apiname": "Momentum",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Momentum",
+     "description": "Learned how to use Ball Momentum"
+    },
+    {
+     "apiname": "SupraNoob",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Supraball Noob",
+     "description": "That ain't gonna impress the ladies"
+    },
+    {
+     "apiname": "BeatTheBigOne",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Rattle Hag",
+     "description": "He was just big"
+    },
+    {
+     "apiname": "Buckle",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Buckle",
+     "description": "Found yourself a shiny new accessoire"
+    },
+    {
+     "apiname": "Beam",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Beam",
+     "description": "I can now draw purple lines"
+    },
+    {
+     "apiname": "GirlMagnet",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Groupies",
+     "description": "Got yourself 2 groupies at home"
+    },
+    {
+     "apiname": "HelpedAStar",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Helped a star",
+     "description": "He is probably gay"
+    },
+    {
+     "apiname": "GreenKeycard",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Green Keycard",
+     "description": "Crafted a green keycard"
+    },
+    {
+     "apiname": "DoubleHealth",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Double Health",
+     "description": "Fruits give you double health"
+    },
+    {
+     "apiname": "HealthDrink",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Health Drink",
+     "description": "Nom nom"
+    },
+    {
+     "apiname": "Strong",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Strong",
+     "description": "Lots of Muscles"
+    },
+    {
+     "apiname": "Carrotgarden",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Payback",
+     "description": "Nom nom nom nom"
+    },
+    {
+     "apiname": "RedstonePickaxe",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Redstone Pickaxe",
+     "description": "How did you even craft this?"
+    },
+    {
+     "apiname": "JesusSuperstar",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Jesus Christ Suprastar",
+     "description": "Get Mr. Miracle some groupies"
+    },
+    {
+     "apiname": "Robbed",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Robbed",
+     "description": "Oh no, all my stuff!"
+    },
+    {
+     "apiname": "Infiltrated",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Infiltrated",
+     "description": "Sneaked into Blue Ville"
+    },
+    {
+     "apiname": "GunBack",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Got the gun back",
+     "description": "The favourite of all MacGuffins"
+    },
+    {
+     "apiname": "CoinsBack",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Got the coins back",
+     "description": "So many coins..."
+    },
+    {
+     "apiname": "Deserved",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Well deserved",
+     "description": "He had it coming..."
+    },
+    {
+     "apiname": "GoldScam",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Gold Scam",
+     "description": "Scam someone with fake gold"
+    },
+    {
+     "apiname": "GoldScam2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Gold Scam Uncovered",
+     "description": "Identified fake gold"
+    },
+    {
+     "apiname": "BlueKing",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Blue King's lair",
+     "description": "Arrived in the throne room, finally..."
+    },
+    {
+     "apiname": "YellowShot",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Yellow Shot Button",
+     "description": "Activated a yellow button"
+    },
+    {
+     "apiname": "FliesBeam",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Cave Flies",
+     "description": "Managed to handle the cave flies"
+    },
+    {
+     "apiname": "Translocator",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Translocator",
+     "description": "Got your cousins mysterious gun"
+    },
+    {
+     "apiname": "FireFlies",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fire Flies",
+     "description": "Burned some wood"
+    },
+    {
+     "apiname": "PanicLights",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Panic Lights",
+     "description": "Made the coward run faster"
+    },
+    {
+     "apiname": "GreenMoonDoor",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Moon Door",
+     "description": "Opened the moon door"
+    },
+    {
+     "apiname": "ThroughPipe",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Through the tiny pipe",
+     "description": "Wow."
+    },
+    {
+     "apiname": "SuperSword",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Super Sword",
+     "description": "Moons delivered"
+    },
+    {
+     "apiname": "WaterBack",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Win!",
+     "description": "You brought water back to your people"
+    },
+    {
+     "apiname": "AllChests",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "All Chests",
+     "description": "OCD fixed"
+    },
+    {
+     "apiname": "InvisibleWall",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Invisible Wall",
+     "description": "Meet the adventurer at the big blue pipe"
+    },
+    {
+     "apiname": "AllGraves",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Poor ancestors",
+     "description": "All Spawn Points Destroyed"
+    },
+    {
+     "apiname": "Happiness",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Happiness",
+     "description": "All you could ever want..."
+    },
+    {
+     "apiname": "Nine",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "9",
+     "description": "Perfect 5/7 experience"
+    },
+    {
+     "apiname": "AllHeroes",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Shelf filled",
+     "description": "Found all dead heroes"
+    },
+    {
+     "apiname": "Crashed",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Crashed",
+     "description": ""
+    },
+    {
+     "apiname": "GottaRunFast",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Gotta Run Fast",
+     "description": ""
+    },
+    {
+     "apiname": "GottaJumpHigh",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Gotta Jump High",
+     "description": ""
+    },
+    {
+     "apiname": "DiscoveringtheGlobe",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Discovering the Globe",
+     "description": ""
+    },
+    {
+     "apiname": "BallShooter",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Green Bird",
+     "description": ""
+    },
+    {
+     "apiname": "MonsterMaker",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Monster Maker",
+     "description": ""
+    },
+    {
+     "apiname": "WelcometoOrangeburg",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Welcome to Orangeburg",
+     "description": ""
+    },
+    {
+     "apiname": "WrinkleInSpacetime",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: A Wrinkle in Spacetime",
+     "description": ""
+    },
+    {
+     "apiname": "Race1",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Race the First",
+     "description": ""
+    },
+    {
+     "apiname": "Crash2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Crashed again",
+     "description": ""
+    },
+    {
+     "apiname": "BasementRobbery",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Basement Robbery",
+     "description": ""
+    },
+    {
+     "apiname": "Burglar1",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Rooftop Chase",
+     "description": ""
+    },
+    {
+     "apiname": "Burglar2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Home Invasion",
+     "description": ""
+    },
+    {
+     "apiname": "Burglar3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: The palace job",
+     "description": ""
+    },
+    {
+     "apiname": "Burglar4",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: A Criminal Revealed",
+     "description": ""
+    },
+    {
+     "apiname": "Race2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: No-ball Winner",
+     "description": ""
+    },
+    {
+     "apiname": "Race3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Race the Gauntlet",
+     "description": ""
+    },
+    {
+     "apiname": "Race4",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: City Sprinter",
+     "description": ""
+    },
+    {
+     "apiname": "Race5",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Knocked him out",
+     "description": ""
+    },
+    {
+     "apiname": "Crash3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Crashed again (again)",
+     "description": ""
+    },
+    {
+     "apiname": "Crash4",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Crashed for the final time!",
+     "description": ""
+    },
+    {
+     "apiname": "Crash5",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Crashed for the final time (again)",
+     "description": ""
+    },
+    {
+     "apiname": "Sideburg",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Finding Sideburg",
+     "description": ""
+    },
+    {
+     "apiname": "CrossedWall",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: South of the wall",
+     "description": ""
+    },
+    {
+     "apiname": "notholyenough",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Knock, Knock, Knockin' on Wooden Doors",
+     "description": ""
+    },
+    {
+     "apiname": "Thrown",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Thrown",
+     "description": ""
+    },
+    {
+     "apiname": "Hulk",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Tough Guy, Eh?",
+     "description": ""
+    },
+    {
+     "apiname": "ToTheHouse",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: To the House",
+     "description": ""
+    },
+    {
+     "apiname": "GiantWorkshop",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: The Giant's Workshop",
+     "description": "How you're made"
+    },
+    {
+     "apiname": "RedCoins",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: A good cause!",
+     "description": "Red coins"
+    },
+    {
+     "apiname": "BirdsongCourier",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Birds",
+     "description": "Good to have!"
+    },
+    {
+     "apiname": "Waldoh",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: There he is!",
+     "description": "Found you!"
+    },
+    {
+     "apiname": "Mime",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Invisible Wall",
+     "description": "Fake wall"
+    },
+    {
+     "apiname": "Horticultural",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Horticultural",
+     "description": "Watered!"
+    },
+    {
+     "apiname": "Obvious",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Obvious Area",
+     "description": "No one ever hides anything behind a waterfall."
+    },
+    {
+     "apiname": "Shady",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Shady stick",
+     "description": "Fake news"
+    },
+    {
+     "apiname": "NonNPC",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Non-NPC",
+     "description": "Prepared!"
+    },
+    {
+     "apiname": "Magic",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The real real teleported man",
+     "description": "The Prestige"
+    },
+    {
+     "apiname": "topoftheworld",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DLC: Top of the world",
+     "description": "North Pole"
+    }
+   ],
+   "success": true
+  }
+ }
+}

@@ -1,0 +1,964 @@
+{
+ "provider": "steam",
+ "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+ "updated": "2026-11-28",
+ "id": "3061810",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 62,
+ "platform": "PC",
+ "icon": "bdc660c8f2730db899f6d4fdf0e10d5e3056f2e0",
+ "achievements": [
+  {
+   "key": "ADVENTURER",
+   "name": "Island Adventurer",
+   "description": "Completed 10 different islands.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/9f00f57dfc1a7279b3cf1eb8d69e705180ee4f22.jpg",
+   "rarity": 50.6
+  },
+  {
+   "key": "AMON",
+   "name": "Legend of the Coliseum",
+   "description": "Defeated the Amon Pirates.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/99438ffe287370f49cfae61dcdfec4c5a09c346f.jpg",
+   "hidden": true,
+   "rarity": 18.1
+  },
+  {
+   "key": "ARENA_A",
+   "name": "New Star of the Coliseum",
+   "description": "Won 10 different matches in the Pirates' Coliseum.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/5374ee80d62ce2c1e7a7255f43f40289d0cca9b5.jpg",
+   "rarity": 47.8
+  },
+  {
+   "key": "ARENA_B",
+   "name": "Ace of the Coliseum",
+   "description": "Won 20 different matches in the Pirates' Coliseum.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/be2d6547a6e7c7d603467f2d5310548f37a119f8.jpg",
+   "rarity": 34.4
+  },
+  {
+   "key": "ARENA_C",
+   "name": "Master of the Coliseum",
+   "description": "Won 30 different matches in the Pirates' Coliseum.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/525bed30bae627ae3eee9adb24e141d073fef41e.jpg",
+   "rarity": 24.7
+  },
+  {
+   "key": "BANBAN_batting",
+   "name": "Barrel Basher",
+   "description": "Destroyed a total of 1,500 barrels at the Bang Bang Batting Center.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/f9753e1cb2f4f6a926cb66108867d061352aba28.jpg",
+   "rarity": 38.7
+  },
+  {
+   "key": "BOUNTY_A",
+   "name": "Bounty Hunter",
+   "description": "Completed 20 bounty missions.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/fb00fd523f031601c51a90bc2455474a4fe615c4.jpg",
+   "rarity": 54.4
+  },
+  {
+   "key": "BOUNTY_B",
+   "name": "Super Bounty Hunter",
+   "description": "Completed 50 bounty missions.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/06b2991aca43a1ead07bde47525c10a00c27da6d.jpg",
+   "rarity": 35
+  },
+  {
+   "key": "COOKING",
+   "name": "Domestic Pirate",
+   "description": "Cooked all recipes.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/e844b7188916e61a40a7360f1513a6c0071d8710.jpg",
+   "rarity": 18.6
+  },
+  {
+   "key": "COORDINATE_A",
+   "name": "Goodbye, Old Me",
+   "description": "Obtained 20 types of clothing items.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/a8b9f88ebdbf8ffbe15276fdff6ccacb4d0e7597.jpg",
+   "rarity": 63.2
+  },
+  {
+   "key": "COORDINATE_B",
+   "name": "Fashionista",
+   "description": "Obtained 50 types of clothing items.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/1e6676bb6997bcd9e52373eee04878c28de8aa68.jpg",
+   "rarity": 44.7
+  },
+  {
+   "key": "COORDINATE_C",
+   "name": "Trendsetter",
+   "description": "Obtained 100 types of clothing items.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/aeb15111be69c66d32764efd25cb23d341959301.jpg",
+   "rarity": 29.5
+  },
+  {
+   "key": "DELIVERY_CLEAR",
+   "name": "Crazy Captain",
+   "description": "Completed all Crazy Delivery courses.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/d9c12fcc8857f75823dcf4a85189c4f5fb04525b.jpg",
+   "rarity": 14
+  },
+  {
+   "key": "DEVIL_A",
+   "name": "Showdown on Rokka Island",
+   "description": "Won the battle on Rokka Island.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/549775b386d516212557e9a796aaa3b751c5e785.jpg",
+   "hidden": true,
+   "rarity": 60.7
+  },
+  {
+   "key": "DEVIL_B",
+   "name": "Showdown on Atali Island",
+   "description": "Defeated the first Devil Flags officer.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/9be1b4652254b6ef655af20d5b604573e391b992.jpg",
+   "hidden": true,
+   "rarity": 44.6
+  },
+  {
+   "key": "DEVIL_C",
+   "name": "Showdown in Flame Heaven",
+   "description": "Defeated the second Devil Flags officer.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3e68e114b4a56e87ff6a80a6d9ecfe65b95825bb.jpg",
+   "hidden": true,
+   "rarity": 40.2
+  },
+  {
+   "key": "DEVIL_D",
+   "name": "Showdown in Frost Heaven",
+   "description": "Defeated the third Devil Flags officer.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/b5a2f87837bd90170fac7d864e57ba53e5469177.jpg",
+   "hidden": true,
+   "rarity": 37.7
+  },
+  {
+   "key": "DEVIL_E",
+   "name": "Remember the Goro Pirates!",
+   "description": "Defeated the leader of the Devil Flags.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/1d26c4aacc85edd33064212b8ee1ee7638c5d191.jpg",
+   "hidden": true,
+   "rarity": 36.7
+  },
+  {
+   "key": "DRAGON_CART",
+   "name": "High-Speed Pirate",
+   "description": "Won 3 different cups in Dragon Kart.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/966fdb146739c5e7d3b3e70d4bdaef2d9830ce10.jpg",
+   "rarity": 29.4
+  },
+  {
+   "key": "FOOK_GET",
+   "name": "Hooking and Gathering",
+   "description": "Captured 30 fish and bugs with the chain hook.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ae7ea78ee17b98c6e6b8830d315331a631d657e2.jpg",
+   "rarity": 47.9
+  },
+  {
+   "key": "FOOK_MOVE",
+   "name": "By Hook or By Crook",
+   "description": "Traveled using the chain hook 20 times.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/62ee901e969355263ddbd265eb73327acb625bd4.jpg",
+   "rarity": 42
+  },
+  {
+   "key": "GADGET_A",
+   "name": "Boomerang Lover",
+   "description": "Used the cutlass boomerang on enemies 100 times.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/2c1fd60ec607eddb28b4e22b039d9b143f0826fe.jpg",
+   "rarity": 41.6
+  },
+  {
+   "key": "GADGET_B",
+   "name": "Chain Hook Expert",
+   "description": "Used the chain hook on enemies 50 times.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/bbbd72d925649660dc2dcec37e3aaeb23497c8d3.jpg",
+   "rarity": 40.8
+  },
+  {
+   "key": "GADGET_C",
+   "name": "Pistol Aficionado",
+   "description": "Used the pistol on enemies 50 times.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/9f7c45ba0c6a7b121a8671bcb3339ff7213d5041.jpg",
+   "rarity": 44
+  },
+  {
+   "key": "GOLD_BALL",
+   "name": "Not Counting the Usual Ones",
+   "description": "Obtained 2 balls.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/58010ec54e23ae2e9d274ea98f943689d675c2ee.jpg",
+   "rarity": 39.3
+  },
+  {
+   "key": "GORO_SHIP",
+   "name": "My Glorious Goromaru",
+   "description": "Obtained 50 customization parts for the Goromaru.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/eaef112e8ebd0d2bab6f6e83065a99bd9b59c93b.jpg",
+   "rarity": 22
+  },
+  {
+   "key": "GORO_kingdom",
+   "name": "Making a Menagerie",
+   "description": "Obtained 7 pets.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/21e99b28754b497236da8416ad6bb5807f2fdbd8.jpg",
+   "rarity": 47.4
+  },
+  {
+   "key": "KAONAJIMI",
+   "name": "Extreme Extrovert",
+   "description": "Befriended 50 people through Aloha Links.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/f002fd1481df330c41252baa91b1c40f9cbc0bb2.jpg",
+   "rarity": 58.4
+  },
+  {
+   "key": "KARAOKE_SEA",
+   "name": "Sea Shanties",
+   "description": "Enjoyed karaoke on the deck of the Goromaru.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/8c3d154e2544769489f7cf790e0ba51c1ff778d5.jpg",
+   "rarity": 31.2
+  },
+  {
+   "key": "KIZUNA_A",
+   "name": "Bonds Between Boys",
+   "description": "Viewed all of Noah's Drink Links.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/65124393d1158cb340b01bd6fe2ea7a4775bbad1.jpg",
+   "rarity": 37.1
+  },
+  {
+   "key": "KIZUNA_B",
+   "name": "Bonds Between Men",
+   "description": "Viewed every Drink Link with the crew.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/7966e20c2796046fbcf1cb2feec94e2f56074a97.jpg",
+   "rarity": 24.6
+  },
+  {
+   "key": "MAIN_STORY_1",
+   "name": "Shipwrecked",
+   "description": "Completed Chapter 1.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3f48bc68eb9f0b1d630af06c70d18ea5bd13d25c.jpg",
+   "hidden": true,
+   "rarity": 83.8
+  },
+  {
+   "key": "MAIN_STORY_2",
+   "name": "Heart of Darkness",
+   "description": "Completed Chapter 2.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/8b8c264b4254f231fa97e932dc888988beb5c81d.jpg",
+   "hidden": true,
+   "rarity": 58.2
+  },
+  {
+   "key": "MAIN_STORY_3",
+   "name": "The Old Man and the Sea",
+   "description": "Completed Chapter 3.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/1d8cd07c47994d81f6d80e4895f42697ee05bef2.jpg",
+   "hidden": true,
+   "rarity": 49.7
+  },
+  {
+   "key": "MAIN_STORY_4",
+   "name": "Treasure Island",
+   "description": "Completed Chapter 4.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3185456699ac74bbc7544ee3494a244aee1db087.jpg",
+   "hidden": true,
+   "rarity": 45.9
+  },
+  {
+   "key": "MAIN_STORY_CLEAR",
+   "name": "Ya Gotta Keep Livin'",
+   "description": "Completed the final chapter.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/a49783ef3f431efc4a54a2b6edd489068fe28b7b.jpg",
+   "hidden": true,
+   "rarity": 44
+  },
+  {
+   "key": "MAKE_WEAPON",
+   "name": "Julie-chan's Biggest Fan",
+   "description": "Created three different cannons at Julie's Gearworks.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ee799124931f49b063acffedf54fa12245219212.jpg",
+   "rarity": 51.5
+  },
+  {
+   "key": "MEMBER_A",
+   "name": "Welcome to the Goro Pirates!",
+   "description": "Recruited 30 members to the Goro Pirates.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/00962ba01f60c541fadfc724a1ae6ea384d31733.jpg",
+   "rarity": 61.8
+  },
+  {
+   "key": "MEMBER_B",
+   "name": "The Goro Pirates Set Sail!",
+   "description": "Recruited 50 members to the Goro Pirates.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/8bbb351e723d7df615d42902da60a3f78b9d6d49.jpg",
+   "rarity": 50.8
+  },
+  {
+   "key": "MEMBER_C",
+   "name": "Goro Pirates, Go Go Go!",
+   "description": "Recruited 80 members to the Goro Pirates.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/e0efe8e659c7a983a3d37790ec8e2b5ec7b1efda.jpg",
+   "rarity": 31.5
+  },
+  {
+   "key": "MINATOKU",
+   "name": "My Dream Minato Girl",
+   "description": "Partied with the Minato Girls and found true love.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/07e525897eee559e44ab0d9f9fad993184f08f17.jpg",
+   "rarity": 39.4
+  },
+  {
+   "key": "PHOTORALLY",
+   "name": "Memories of Honolulu",
+   "description": "Took 30 different photos for the Photo Rally.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/4c5e30fd01c023a334d047277ca391163b2df597.jpg",
+   "rarity": 47.8
+  },
+  {
+   "key": "PLATINUM",
+   "name": "Pirate Yakuza in Hawaii",
+   "description": "Obtained all achievements.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ce695bfdf035c586699b233846ac4722bbb2a8ba.jpg",
+   "rarity": 11.1
+  },
+  {
+   "key": "PLAY_ALL_SPOT",
+   "name": "Party Pirate",
+   "description": "Played 10 different minigames.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/65c3932fbdbd4c811e85746b8d7d3063890b67e0.jpg",
+   "rarity": 48
+  },
+  {
+   "key": "QUALIFICATION",
+   "name": "Erudite Pirate",
+   "description": "Obtained 5 certificates from the Ounabara Vocational School.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/b4975dd534783ee7b6f0087e5b5ddb2c2f9fe6af.jpg",
+   "rarity": 39.5
+  },
+  {
+   "key": "RANK_FAME_A",
+   "name": "Sea Legs-Havers",
+   "description": "Achieved the rank of Sea Legs-Havers.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/5d7fc859e6addbbf7c7f24487e584b8516c81f3e.jpg",
+   "rarity": 72.5
+  },
+  {
+   "key": "RANK_FAME_B",
+   "name": "Popular Picaroons",
+   "description": "Achieved the rank of Popular Picaroons.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/bdfde18866aadc5daf57692709d649d5a724de55.jpg",
+   "rarity": 64.9
+  },
+  {
+   "key": "RANK_FAME_C",
+   "name": "Buccaneer Bigshots",
+   "description": "Achieved the rank of Buccaneer Bigshots.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/941aa592dde99f106d19f9f0ef2d40a058069404.jpg",
+   "rarity": 60.6
+  },
+  {
+   "key": "RANK_FAME_D",
+   "name": "Legends of the Sea",
+   "description": "Achieved the rank of Legends of the Sea.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/7bcf87c8922ffba079bdcc39337e8d4296f444ef.jpg",
+   "rarity": 55.4
+  },
+  {
+   "key": "RING",
+   "name": "Fashionable Fingers",
+   "description": "Equipped rings on all ten fingers at once.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/49c548b0fa09ed49e68c80a340c9fcdace8e45db.jpg",
+   "rarity": 52.2
+  },
+  {
+   "key": "ROCKET",
+   "name": "Rocket Sniper",
+   "description": "Sunk 5 enemy ships with the rocket launcher.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/a535aa45ab9ef0ab025640fde1ea7904ca8c08fd.jpg",
+   "rarity": 21.2
+  },
+  {
+   "key": "SKILL_A",
+   "name": "Fledgling Mad Dog",
+   "description": "Obtained 10 abilities.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/20a1bdb191438b490589faaee76e8e8570b26364.jpg",
+   "rarity": 79
+  },
+  {
+   "key": "SKILL_B",
+   "name": "Powerful Mad Dog",
+   "description": "Obtained 20 abilities.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/432e950c8d66cf45a6bb81270dfd544d494a047e.jpg",
+   "rarity": 66.2
+  },
+  {
+   "key": "SKILL_C",
+   "name": "Ferocious Mad Dog",
+   "description": "Obtained 40 abilities.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/0957a070c9a2bda7451916f71a66000e2260ce15.jpg",
+   "rarity": 54.6
+  },
+  {
+   "key": "SKILL_D",
+   "name": "Legendary Mad Dog",
+   "description": "Obtained 60 abilities.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/988985cc416e1ed7f13d6bca2d58a3f5e055c1b4.jpg",
+   "rarity": 45.8
+  },
+  {
+   "key": "SUBSTORY_A",
+   "name": "Taking the Scenic Route",
+   "description": "Completed 10 substories.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ec08fb24af246c63283ac4735b69234c373167c9.jpg",
+   "rarity": 55.6
+  },
+  {
+   "key": "SUBSTORY_B",
+   "name": "Main Story? What's That?",
+   "description": "Completed 20 substories.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/f8e1da632b953a7d65f44894a686a6c6a8b7f315.jpg",
+   "rarity": 41.8
+  },
+  {
+   "key": "TREASURE_A",
+   "name": "Novice Treasure Hunter",
+   "description": "Obtained 10 different treasures.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/b11ef2781c1d547a443861c59f8e100762afe77c.jpg",
+   "rarity": 60
+  },
+  {
+   "key": "TREASURE_B",
+   "name": "Expert Treasure Hunter",
+   "description": "Obtained 40 different treasures.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/3cffe46e48604dead038226bda4f059894484eb2.jpg",
+   "rarity": 36.8
+  },
+  {
+   "key": "ULTIMATE_HACT_A",
+   "name": "Majima Everywhere",
+   "description": "Created a total of 56 doppelgangers.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/6b84ac8239b0b2a4c2363b802d32f48a637918d6.jpg",
+   "rarity": 30.8
+  },
+  {
+   "key": "ULTIMATE_HACT_B",
+   "name": "The Man Who Summoned the Gods",
+   "description": "Played every dark instrument.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/0913773b196606fb4aec2b666ce10510c6495eab.jpg",
+   "rarity": 33.8
+  },
+  {
+   "key": "ULTIMATE_HACT_C",
+   "name": "Divine Intervention",
+   "description": "Summon the gods with dark instruments 30 times.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3061810/ce20e0143aeb373e83efd8cb53c240a81fa7b607.jpg",
+   "rarity": 21.4
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Like a Dragon: Pirate Yakuza in Hawaii",
+   "achievements": [
+    {
+     "apiname": "PLATINUM",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pirate Yakuza in Hawaii",
+     "description": "Obtained all achievements."
+    },
+    {
+     "apiname": "MAIN_STORY_1",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Shipwrecked",
+     "description": ""
+    },
+    {
+     "apiname": "MAIN_STORY_2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Heart of Darkness",
+     "description": ""
+    },
+    {
+     "apiname": "MAIN_STORY_3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Old Man and the Sea",
+     "description": ""
+    },
+    {
+     "apiname": "MAIN_STORY_4",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Treasure Island",
+     "description": ""
+    },
+    {
+     "apiname": "MAIN_STORY_CLEAR",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ya Gotta Keep Livin'",
+     "description": ""
+    },
+    {
+     "apiname": "SKILL_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fledgling Mad Dog",
+     "description": "Obtained 10 abilities."
+    },
+    {
+     "apiname": "SKILL_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Powerful Mad Dog",
+     "description": "Obtained 20 abilities."
+    },
+    {
+     "apiname": "SKILL_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ferocious Mad Dog",
+     "description": "Obtained 40 abilities."
+    },
+    {
+     "apiname": "SKILL_D",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Legendary Mad Dog",
+     "description": "Obtained 60 abilities."
+    },
+    {
+     "apiname": "GADGET_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Boomerang Lover",
+     "description": "Used the cutlass boomerang on enemies 100 times."
+    },
+    {
+     "apiname": "GADGET_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Chain Hook Expert",
+     "description": "Used the chain hook on enemies 50 times."
+    },
+    {
+     "apiname": "GADGET_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pistol Aficionado",
+     "description": "Used the pistol on enemies 50 times."
+    },
+    {
+     "apiname": "ULTIMATE_HACT_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Majima Everywhere",
+     "description": "Created a total of 56 doppelgangers."
+    },
+    {
+     "apiname": "ULTIMATE_HACT_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Man Who Summoned the Gods",
+     "description": "Played every dark instrument."
+    },
+    {
+     "apiname": "ULTIMATE_HACT_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Divine Intervention",
+     "description": "Summon the gods with dark instruments 30 times."
+    },
+    {
+     "apiname": "RING",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fashionable Fingers",
+     "description": "Equipped rings on all ten fingers at once."
+    },
+    {
+     "apiname": "BOUNTY_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bounty Hunter",
+     "description": "Completed 20 bounty missions."
+    },
+    {
+     "apiname": "BOUNTY_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Super Bounty Hunter",
+     "description": "Completed 50 bounty missions."
+    },
+    {
+     "apiname": "RANK_FAME_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sea Legs-Havers",
+     "description": "Achieved the rank of Sea Legs-Havers."
+    },
+    {
+     "apiname": "RANK_FAME_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Popular Picaroons",
+     "description": "Achieved the rank of Popular Picaroons."
+    },
+    {
+     "apiname": "RANK_FAME_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Buccaneer Bigshots",
+     "description": "Achieved the rank of Buccaneer Bigshots."
+    },
+    {
+     "apiname": "RANK_FAME_D",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Legends of the Sea",
+     "description": "Achieved the rank of Legends of the Sea."
+    },
+    {
+     "apiname": "MEMBER_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Welcome to the Goro Pirates!",
+     "description": "Recruited 30 members to the Goro Pirates."
+    },
+    {
+     "apiname": "MEMBER_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Goro Pirates Set Sail!",
+     "description": "Recruited 50 members to the Goro Pirates."
+    },
+    {
+     "apiname": "MEMBER_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Goro Pirates, Go Go Go!",
+     "description": "Recruited 80 members to the Goro Pirates."
+    },
+    {
+     "apiname": "KIZUNA_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bonds Between Boys",
+     "description": "Viewed all of Noah's Drink Links."
+    },
+    {
+     "apiname": "KIZUNA_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bonds Between Men",
+     "description": "Viewed every Drink Link with the crew."
+    },
+    {
+     "apiname": "ARENA_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "New Star of the Coliseum",
+     "description": "Won 10 different matches in the Pirates' Coliseum."
+    },
+    {
+     "apiname": "ARENA_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ace of the Coliseum",
+     "description": "Won 20 different matches in the Pirates' Coliseum."
+    },
+    {
+     "apiname": "ARENA_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Master of the Coliseum",
+     "description": "Won 30 different matches in the Pirates' Coliseum."
+    },
+    {
+     "apiname": "AMON",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Legend of the Coliseum",
+     "description": ""
+    },
+    {
+     "apiname": "DEVIL_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Showdown on Rokka Island",
+     "description": ""
+    },
+    {
+     "apiname": "DEVIL_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Showdown on Atali Island",
+     "description": ""
+    },
+    {
+     "apiname": "DEVIL_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Showdown in Flame Heaven",
+     "description": ""
+    },
+    {
+     "apiname": "DEVIL_D",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Showdown in Frost Heaven",
+     "description": ""
+    },
+    {
+     "apiname": "DEVIL_E",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Remember the Goro Pirates!",
+     "description": ""
+    },
+    {
+     "apiname": "ADVENTURER",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Island Adventurer",
+     "description": "Completed 10 different islands."
+    },
+    {
+     "apiname": "TREASURE_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Novice Treasure Hunter",
+     "description": "Obtained 10 different treasures."
+    },
+    {
+     "apiname": "TREASURE_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Expert Treasure Hunter",
+     "description": "Obtained 40 different treasures."
+    },
+    {
+     "apiname": "GORO_SHIP",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "My Glorious Goromaru",
+     "description": "Obtained 50 customization parts for the Goromaru."
+    },
+    {
+     "apiname": "MAKE_WEAPON",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Julie-chan's Biggest Fan",
+     "description": "Created three different cannons at Julie's Gearworks."
+    },
+    {
+     "apiname": "ROCKET",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Rocket Sniper",
+     "description": "Sunk 5 enemy ships with the rocket launcher."
+    },
+    {
+     "apiname": "COOKING",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Domestic Pirate",
+     "description": "Cooked all recipes."
+    },
+    {
+     "apiname": "COORDINATE_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Goodbye, Old Me",
+     "description": "Obtained 20 types of clothing items."
+    },
+    {
+     "apiname": "COORDINATE_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Fashionista",
+     "description": "Obtained 50 types of clothing items."
+    },
+    {
+     "apiname": "COORDINATE_C",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Trendsetter",
+     "description": "Obtained 100 types of clothing items."
+    },
+    {
+     "apiname": "PHOTORALLY",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Memories of Honolulu",
+     "description": "Took 30 different photos for the Photo Rally."
+    },
+    {
+     "apiname": "KAONAJIMI",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Extreme Extrovert",
+     "description": "Befriended 50 people through Aloha Links."
+    },
+    {
+     "apiname": "FOOK_MOVE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "By Hook or By Crook",
+     "description": "Traveled using the chain hook 20 times."
+    },
+    {
+     "apiname": "FOOK_GET",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hooking and Gathering",
+     "description": "Captured 30 fish and bugs with the chain hook."
+    },
+    {
+     "apiname": "SUBSTORY_A",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Taking the Scenic Route",
+     "description": "Completed 10 substories."
+    },
+    {
+     "apiname": "SUBSTORY_B",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Main Story? What's That?",
+     "description": "Completed 20 substories."
+    },
+    {
+     "apiname": "MINATOKU",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "My Dream Minato Girl",
+     "description": "Partied with the Minato Girls and found true love."
+    },
+    {
+     "apiname": "PLAY_ALL_SPOT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Party Pirate",
+     "description": "Played 10 different minigames."
+    },
+    {
+     "apiname": "DRAGON_CART",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "High-Speed Pirate",
+     "description": "Won 3 different cups in Dragon Kart."
+    },
+    {
+     "apiname": "KARAOKE_SEA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sea Shanties",
+     "description": "Enjoyed karaoke on the deck of the Goromaru."
+    },
+    {
+     "apiname": "QUALIFICATION",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Erudite Pirate",
+     "description": "Obtained 5 certificates from the Ounabara Vocational School."
+    },
+    {
+     "apiname": "DELIVERY_CLEAR",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Crazy Captain",
+     "description": "Completed all Crazy Delivery courses."
+    },
+    {
+     "apiname": "BANBAN_batting",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Barrel Basher",
+     "description": "Destroyed a total of 1,500 barrels at the Bang Bang Batting Center."
+    },
+    {
+     "apiname": "GORO_kingdom",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Making a Menagerie",
+     "description": "Obtained 7 pets."
+    },
+    {
+     "apiname": "GOLD_BALL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Not Counting the Usual Ones",
+     "description": "Obtained 2 balls."
+    }
+   ],
+   "success": true
+  }
+ }
+}

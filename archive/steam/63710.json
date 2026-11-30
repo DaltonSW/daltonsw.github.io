@@ -1,0 +1,422 @@
+{
+ "provider": "steam",
+ "title": "BIT.TRIP RUNNER",
+ "updated": "2026-11-28",
+ "id": "63710",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 4,
+ "total": 26,
+ "first": "2014-03-22",
+ "last": "2014-06-22",
+ "platform": "PC",
+ "icon": "a208835fd59b0c549ab848303ddb1dfa142045fa",
+ "playtime_mins": 19,
+ "last_played": "2014-06-22",
+ "achievements": [
+  {
+   "key": "EXTRA_MODE",
+   "name": "RAINBOW.POWER",
+   "description": "Get CommanderVideo's cape",
+   "unlocked": true,
+   "date": "2014-03-22T16:41:00-05:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/faa21a26db51c664c551b7d3202a010dc0e06001.jpg",
+   "rarity": 88.4
+  },
+  {
+   "key": "FINISH_BONUS_CHALLENGE",
+   "name": "BONUS.GET",
+   "description": "Complete a bonus challenge",
+   "unlocked": true,
+   "date": "2014-03-22T16:41:36-05:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/d9b779dbffbaf5e39aa1d4194faa94cbaf902a69.jpg",
+   "rarity": 82.6
+  },
+  {
+   "key": "LEADERBOARD_RANK",
+   "name": "BIT.TRIPPER",
+   "description": "Register a high score on the leaderboards",
+   "unlocked": true,
+   "date": "2014-03-22T16:41:37-05:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/b0103bf33f25746583012f5ca6525d023a0db139.jpg",
+   "rarity": 85.4
+  },
+  {
+   "key": "EVERYONE_PLAYED_BRAID",
+   "name": "EVERYONE.PLAYED BRAID",
+   "description": "Bonk after missing a Gold Bar to rewind time and try again",
+   "unlocked": true,
+   "date": "2014-06-22T21:32:22-05:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/c5c2c8543f064aa01e7290a3e0e8082c66011c8f.jpg",
+   "rarity": 71.7
+  },
+  {
+   "key": "AMNESIA",
+   "name": "AMNESIA.MAKES YOU AFRAID",
+   "description": "Get Bonked by a monster",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/f41ae558a0061855ef9dc8ab11fa5edd53698833.jpg",
+   "rarity": 7.8
+  },
+  {
+   "key": "BLOCK_BEATS",
+   "name": "DEJA.VU",
+   "description": "Repel 100 Beats",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/77cd8147d9f53a9478745fd1b8cff17d1523f2bd.jpg",
+   "rarity": 7.1
+  },
+  {
+   "key": "BURGER_MOUTH",
+   "name": "BURGER.MOUTH",
+   "description": "BURGER MOUTH",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/9b6b641ad9c45935bc4ff2de7020bb440d98c8c1.jpg",
+   "rarity": 3.8
+  },
+  {
+   "key": "COMPLETE_HARD_DIFFICULTY",
+   "name": "RUNNING.HARD",
+   "description": "Beat all challenges on Perfect difficulty",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/b15e17f2d6a7fa5dcc69eed7ba7ab2f15ceff20f.jpg",
+   "rarity": 1.8
+  },
+  {
+   "key": "FINISH_LEVEL_1",
+   "name": "IMPETUS.COMPLETE",
+   "description": "Complete Impetus",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/3807518ec5094f136767b471d60a16c6c4354faa.jpg",
+   "rarity": 11.7
+  },
+  {
+   "key": "FINISH_LEVEL_1_11",
+   "name": "LONGEST.JOURNEY",
+   "description": "Complete Odyssey",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/201170a92a9408b6db3044b91b505bbb9f20a56b.jpg",
+   "rarity": 16
+  },
+  {
+   "key": "FINISH_LEVEL_2",
+   "name": "TENACITY.COMPLETE",
+   "description": "Complete Tenacity",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/7e0123255b6a526e4642369ea8fe9dd6ac35837b.jpg",
+   "rarity": 7.7
+  },
+  {
+   "key": "FINISH_LEVEL_3",
+   "name": "TRIUMPH.COMPLETE",
+   "description": "Complete Triumph",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/6a0234558a07e097ea8df9dccc3fc7749a82bea6.jpg",
+   "rarity": 3.6
+  },
+  {
+   "key": "FINISH_LEVEL_3_10",
+   "name": "THROW.DOWN",
+   "description": "Complete The Gauntlet",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/19e6be9eb64990e88b6ca12c145367fe898f7db9.jpg",
+   "rarity": 5.3
+  },
+  {
+   "key": "GAME_OVER",
+   "name": "MISSTEP",
+   "description": "Get the Game Over",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/cb173731d88e4b28b77a1aa2d9612fe9ffe434b7.jpg",
+   "rarity": 2.2
+  },
+  {
+   "key": "GONE_FISHIN",
+   "name": "GONE.FISHIN",
+   "description": "Catch a fish!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/468bb0c93d2678c64cd16fe74a325f83443c5860.jpg",
+   "hidden": true,
+   "rarity": 11.1
+  },
+  {
+   "key": "ONE_SITTING",
+   "name": "ENDURE",
+   "description": "Complete a level in one sitting",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/4461f4e2b663f5538c7b1659e8e887091d6e9af7.jpg",
+   "rarity": 3.5
+  },
+  {
+   "key": "PERFECT_EVERYTHING",
+   "name": "MASTER.RUNNER",
+   "description": "Get a PERFECT in all challenges",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/8e73c185f1de1bf3ef524561c3448b9b597ab915.jpg",
+   "rarity": 1.5
+  },
+  {
+   "key": "PERFECT_LEVEL_1",
+   "name": "FLAWLESS.IMPETUS",
+   "description": "Get a PERFECT score in all Impetus Challenges",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/b29f84c07e00d70cef9692286ade39264bf80714.jpg",
+   "rarity": 1.6
+  },
+  {
+   "key": "PERFECT_LEVEL_2",
+   "name": "FLAWLESS.TENACITY",
+   "description": "Get a PERFECT score in all Tenacity Challenges",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/6d40b71b49895456c4e602eff5ea5b422d43cfe5.jpg",
+   "rarity": 1.6
+  },
+  {
+   "key": "PERFECT_LEVEL_3",
+   "name": "FLAWLESS.TRIUMPH",
+   "description": "Get a PERFECT score in all Triumph Challenges",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/8623d493d2b86a56257b87658a91c79a987b2840.jpg",
+   "rarity": 1.5
+  },
+  {
+   "key": "PERFECT_ONE_CHALLENGE",
+   "name": "PERFECT.PIECE",
+   "description": "Get a PERFECT on one challenge",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/4e8abfb529f5ec9002f27ac910072bd0fa4bb17e.jpg",
+   "rarity": 5.6
+  },
+  {
+   "key": "PLAYING_TRINE",
+   "name": "PLAYING.TRINE WILL BLOW YOUR MIND",
+   "description": "Find 3 friends and beat the challenges they are in",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/e44ec718a7b3c0f2d7767fd528085b33fec8e2b5.jpg",
+   "rarity": 6
+  },
+  {
+   "key": "ROASTIN_MARSHMALLOWS",
+   "name": "ROASTIN.MARSHMALLOWS",
+   "description": "Roast your mallows over a campfire",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/c9be94d099ef99a090a71c99dac60e576697faa4.jpg",
+   "rarity": 62.3
+  },
+  {
+   "key": "THOUSAND_GOLDS",
+   "name": "HEART.OF.GOLD",
+   "description": "Collect 1,000 Gold Bars",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/9725075cb4e30e38014f636b92eda92e0da5b7fd.jpg",
+   "rarity": 31.5
+  },
+  {
+   "key": "THOUSAND_JUMPS",
+   "name": "RUNNER.UP",
+   "description": "Jump 1,000 times",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/fb3eeef32485d17cfaa6a9eb07a25038a9bddf04.jpg",
+   "rarity": 47.9
+  },
+  {
+   "key": "WATCH_CUTSCENE_5",
+   "name": "TIMBLETAUNT",
+   "description": "Watch the hidden cutscene",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63710/a96ddb5d1676822b601f7e60a448d16a525aa66b.jpg",
+   "rarity": 2.8
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "BIT.TRIP RUNNER",
+   "achievements": [
+    {
+     "apiname": "FINISH_LEVEL_1",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "IMPETUS.COMPLETE",
+     "description": "Complete Impetus"
+    },
+    {
+     "apiname": "FINISH_LEVEL_2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "TENACITY.COMPLETE",
+     "description": "Complete Tenacity"
+    },
+    {
+     "apiname": "FINISH_LEVEL_3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "TRIUMPH.COMPLETE",
+     "description": "Complete Triumph"
+    },
+    {
+     "apiname": "PERFECT_LEVEL_1",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "FLAWLESS.IMPETUS",
+     "description": "Get a PERFECT score in all Impetus Challenges"
+    },
+    {
+     "apiname": "PERFECT_LEVEL_2",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "FLAWLESS.TENACITY",
+     "description": "Get a PERFECT score in all Tenacity Challenges"
+    },
+    {
+     "apiname": "PERFECT_LEVEL_3",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "FLAWLESS.TRIUMPH",
+     "description": "Get a PERFECT score in all Triumph Challenges"
+    },
+    {
+     "apiname": "ONE_SITTING",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "ENDURE",
+     "description": "Complete a level in one sitting"
+    },
+    {
+     "apiname": "FINISH_BONUS_CHALLENGE",
+     "achieved": 1,
+     "unlocktime": 1395524496,
+     "name": "BONUS.GET",
+     "description": "Complete a bonus challenge"
+    },
+    {
+     "apiname": "GAME_OVER",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "MISSTEP",
+     "description": "Get the Game Over"
+    },
+    {
+     "apiname": "PERFECT_EVERYTHING",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "MASTER.RUNNER",
+     "description": "Get a PERFECT in all challenges"
+    },
+    {
+     "apiname": "BLOCK_BEATS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "DEJA.VU",
+     "description": "Repel 100 Beats"
+    },
+    {
+     "apiname": "THOUSAND_JUMPS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "RUNNER.UP",
+     "description": "Jump 1,000 times"
+    },
+    {
+     "apiname": "THOUSAND_GOLDS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "HEART.OF.GOLD",
+     "description": "Collect 1,000 Gold Bars"
+    },
+    {
+     "apiname": "FINISH_LEVEL_1_11",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "LONGEST.JOURNEY",
+     "description": "Complete Odyssey"
+    },
+    {
+     "apiname": "FINISH_LEVEL_3_10",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "THROW.DOWN",
+     "description": "Complete The Gauntlet"
+    },
+    {
+     "apiname": "WATCH_CUTSCENE_5",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "TIMBLETAUNT",
+     "description": "Watch the hidden cutscene"
+    },
+    {
+     "apiname": "LEADERBOARD_RANK",
+     "achieved": 1,
+     "unlocktime": 1395524497,
+     "name": "BIT.TRIPPER",
+     "description": "Register a high score on the leaderboards"
+    },
+    {
+     "apiname": "EXTRA_MODE",
+     "achieved": 1,
+     "unlocktime": 1395524460,
+     "name": "RAINBOW.POWER",
+     "description": "Get CommanderVideo's cape"
+    },
+    {
+     "apiname": "PERFECT_ONE_CHALLENGE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "PERFECT.PIECE",
+     "description": "Get a PERFECT on one challenge"
+    },
+    {
+     "apiname": "BURGER_MOUTH",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "BURGER.MOUTH",
+     "description": "BURGER MOUTH"
+    },
+    {
+     "apiname": "COMPLETE_HARD_DIFFICULTY",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "RUNNING.HARD",
+     "description": "Beat all challenges on Perfect difficulty"
+    },
+    {
+     "apiname": "ROASTIN_MARSHMALLOWS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "ROASTIN.MARSHMALLOWS",
+     "description": "Roast your mallows over a campfire"
+    },
+    {
+     "apiname": "GONE_FISHIN",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "GONE.FISHIN",
+     "description": ""
+    },
+    {
+     "apiname": "EVERYONE_PLAYED_BRAID",
+     "achieved": 1,
+     "unlocktime": 1403490742,
+     "name": "EVERYONE.PLAYED BRAID",
+     "description": "Bonk after missing a Gold Bar to rewind time and try again"
+    },
+    {
+     "apiname": "PLAYING_TRINE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "PLAYING.TRINE WILL BLOW YOUR MIND",
+     "description": "Find 3 friends and beat the challenges they are in"
+    },
+    {
+     "apiname": "AMNESIA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "AMNESIA.MAKES YOU AFRAID",
+     "description": "Get Bonked by a monster"
+    }
+   ],
+   "success": true
+  }
+ }
+}

@@ -1,0 +1,11 @@
+providers:
+    - provider: steam
+      platform: PC
+      fetched: "2026-11-28"
+      stats:
+        - key: STAT_RUNES_FOUND
+          name: Runes found
+          value: 6
+        - key: STAT_SLIVERS_CARRIED
+          name: Most slivers carried
+          value: 22

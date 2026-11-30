@@ -1,0 +1,38 @@
+{
+ "provider": "steam",
+ "title": "A Bird Story",
+ "updated": "2026-11-28",
+ "id": "327410",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 1,
+ "platform": "PC",
+ "icon": "cef549201cdfcf82ae56d9975cdcf96ea5515760",
+ "achievements": [
+  {
+   "key": "ACH_FIN",
+   "name": "Tomorrow",
+   "description": "Ending reached",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/327410/ad8eb9f64c8b53db07e50b26e05302a091d0f2df.jpg",
+   "rarity": 49.1
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "A Bird Story",
+   "achievements": [
+    {
+     "apiname": "ACH_FIN",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Tomorrow",
+     "description": "Ending reached"
+    }
+   ],
+   "success": true
+  }
+ }
+}

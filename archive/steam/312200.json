@@ -1,0 +1,329 @@
+{
+ "provider": "steam",
+ "title": "Chasm",
+ "updated": "2026-11-28",
+ "id": "312200",
+ "fetched": "2026-11-28",
+ "last_attempt": "2026-11-28",
+ "unlocked": 0,
+ "total": 20,
+ "platform": "PC",
+ "icon": "3b2549ea1344ab9680c2a7d7283057c2e5890638",
+ "achievements": [
+  {
+   "key": "ACH_100_BESTIARY",
+   "name": "Zoologist",
+   "description": "Unlock all the Bestiary entries.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/f220ec3f418c5a5174eaf9cd35ec8fb93e69b739.jpg",
+   "rarity": 4
+  },
+  {
+   "key": "ACH_100_BOSSDROP",
+   "name": "Prizefighter",
+   "description": "Defeat a boss without getting hit.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/fa8e8c1889152209c8ab908190d7d745e3847ec7.jpg",
+   "rarity": 5.3
+  },
+  {
+   "key": "ACH_100_CRATE",
+   "name": "Crate Buster",
+   "description": "Break all the crates in the game.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/c3d25e3b78bba96b714f12ab05cac4517a8b5546.jpg",
+   "rarity": 12.8
+  },
+  {
+   "key": "ACH_100_JOURNAL",
+   "name": "Bookworm",
+   "description": "Find all the Journal Entries in the game.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/2b380ba98cb70c51df77b1fe5469bc3e664b146b.jpg",
+   "rarity": 13.3
+  },
+  {
+   "key": "ACH_100_MAP",
+   "name": "Explorer",
+   "description": "Explore 100% of the map.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/428ce484f373b7b767a1f595793ab74cdcf3c79a.jpg",
+   "rarity": 7.2
+  },
+  {
+   "key": "ACH_100_NPC",
+   "name": "Socialite",
+   "description": "Rescue all the missing villagers.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/0ff941a890885453d7358283180788eb58e5665e.jpg",
+   "rarity": 16
+  },
+  {
+   "key": "ACH_100_POWER",
+   "name": "Superhero",
+   "description": "Find all the Powerups in the game.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/70ba4337b6885552eaa34995d0203f5b95d7b425.jpg",
+   "rarity": 16.8
+  },
+  {
+   "key": "ACH_100_SIDE",
+   "name": "Good Samaritan",
+   "description": "Complete all villager sidequests.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/93ef15a5e8117a3323356526dfc9789f109999ab.jpg",
+   "rarity": 6.8
+  },
+  {
+   "key": "ACH_BEAT_HARD",
+   "name": "Guildean Knight",
+   "description": "Complete the game on Hard difficulty.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/d2c6eadf049c4a525b65b374950966b7d76f4b93.jpg",
+   "rarity": 3.2
+  },
+  {
+   "key": "ACH_BEAT_MORTAL",
+   "name": "Mere Mortal",
+   "description": "Complete the game as a Mortal.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/e4be2138406da970e8394fa337b054b54b42caef.jpg",
+   "rarity": 2.1
+  },
+  {
+   "key": "ACH_BOSS_CATA",
+   "name": "Bone Worm",
+   "description": "Defeat the Bone Worm.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/d81283ee47dbb93db66e95508be56eaa170d9fe7.jpg",
+   "hidden": true,
+   "rarity": 33.8
+  },
+  {
+   "key": "ACH_BOSS_GOL",
+   "name": "Titan",
+   "description": "Defeat the Titan.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/a26d17c32a3d2dac79e30be32a22cad41d62d968.jpg",
+   "hidden": true,
+   "rarity": 25.5
+  },
+  {
+   "key": "ACH_BOSS_KING",
+   "name": "King Trell",
+   "description": "Defeat King Trell.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/a3db9065d010834e1ef5f989e998840bd102f218.jpg",
+   "hidden": true,
+   "rarity": 20.6
+  },
+  {
+   "key": "ACH_BOSS_SHA",
+   "name": "Shaman",
+   "description": "Defeat the Shaman.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/a61c268e68c36e3e0406131e52890c3690e050ec.jpg",
+   "hidden": true,
+   "rarity": 17.5
+  },
+  {
+   "key": "ACH_BOSS_ULAK",
+   "name": "Ulak",
+   "description": "Defeat Ulak.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/1acc74fd781efe2175d40a8d59c5b5eb932a6406.jpg",
+   "hidden": true,
+   "rarity": 14.8
+  },
+  {
+   "key": "ACH_BOSS_WEN",
+   "name": "Wendigo",
+   "description": "Defeat the Wendigo.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/a4408f149767bfc036ba3aa80699b1656e5d65d2.jpg",
+   "hidden": true,
+   "rarity": 45.2
+  },
+  {
+   "key": "ACH_GLADIATOR",
+   "name": "Gladiator",
+   "description": "Become the Arena champion.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/77595a68246cd6e82e2919da23d05a7c15f843e0.jpg",
+   "rarity": 17.7
+  },
+  {
+   "key": "ACH_KILL_100",
+   "name": "Warrior",
+   "description": "Defeat 100 enemies.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/7148c980688180cbcda9eb5c3e43a344761563ee.jpg",
+   "rarity": 59.7
+  },
+  {
+   "key": "ACH_KILL_1000",
+   "name": "Monster Slayer",
+   "description": "Defeat 1,000 enemies.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/09b7307193f6afa7f28474d93621d9d23665c4d8.jpg",
+   "rarity": 26.6
+  },
+  {
+   "key": "ACH_SPEND_5000",
+   "name": "Big Spender",
+   "description": "Spend 5,000 gold.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/312200/2f6f73d7bad900a30037149dc61b07e4d54b9412.jpg",
+   "rarity": 20
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Chasm",
+   "achievements": [
+    {
+     "apiname": "ACH_KILL_100",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Warrior",
+     "description": "Defeat 100 enemies."
+    },
+    {
+     "apiname": "ACH_KILL_1000",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Monster Slayer",
+     "description": "Defeat 1,000 enemies."
+    },
+    {
+     "apiname": "ACH_BOSS_WEN",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Wendigo",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_BOSS_CATA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bone Worm",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_BOSS_GOL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Titan",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_BOSS_KING",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "King Trell",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_BOSS_SHA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Shaman",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_BOSS_ULAK",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ulak",
+     "description": ""
+    },
+    {
+     "apiname": "ACH_SPEND_5000",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Big Spender",
+     "description": "Spend 5,000 gold."
+    },
+    {
+     "apiname": "ACH_100_JOURNAL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bookworm",
+     "description": "Find all the Journal Entries in the game."
+    },
+    {
+     "apiname": "ACH_100_POWER",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Superhero",
+     "description": "Find all the Powerups in the game."
+    },
+    {
+     "apiname": "ACH_100_CRATE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Crate Buster",
+     "description": "Break all the crates in the game."
+    },
+    {
+     "apiname": "ACH_100_NPC",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Socialite",
+     "description": "Rescue all the missing villagers."
+    },
+    {
+     "apiname": "ACH_100_SIDE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Good Samaritan",
+     "description": "Complete all villager sidequests."
+    },
+    {
+     "apiname": "ACH_100_MAP",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Explorer",
+     "description": "Explore 100% of the map."
+    },
+    {
+     "apiname": "ACH_100_BESTIARY",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Zoologist",
+     "description": "Unlock all the Bestiary entries."
+    },
+    {
+     "apiname": "ACH_100_BOSSDROP",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Prizefighter",
+     "description": "Defeat a boss without getting hit."
+    },
+    {
+     "apiname": "ACH_BEAT_HARD",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Guildean Knight",
+     "description": "Complete the game on Hard difficulty."
+    },
+    {
+     "apiname": "ACH_BEAT_MORTAL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mere Mortal",
+     "description": "Complete the game as a Mortal."
+    },
+    {
+     "apiname": "ACH_GLADIATOR",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Gladiator",
+     "description": "Become the Arena champion."
+    }
+   ],
+   "success": true
+  }
+ }
+}
