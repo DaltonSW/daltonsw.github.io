@@ -7,6 +7,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
+	"math"
 	"net/http"
 	"net/url"
 	"strconv"
@@ -482,7 +483,11 @@ func FetchRecord(ctx context.Context, client *RAClient, gameID string, recent *R
 			Icon:        a.BadgeName,
 		}
 		if progress.NumDistinctPlayers > 0 {
-			entry.Rarity = float64(a.NumAwarded) / float64(progress.NumDistinctPlayers) * 100
+			// One decimal, matching what Steam reports; a nonzero share never rounds away.
+			if a.NumAwarded > 0 {
+				pct := float64(a.NumAwarded) / float64(progress.NumDistinctPlayers) * 100
+				entry.Rarity = math.Max(math.Round(pct*10)/10, 0.1)
+			}
 		}
 		if earned, hardcore, ok := a.Earned(); ok {
 			entry.Unlocked = true
