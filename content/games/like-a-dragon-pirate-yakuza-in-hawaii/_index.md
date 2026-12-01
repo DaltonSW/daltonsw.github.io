@@ -1,20 +1,16 @@
 ---
-title: "Like a Dragon: Pirate Yakuza in Hawaii"
-platform: "PC"
-retroachievements_id:
+title: 'Like a Dragon: Pirate Yakuza in Hawaii'
+platform: PC
+retroachievements_id: null
 steam_appid: 3061810
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["like-a-dragon-pirate-yakuza-in-hawaii"]
+    games:
+      - like-a-dragon-pirate-yakuza-in-hawaii
+cover: null
 ---
 
 

@@ -1,0 +1,1364 @@
+{
+ "provider": "steam",
+ "title": "The Talos Principle 2",
+ "updated": "2026-11-29",
+ "id": "835960",
+ "fetched": "2026-11-29",
+ "last_attempt": "2026-11-29",
+ "unlocked": 0,
+ "total": 87,
+ "platform": "PC",
+ "icon": "3f79ab72358e4a867351997738c994cdab35da19",
+ "achievements": [
+  {
+   "key": "AbAeterno",
+   "name": "Ab Aeterno",
+   "description": "Defy death.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/eb5bdf60467a86361cf3a25e05c0e1507a0843b7.jpg",
+   "rarity": 32.5
+  },
+  {
+   "key": "AbInitio",
+   "name": "Ab Initio",
+   "description": "Finish the calibration process.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/bf205fac3b79878abd93096b268dc0e6e9b0515e.jpg",
+   "hidden": true,
+   "rarity": 85.1
+  },
+  {
+   "key": "AnthropicHills",
+   "name": "Anthropic Hills",
+   "description": "Activate the tower in the Anthropic Hills.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9c55f3bc82f33380b1fc130687af0df42ec3cad9.jpg",
+   "hidden": true,
+   "rarity": 44.1
+  },
+  {
+   "key": "Archaeologist",
+   "name": "Archaeologist",
+   "description": "Find 10 ancient human artifacts.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/776aca359272a458a0101a825d219b4a978b5b57.jpg",
+   "rarity": 13.3
+  },
+  {
+   "key": "Balance",
+   "name": "Balance",
+   "description": "Maintain the status quo in New Jerusalem... for now.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/92f35a8716d8c474d096d951d8e1fbc601c16b27.jpg",
+   "rarity": 11.8
+  },
+  {
+   "key": "BecomingSmarter",
+   "name": "Becoming Smarter",
+   "description": "Return to a puzzle for a second attempt.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/d2d089b3d3d5ed23a17fd76f7a053570d3f7d07b.jpg",
+   "rarity": 67.9
+  },
+  {
+   "key": "BreakTheLoop",
+   "name": "Break the Loop",
+   "description": "Make a choice that will define the future.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/e71d6f227eac569aeae9837efc90119b5752ea7d.jpg",
+   "hidden": true,
+   "rarity": 39
+  },
+  {
+   "key": "BridgeBuilder",
+   "name": "Bridge Builder",
+   "description": "Build one bridge.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/febc4de7148c3ce6dddc000cce4631f61bcaac05.jpg",
+   "hidden": true,
+   "rarity": 72.7
+  },
+  {
+   "key": "ChasingTheLight",
+   "name": "Chasing the Light",
+   "description": "Activate a Prometheus monument without stopping the spark-chasing music.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/d8454539b249d75871868c1d3c3242239faf1825.jpg",
+   "rarity": 48.2
+  },
+  {
+   "key": "Chicken",
+   "name": "Chicken",
+   "description": "Refuse to go along on the expedition.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/05c79219ecf038432e0c7f550d457d5e92d0ce12.jpg",
+   "rarity": 9.4
+  },
+  {
+   "key": "CircularOasis",
+   "name": "Circular Oasis",
+   "description": "Activate the tower at the Circular Oasis.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/c6af245fc2d8da36365a4017bbf3c75299e9fd7d.jpg",
+   "hidden": true,
+   "rarity": 47.2
+  },
+  {
+   "key": "DLC1_AmorVincitOmnia",
+   "name": "Amor Vincit Omnia",
+   "description": "Fully reconstruct Sarabhai in Orpheus Ascending.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/a537d40d30e833cd565d54e20c5a32754ecf335e.jpg",
+   "hidden": true,
+   "rarity": 56.8
+  },
+  {
+   "key": "DLC1_Ancestry",
+   "name": "Ancestry",
+   "description": "Find every QR message in Orpheus Ascending.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/820436a6431fd573854472a34a4637c958ef7fc9.jpg",
+   "rarity": 16.9
+  },
+  {
+   "key": "DLC1_FirstSteps",
+   "name": "First Steps",
+   "description": "Recover one fragment in Orpheus Ascending.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/59a2c31ebe757c71ddbdac1288a1da420fcb2425.jpg",
+   "hidden": true,
+   "rarity": 66.6
+  },
+  {
+   "key": "DLC1_LowIntDialog",
+   "name": "Low Int Dialogue",
+   "description": "Interact with an old friend in Orpheus Ascending.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/f13068872a43e18299c86864791706bf3b532cb7.jpg",
+   "hidden": true,
+   "rarity": 44.8
+  },
+  {
+   "key": "DLC1_OnlyConnect",
+   "name": "Only Connect",
+   "description": "Recover sixteen fragments in Orpheus Ascending.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/564ad536d69683874036cc09b885f5165e91221e.jpg",
+   "hidden": true,
+   "rarity": 60.1
+  },
+  {
+   "key": "DLC1_TheMystery",
+   "name": "The Mystery",
+   "description": "Fully reconstuct the mysterious file in Orpheus Ascending.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9ba67d1c6f379b3e1d14573c126ffaabe8293323.jpg",
+   "hidden": true,
+   "rarity": 45.7
+  },
+  {
+   "key": "DLC1_WhatsThis",
+   "name": "What's This?",
+   "description": "Start reconstructing the mysterious file in Orpheus Ascending.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/b89d4f5f6fa36755a939eb9ce5301c3270322939.jpg",
+   "hidden": true,
+   "rarity": 50.7
+  },
+  {
+   "key": "DLC2_Aesthete",
+   "name": "Aesthete",
+   "description": "Solve every puzzle in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/3301d6f04fff2798a0160ef52532c5912d42f972.jpg",
+   "rarity": 40.1
+  },
+  {
+   "key": "DLC2_BlueMoons",
+   "name": "Blue Moons",
+   "description": "Power up the blue lighthouse in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/628d9467538131c3812b85e18d349cfaeda55f92.jpg",
+   "hidden": true,
+   "rarity": 47.9
+  },
+  {
+   "key": "DLC2_CatLady",
+   "name": "Cat Lady",
+   "description": "Solve one Sphinx monument in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/116cf39679da4ef56eebbaa6b614a6981037029b.jpg",
+   "hidden": true,
+   "rarity": 36.5
+  },
+  {
+   "key": "DLC2_GreenFields",
+   "name": "Green Fields",
+   "description": "Power up the green lighthouse in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/4e742d2f1988f10ae1bb2dadc2f668fc79010115.jpg",
+   "hidden": true,
+   "rarity": 50.7
+  },
+  {
+   "key": "DLC2_LoveYourBeard",
+   "name": "I Love Your Beard",
+   "description": "Solve one Prometheus monument in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/a0e4a32765ba88054e600bf89ea6ac1d1ff06521.jpg",
+   "hidden": true,
+   "rarity": 45.2
+  },
+  {
+   "key": "DLC2_Monumental",
+   "name": "Monumental",
+   "description": "Solve all monuments in Isle of the Blessed. Because you want to.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/6992942d5ee2989fdc55bb7b5d389cb5df8cdca6.jpg",
+   "rarity": 31.8
+  },
+  {
+   "key": "DLC2_New1k",
+   "name": "The New 1k",
+   "description": "Solve the Hexahedron in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/e7b04fc189d50a91c9545f206a238beb855faf8d.jpg",
+   "hidden": true,
+   "rarity": 44.6
+  },
+  {
+   "key": "DLC2_OhShiny",
+   "name": "Oh, Shiny!",
+   "description": "Find a Prometheus Spark in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/96d33970a8e5b2d6f7083f97d4e6a5da3ee8af58.jpg",
+   "rarity": 48.4
+  },
+  {
+   "key": "DLC2_RedSuns",
+   "name": "Red Suns",
+   "description": "Power up the red lighthouse in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/ab5a5673d40808bc9bd290d6d243451264de001a.jpg",
+   "hidden": true,
+   "rarity": 49.1
+  },
+  {
+   "key": "DLC2_ShowingOff",
+   "name": "Showing Off",
+   "description": "Solve both Pandora monuments without using a static connector outside puzzles in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/8200371a5acef2a4e587fb53164675102e5878f4.jpg",
+   "rarity": 25.9
+  },
+  {
+   "key": "DLC2_TheCreator",
+   "name": "The Creator",
+   "description": "Collect all of Barzai's speeches in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/5e24800e51c599be44f82434b188a2bce4340b6d.jpg",
+   "rarity": 29.1
+  },
+  {
+   "key": "DLC2_Unboxing",
+   "name": "Unboxing",
+   "description": "Solve one Pandora monument in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/7345f192e25fc1d73a7af728ef4daaa2fc044d77.jpg",
+   "hidden": true,
+   "rarity": 38
+  },
+  {
+   "key": "DLC2_YouCanDo",
+   "name": "You Can Do This",
+   "description": "Solve a puzzle in Isle of the Blessed.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/e8677edbc645e665049f4926e88e5b2f848d596a.jpg",
+   "hidden": true,
+   "rarity": 57.6
+  },
+  {
+   "key": "DLC3_DifficultySpike",
+   "name": "Difficulty Spike",
+   "description": "Solve one puzzle in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/459d1eb51e5932f5647b47e58d81ad92f10b0b66.jpg",
+   "hidden": true,
+   "rarity": 42.8
+  },
+  {
+   "key": "DLC3_Explorer",
+   "name": "Explorer",
+   "description": "Use a bridge to reach a new island in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/5ad89ce4a30b13c4bd9345201f526c1c54403ff1.jpg",
+   "rarity": 44.9
+  },
+  {
+   "key": "DLC3_HiddenStrength",
+   "name": "Hidden Strength",
+   "description": "Find all three hidden dreams in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/0ebd0294b7a4904062dd56fe0af312ae7aa8ab9a.jpg",
+   "rarity": 22.1
+  },
+  {
+   "key": "DLC3_NightTerrors",
+   "name": "Night Terrors",
+   "description": "Find every nightmare in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/23e573429af1cf66bf7050076c3ffb836fbfc767.jpg",
+   "rarity": 19.3
+  },
+  {
+   "key": "DLC3_ReadyToGo",
+   "name": "Ready to Go",
+   "description": "Solve eight puzzles in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/cfe307410cd4bfcac22bb89e87c9d25d850f8c7b.jpg",
+   "hidden": true,
+   "rarity": 36
+  },
+  {
+   "key": "DLC3_Revelation",
+   "name": "Revelation",
+   "description": "Solve all puzzles in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/e5154457ca96331b8598187028807dc328b26bc0.jpg",
+   "rarity": 27.9
+  },
+  {
+   "key": "DLC3_ShortcutToPuzzles",
+   "name": "A Shortcut to Puzzles",
+   "description": "Use a map to teleport in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/d9fc343fa15764d0f475f4110d299fff8d7a9b94.jpg",
+   "rarity": 37.7
+  },
+  {
+   "key": "DLC3_TheAbyss",
+   "name": "The Abyss",
+   "description": "Finish the fragmented text adventure in Into The Abyss.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/8f8dee9cd45e1210fcd2a3716514e0a6c709bfb8.jpg",
+   "rarity": 25.1
+  },
+  {
+   "key": "DesolateIsland",
+   "name": "Desolate Island",
+   "description": "Activate the tower on the Desolate Island.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9a2dd5cb4c76ee891bdaa974cb94e267e5577494.jpg",
+   "hidden": true,
+   "rarity": 57.3
+  },
+  {
+   "key": "Discovery",
+   "name": "Discovery",
+   "description": "Find an ancient human artifact.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/aca8c7344ca3fcc4330334179413f7c31598f176.jpg",
+   "rarity": 60.5
+  },
+  {
+   "key": "EasternWetlands",
+   "name": "Eastern Wetlands",
+   "description": "Activate the tower in the Eastern Wetlands.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/c005426beef2aeb6206b1e5d6b805417856fcc57.jpg",
+   "hidden": true,
+   "rarity": 62.3
+  },
+  {
+   "key": "EcstaticTruth",
+   "name": "Ecstatic Truth",
+   "description": "Collect all 12 of Lifthrasir's audio logs.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9a1f19f701695a1e0180edb9702efc342a99ac09.jpg",
+   "rarity": 27.4
+  },
+  {
+   "key": "Excellent",
+   "name": "Excellent",
+   "description": "Tell Purple what to do about his voice.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/e84c8506fb44985662f92d88023f57b6a91e74bf.jpg",
+   "rarity": 37.1
+  },
+  {
+   "key": "FloodedValley",
+   "name": "Flooded Valley",
+   "description": "Activate the tower in the Flooded Valley.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/6a3d2d7c1b8f45028beb8dd6800b44360a546856.jpg",
+   "hidden": true,
+   "rarity": 55.4
+  },
+  {
+   "key": "GnothiSeauton",
+   "name": "Gnothi Seauton",
+   "description": "Use a functioning Somnodrome.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/b3720297865ab5c3168d2c0cbf38063a94a01583.jpg",
+   "hidden": true,
+   "rarity": 28
+  },
+  {
+   "key": "GoodCitizen",
+   "name": "Good Citizen",
+   "description": "Explore New Jerusalem in its entirety.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/bf272a2161d9d8ed6d25c9e55f489517e4db2878.jpg",
+   "rarity": 27.7
+  },
+  {
+   "key": "GrasslandsRing",
+   "name": "Grasslands Ring",
+   "description": "Activate the tower at the Grasslands Ring.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/1e7824aff74e0fc2ff3d9f19a2b85eeebe6bdc79.jpg",
+   "hidden": true,
+   "rarity": 72.1
+  },
+  {
+   "key": "HighPlain",
+   "name": "High Plain",
+   "description": "Activate the tower on the High Plain.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/4a371894281d313b081d0562478685d67fa3e036.jpg",
+   "hidden": true,
+   "rarity": 43.4
+  },
+  {
+   "key": "IntoTheMachine",
+   "name": "Into the Machine",
+   "description": "Enter the Megastructure.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/933551d62d85c0df9f571458db38b1529b93ea87.jpg",
+   "hidden": true,
+   "rarity": 62.2
+  },
+  {
+   "key": "JustOneLap",
+   "name": "Just One Lap",
+   "description": "Solve \"Loop\" without doing multiple circles.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/55ab2d54a8fab75351179f428f1f8607f92f8b1c.jpg",
+   "rarity": 42.8
+  },
+  {
+   "key": "LordOfTheFiles",
+   "name": "Lord of the Files",
+   "description": "Read 30 texts on terminals.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/0a2a7cabf20d168e7943eeb67757a3a29c6fe855.jpg",
+   "rarity": 56.9
+  },
+  {
+   "key": "LostMarshes",
+   "name": "Lost Marshes",
+   "description": "Activate the tower in the Lost Marshes.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/2bfbfef2c3ec17f06dcec0036c4e3ce3b87db9b4.jpg",
+   "hidden": true,
+   "rarity": 52.9
+  },
+  {
+   "key": "MistressOfRiddles",
+   "name": "Mistress of Riddles",
+   "description": "Solve one Sphinx monument.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/324ab4619544e2b3b3da0d4c66ff3b01d3e59e19.jpg",
+   "rarity": 50.2
+  },
+  {
+   "key": "Mnemosyne",
+   "name": "Mnemosyne",
+   "description": "Find every manifestation of the past.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/30f64945004f3fbbb45b64101f08c8801ba363bb.jpg",
+   "rarity": 18.2
+  },
+  {
+   "key": "MuseumExplorer",
+   "name": "Museum Explorer",
+   "description": "Explore the Museum of the Simulation in its entirety.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/a409bb8c6889534cd96cc74402ff175a66fb15d5.jpg",
+   "rarity": 49.6
+  },
+  {
+   "key": "MuseumVisitor",
+   "name": "Museum Visitor",
+   "description": "Visit New Jerusalem's Museum of the Simulation.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/08d1fdb6a3e78b78a43a47750ce8cf051dc33894.jpg",
+   "rarity": 67.6
+  },
+  {
+   "key": "NewBeginning",
+   "name": "A New Beginning",
+   "description": "Help Byron get elected mayor.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/d462353e5a85ecbb6f64a4c5ee436c46892eaee1.jpg",
+   "rarity": 33.3
+  },
+  {
+   "key": "NewMorality",
+   "name": "A New Morality",
+   "description": "Help Rand get elected mayor.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/78469403eb8d9aabe8f940da03bc2552b32e6b18.jpg",
+   "rarity": 3.6
+  },
+  {
+   "key": "NotWhatItSeems",
+   "name": "Not What It Seems",
+   "description": "Get involved behind the scenes.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/165b540489a3bff4b69b2af9e90ede2da2faa580.jpg",
+   "rarity": 42.5
+  },
+  {
+   "key": "Overload",
+   "name": "Overload",
+   "description": "Experience a datastream overload.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/6a010585fdc757cc7d2b72a69ad52d9d9ea738b4.jpg",
+   "hidden": true,
+   "rarity": 67.4
+  },
+  {
+   "key": "Persistent",
+   "name": "Persistent",
+   "description": "Work on solving a puzzle for more than 20 minutes.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/52b3928e351e8723165f22df135d8b954e3d2620.jpg",
+   "rarity": 47.9
+  },
+  {
+   "key": "PrometheusUnbound",
+   "name": "Prometheus Unbound",
+   "description": "Free Prometheus from his chains.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/e42889b67300d778ad0676ccb3bcbb898f1852b8.jpg",
+   "rarity": 46.6
+  },
+  {
+   "key": "PuzzleFiend",
+   "name": "Puzzle Fiend",
+   "description": "Solve all regular puzzles.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9b53572dcb7296ef088d0b9f78cfeaabb12210d2.jpg",
+   "rarity": 39.1
+  },
+  {
+   "key": "RemnantsOfThePast",
+   "name": "Remnants of the Past",
+   "description": "Discover a trace of what happened on the island.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/04039a16cfea49ce6159e63184d3e92bf9514ba9.jpg",
+   "rarity": 63.1
+  },
+  {
+   "key": "RenaissanceRobot",
+   "name": "Renaissance Robot",
+   "description": "Solve all puzzles and monuments.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/c8d58bd8691e5ca1982373092aac2fe8a47d7fe2.jpg",
+   "rarity": 28
+  },
+  {
+   "key": "ScientiaVincereTenebras",
+   "name": "Scientia Vincere Tenebras",
+   "description": "Explore all of the lost labs.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/f5e4da452e5073567e3bf3ee956f711790483552.jpg",
+   "rarity": 38.2
+  },
+  {
+   "key": "Signatory",
+   "name": "Signatory",
+   "description": "Provide your digital signature to someone.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/521f89dc8fd83690df6e535bfef0d5276cf16414.jpg",
+   "rarity": 56.3
+  },
+  {
+   "key": "SingleRod",
+   "name": "Single Rod",
+   "description": "Solve \"Seesaw\" puzzle by picking up only one connector.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/e52084fb3e78180f9a404a5874c866087d596697.jpg",
+   "rarity": 6.7
+  },
+  {
+   "key": "Sinner",
+   "name": "Sinner",
+   "description": "Have a heated argument with Thecla.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9f8d80d3b549870441debe67132be41448327723.jpg",
+   "rarity": 5.6
+  },
+  {
+   "key": "SouthernCoast",
+   "name": "Southern Coast",
+   "description": "Activate the tower on the Southern Coast.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/65bcdeabc829d046829c733ec3828d8b99487a44.jpg",
+   "hidden": true,
+   "rarity": 49.9
+  },
+  {
+   "key": "TeamSpirit",
+   "name": "Team Spirit",
+   "description": "Talk to each member of your team.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/70eeb65eac20ed590be5fcbfd27654b6e71f708e.jpg",
+   "rarity": 50.7
+  },
+  {
+   "key": "TextAdventurer",
+   "name": "Text Adventurer",
+   "description": "Finish all three text adventures in the exhibition.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/c43d7de5a1e3d17ba6326d1e581faabdb8bc2605.jpg",
+   "rarity": 13.1
+  },
+  {
+   "key": "TheAllGifted",
+   "name": "The All-Gifted",
+   "description": "Solve one Pandora monument.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9e5b8884b66d11d688dc7375a73cc8a148243b43.jpg",
+   "rarity": 47.8
+  },
+  {
+   "key": "TheEdgeOfForever",
+   "name": "The Edge of Forever",
+   "description": "Discover a vision of things to come.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/2c9126651c26316027a07942fc5b00ab6cbc8764.jpg",
+   "rarity": 25.6
+  },
+  {
+   "key": "TheFuture",
+   "name": "The Future",
+   "description": "Go above and beyond to change the future.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/3edb040a0bc9ec3e1d2c8b46023f0466a2dabca2.jpg",
+   "hidden": true,
+   "rarity": 30.5
+  },
+  {
+   "key": "TheHardWay",
+   "name": "The Hard Way",
+   "description": "Solve \"Switcheroo\" without using the \"keep connections\" option.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/fd6f823d8a2b1acd94363c83f9c5f93a12811bb3.jpg",
+   "rarity": 8.7
+  },
+  {
+   "key": "TheSpark",
+   "name": "The Spark",
+   "description": "Find one Prometheus spark.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/673477010a59ad1b032762967309dcdeea6304c1.jpg",
+   "rarity": 63.2
+  },
+  {
+   "key": "TheThiefOfFire",
+   "name": "The Thief of Fire",
+   "description": "Solve one Prometheus monument.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/0a99ba11b566543543352168f3b34b86852c031b.jpg",
+   "rarity": 57.2
+  },
+  {
+   "key": "TheWordEndures",
+   "name": "The Word Endures",
+   "description": "Explore content on a lost terminal.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/3d7d534f8650e5ee7a57dda4cef4b7845c002dac.jpg",
+   "rarity": 75.3
+  },
+  {
+   "key": "TouchGrass",
+   "name": "Touch Grass",
+   "description": "Read 10 Social Media entries.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/8913ce1a2b0614ed5a3989c209c23ce579340421.jpg",
+   "rarity": 52.9
+  },
+  {
+   "key": "TrevorsBiographer",
+   "name": "Trevor's Biographer",
+   "description": "Collect all 12 of Trevor's audio logs.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/d6bb576bb73e6ac535356c6b4eee24759f3883ca.jpg",
+   "rarity": 31.4
+  },
+  {
+   "key": "VerdantCanyon",
+   "name": "Verdant Canyon",
+   "description": "Activate the tower at the Verdant Canyon.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/1720eeb98576fa3eba82c6d3fa4a8ba858d4f4f5.jpg",
+   "hidden": true,
+   "rarity": 48.2
+  },
+  {
+   "key": "Wanderers",
+   "name": "Wanderers",
+   "description": "Embark on the expedition.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/88cf999ffac664ece338ab6ad7e1a8ad6aaa43a7.jpg",
+   "hidden": true,
+   "rarity": 78.4
+  },
+  {
+   "key": "WesternDelta",
+   "name": "Western Delta",
+   "description": "Activate the tower in the Western Delta.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/3cda69ecaa5b7cfa4c5bfef253ff55ae1cd22892.jpg",
+   "hidden": true,
+   "rarity": 44.9
+  },
+  {
+   "key": "WoodedPlateau",
+   "name": "Wooded Plateau",
+   "description": "Activate the tower at the Wooded Plateau.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/40b501da34269b70538fd00d421f3da2a83cef18.jpg",
+   "hidden": true,
+   "rarity": 66.3
+  },
+  {
+   "key": "YourBiggestFan",
+   "name": "Your Biggest Fan",
+   "description": "Tell Schuyler what to do with his life... or not.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/835960/9c2649b64798201388e21a47072e4feb194de3a3.jpg",
+   "rarity": 52.4
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "The Talos Principle 2",
+   "achievements": [
+    {
+     "apiname": "AbInitio",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ab Initio",
+     "description": ""
+    },
+    {
+     "apiname": "Wanderers",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Wanderers",
+     "description": ""
+    },
+    {
+     "apiname": "NotWhatItSeems",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Not What It Seems",
+     "description": "Get involved behind the scenes."
+    },
+    {
+     "apiname": "Overload",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Overload",
+     "description": ""
+    },
+    {
+     "apiname": "GrasslandsRing",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Grasslands Ring",
+     "description": ""
+    },
+    {
+     "apiname": "WoodedPlateau",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Wooded Plateau",
+     "description": ""
+    },
+    {
+     "apiname": "EasternWetlands",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Eastern Wetlands",
+     "description": ""
+    },
+    {
+     "apiname": "DesolateIsland",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Desolate Island",
+     "description": ""
+    },
+    {
+     "apiname": "FloodedValley",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Flooded Valley",
+     "description": ""
+    },
+    {
+     "apiname": "LostMarshes",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Lost Marshes",
+     "description": ""
+    },
+    {
+     "apiname": "SouthernCoast",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Southern Coast",
+     "description": ""
+    },
+    {
+     "apiname": "VerdantCanyon",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Verdant Canyon",
+     "description": ""
+    },
+    {
+     "apiname": "CircularOasis",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Circular Oasis",
+     "description": ""
+    },
+    {
+     "apiname": "WesternDelta",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Western Delta",
+     "description": ""
+    },
+    {
+     "apiname": "AnthropicHills",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Anthropic Hills",
+     "description": ""
+    },
+    {
+     "apiname": "HighPlain",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "High Plain",
+     "description": ""
+    },
+    {
+     "apiname": "IntoTheMachine",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Into the Machine",
+     "description": ""
+    },
+    {
+     "apiname": "PrometheusUnbound",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Prometheus Unbound",
+     "description": "Free Prometheus from his chains."
+    },
+    {
+     "apiname": "BreakTheLoop",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Break the Loop",
+     "description": ""
+    },
+    {
+     "apiname": "TheFuture",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Future",
+     "description": ""
+    },
+    {
+     "apiname": "PuzzleFiend",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Puzzle Fiend",
+     "description": "Solve all regular puzzles."
+    },
+    {
+     "apiname": "AbAeterno",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ab Aeterno",
+     "description": "Defy death."
+    },
+    {
+     "apiname": "RenaissanceRobot",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Renaissance Robot",
+     "description": "Solve all puzzles and monuments."
+    },
+    {
+     "apiname": "GoodCitizen",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Good Citizen",
+     "description": "Explore New Jerusalem in its entirety."
+    },
+    {
+     "apiname": "MuseumVisitor",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Museum Visitor",
+     "description": "Visit New Jerusalem's Museum of the Simulation."
+    },
+    {
+     "apiname": "MuseumExplorer",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Museum Explorer",
+     "description": "Explore the Museum of the Simulation in its entirety."
+    },
+    {
+     "apiname": "TheWordEndures",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Word Endures",
+     "description": "Explore content on a lost terminal."
+    },
+    {
+     "apiname": "ScientiaVincereTenebras",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Scientia Vincere Tenebras",
+     "description": "Explore all of the lost labs."
+    },
+    {
+     "apiname": "TheSpark",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Spark",
+     "description": "Find one Prometheus spark."
+    },
+    {
+     "apiname": "Discovery",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Discovery",
+     "description": "Find an ancient human artifact."
+    },
+    {
+     "apiname": "TheThiefOfFire",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Thief of Fire",
+     "description": "Solve one Prometheus monument."
+    },
+    {
+     "apiname": "TheAllGifted",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The All-Gifted",
+     "description": "Solve one Pandora monument."
+    },
+    {
+     "apiname": "MistressOfRiddles",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mistress of Riddles",
+     "description": "Solve one Sphinx monument."
+    },
+    {
+     "apiname": "TheEdgeOfForever",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Edge of Forever",
+     "description": "Discover a vision of things to come."
+    },
+    {
+     "apiname": "RemnantsOfThePast",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Remnants of the Past",
+     "description": "Discover a trace of what happened on the island."
+    },
+    {
+     "apiname": "TheHardWay",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Hard Way",
+     "description": "Solve \"Switcheroo\" without using the \"keep connections\" option."
+    },
+    {
+     "apiname": "JustOneLap",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Just One Lap",
+     "description": "Solve \"Loop\" without doing multiple circles."
+    },
+    {
+     "apiname": "SingleRod",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Single Rod",
+     "description": "Solve \"Seesaw\" puzzle by picking up only one connector."
+    },
+    {
+     "apiname": "Persistent",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Persistent",
+     "description": "Work on solving a puzzle for more than 20 minutes."
+    },
+    {
+     "apiname": "BecomingSmarter",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Becoming Smarter",
+     "description": "Return to a puzzle for a second attempt."
+    },
+    {
+     "apiname": "ChasingTheLight",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Chasing the Light",
+     "description": "Activate a Prometheus monument without stopping the spark-chasing music."
+    },
+    {
+     "apiname": "BridgeBuilder",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bridge Builder",
+     "description": ""
+    },
+    {
+     "apiname": "TeamSpirit",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Team Spirit",
+     "description": "Talk to each member of your team."
+    },
+    {
+     "apiname": "TouchGrass",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Touch Grass",
+     "description": "Read 10 Social Media entries."
+    },
+    {
+     "apiname": "TrevorsBiographer",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Trevor's Biographer",
+     "description": "Collect all 12 of Trevor's audio logs."
+    },
+    {
+     "apiname": "EcstaticTruth",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ecstatic Truth",
+     "description": "Collect all 12 of Lifthrasir's audio logs."
+    },
+    {
+     "apiname": "GnothiSeauton",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Gnothi Seauton",
+     "description": ""
+    },
+    {
+     "apiname": "NewBeginning",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A New Beginning",
+     "description": "Help Byron get elected mayor."
+    },
+    {
+     "apiname": "Balance",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Balance",
+     "description": "Maintain the status quo in New Jerusalem... for now."
+    },
+    {
+     "apiname": "NewMorality",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A New Morality",
+     "description": "Help Rand get elected mayor."
+    },
+    {
+     "apiname": "Sinner",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sinner",
+     "description": "Have a heated argument with Thecla."
+    },
+    {
+     "apiname": "Excellent",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Excellent",
+     "description": "Tell Purple what to do about his voice."
+    },
+    {
+     "apiname": "TextAdventurer",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Text Adventurer",
+     "description": "Finish all three text adventures in the exhibition."
+    },
+    {
+     "apiname": "Chicken",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Chicken",
+     "description": "Refuse to go along on the expedition."
+    },
+    {
+     "apiname": "LordOfTheFiles",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Lord of the Files",
+     "description": "Read 30 texts on terminals."
+    },
+    {
+     "apiname": "Mnemosyne",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Mnemosyne",
+     "description": "Find every manifestation of the past."
+    },
+    {
+     "apiname": "Archaeologist",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Archaeologist",
+     "description": "Find 10 ancient human artifacts."
+    },
+    {
+     "apiname": "Signatory",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Signatory",
+     "description": "Provide your digital signature to someone."
+    },
+    {
+     "apiname": "YourBiggestFan",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Your Biggest Fan",
+     "description": "Tell Schuyler what to do with his life... or not."
+    },
+    {
+     "apiname": "DLC1_FirstSteps",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "First Steps",
+     "description": ""
+    },
+    {
+     "apiname": "DLC1_AmorVincitOmnia",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Amor Vincit Omnia",
+     "description": ""
+    },
+    {
+     "apiname": "DLC1_Ancestry",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ancestry",
+     "description": "Find every QR message in Orpheus Ascending."
+    },
+    {
+     "apiname": "DLC1_LowIntDialog",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Low Int Dialogue",
+     "description": ""
+    },
+    {
+     "apiname": "DLC1_OnlyConnect",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Only Connect",
+     "description": ""
+    },
+    {
+     "apiname": "DLC1_TheMystery",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Mystery",
+     "description": ""
+    },
+    {
+     "apiname": "DLC1_WhatsThis",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "What's This?",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_Aesthete",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Aesthete",
+     "description": "Solve every puzzle in Isle of the Blessed."
+    },
+    {
+     "apiname": "DLC2_BlueMoons",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Blue Moons",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_CatLady",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Cat Lady",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_GreenFields",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Green Fields",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_LoveYourBeard",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "I Love Your Beard",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_Monumental",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Monumental",
+     "description": "Solve all monuments in Isle of the Blessed. Because you want to."
+    },
+    {
+     "apiname": "DLC2_New1k",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The New 1k",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_OhShiny",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Oh, Shiny!",
+     "description": "Find a Prometheus Spark in Isle of the Blessed."
+    },
+    {
+     "apiname": "DLC2_RedSuns",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Red Suns",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_ShowingOff",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Showing Off",
+     "description": "Solve both Pandora monuments without using a static connector outside puzzles in Isle of the Blessed."
+    },
+    {
+     "apiname": "DLC2_TheCreator",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Creator",
+     "description": "Collect all of Barzai's speeches in Isle of the Blessed."
+    },
+    {
+     "apiname": "DLC2_Unboxing",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Unboxing",
+     "description": ""
+    },
+    {
+     "apiname": "DLC2_YouCanDo",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You Can Do This",
+     "description": ""
+    },
+    {
+     "apiname": "DLC3_DifficultySpike",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Difficulty Spike",
+     "description": ""
+    },
+    {
+     "apiname": "DLC3_Explorer",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Explorer",
+     "description": "Use a bridge to reach a new island in Into The Abyss."
+    },
+    {
+     "apiname": "DLC3_HiddenStrength",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hidden Strength",
+     "description": "Find all three hidden dreams in Into The Abyss."
+    },
+    {
+     "apiname": "DLC3_NightTerrors",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Night Terrors",
+     "description": "Find every nightmare in Into The Abyss."
+    },
+    {
+     "apiname": "DLC3_ReadyToGo",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ready to Go",
+     "description": ""
+    },
+    {
+     "apiname": "DLC3_Revelation",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Revelation",
+     "description": "Solve all puzzles in Into The Abyss."
+    },
+    {
+     "apiname": "DLC3_ShortcutToPuzzles",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A Shortcut to Puzzles",
+     "description": "Use a map to teleport in Into The Abyss."
+    },
+    {
+     "apiname": "DLC3_TheAbyss",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Abyss",
+     "description": "Finish the fragmented text adventure in Into The Abyss."
+    }
+   ],
+   "success": true
+  }
+ }
+}

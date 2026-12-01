@@ -1,20 +1,16 @@
 ---
-title: "A Bird Story"
-platform: "PC"
-retroachievements_id:
+title: A Bird Story
+platform: PC
+retroachievements_id: null
 steam_appid: 327410
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["a-bird-story"]
+    games:
+      - a-bird-story
+cover: null
 ---
 
 

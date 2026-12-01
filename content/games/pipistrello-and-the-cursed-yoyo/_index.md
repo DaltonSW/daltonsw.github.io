@@ -1,20 +1,16 @@
 ---
-title: "Pipistrello and the Cursed Yoyo"
-platform: "PC"
-retroachievements_id:
+title: Pipistrello and the Cursed Yoyo
+platform: PC
+retroachievements_id: null
 steam_appid: 2870350
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["pipistrello-and-the-cursed-yoyo"]
+    games:
+      - pipistrello-and-the-cursed-yoyo
+cover: null
 ---
 
 

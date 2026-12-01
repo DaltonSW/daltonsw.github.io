@@ -1,20 +1,16 @@
 ---
-title: "Mafia: The Old Country"
-platform: "PC"
-retroachievements_id:
+title: 'Mafia: The Old Country'
+platform: PC
+retroachievements_id: null
 steam_appid: 1941540
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["mafia-the-old-country"]
+    games:
+      - mafia-the-old-country
+cover: null
 ---
 
 

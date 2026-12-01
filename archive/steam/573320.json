@@ -1,0 +1,712 @@
+{
+ "provider": "steam",
+ "title": "Underhero",
+ "updated": "2026-11-29",
+ "id": "573320",
+ "fetched": "2026-11-29",
+ "last_attempt": "2026-11-29",
+ "unlocked": 0,
+ "total": 44,
+ "platform": "PC",
+ "icon": "809eafc5e7b7d792ce045899b528d6bddc68fdba",
+ "achievements": [
+  {
+   "key": "All Cassettes",
+   "name": "Too many tunes",
+   "description": "All music cassettes",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/9e1b4edf86a20d19316dda52b7f2c69d69b7302a.jpg",
+   "rarity": 3.8
+  },
+  {
+   "key": "All Health Upgrades",
+   "name": "An apple a day keeps the monsters at bay",
+   "description": "All HP upgrades!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/4c3afc52ff0ada25a4cdbe01f72db1aad5705956.jpg",
+   "rarity": 8.4
+  },
+  {
+   "key": "All Side Rooms Explored",
+   "name": "Key finding master",
+   "description": "All missing keys used",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/7312726280ac5b45dfac3e8298476ee76af13a4b.jpg",
+   "rarity": 9.1
+  },
+  {
+   "key": "All Upgrades",
+   "name": "Greatness achieved!",
+   "description": "All weapon upgrades!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/5fbe69385dd85f6e9daae2516a3359728bedd097.jpg",
+   "rarity": 6
+  },
+  {
+   "key": "Arrived at The Ends Zone",
+   "name": "The Underhero",
+   "description": "The end of The world",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/2f73b92227914dedbc4b1318bd4437a9850d8d31.jpg",
+   "hidden": true,
+   "rarity": 17.1
+  },
+  {
+   "key": "Bearer of Good News",
+   "name": "Bearer of good news",
+   "description": "Eased a fathers mind",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/ee459b868a3f7e8d06d76784cc42124b4b48a7a3.jpg",
+   "hidden": true,
+   "rarity": 17.3
+  },
+  {
+   "key": "Bribed 20 Enemies",
+   "name": "The language of money",
+   "description": "Bribed 20 enemies",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/7936337b9bcbc30626d629b627460f531f6da465.jpg",
+   "hidden": true,
+   "rarity": 9.4
+  },
+  {
+   "key": "Bribed First Enemy",
+   "name": "Deep pockets",
+   "description": "Your first bribe",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/d6e2b2451053a6314cd77b07c8882f5ff148953b.jpg",
+   "rarity": 39.1
+  },
+  {
+   "key": "Bros Quest Completed",
+   "name": "Honorary bro!",
+   "description": "Completed the bros quest",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/ca70da5cf9250285e037a8afc6ce222f1f5e75af.jpg",
+   "hidden": true,
+   "rarity": 25.6
+  },
+  {
+   "key": "Chilli Side Quest Done",
+   "name": "Red hot collection",
+   "description": "Complete Jilani's pepper collection",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/dd1077440ad891a006e36bd5aee58475cc7fb847.jpg",
+   "hidden": true,
+   "rarity": 14.1
+  },
+  {
+   "key": "Cleared Pica Arena",
+   "name": "Champion of the people",
+   "description": "Cleared the Pica Pica Coliseum",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/419778cfcb6a64bb89fe5476d068b9233aa8b812.jpg",
+   "hidden": true,
+   "rarity": 22.9
+  },
+  {
+   "key": "Defeated Ends Man",
+   "name": "A journeys end",
+   "description": "Defeated ???",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/c4681ca41d3a44308b5763e662d9ca2ed419cf95.jpg",
+   "hidden": true,
+   "rarity": 17
+  },
+  {
+   "key": "Defeated Gray Kid",
+   "name": "A rival defeated!",
+   "description": "Defeated the Grey Kid",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/a984b0ca6fabb91bb7275ef34d353ed03f233706.jpg",
+   "hidden": true,
+   "rarity": 24.5
+  },
+  {
+   "key": "Defeated Mr. Shadows",
+   "name": "The King of Darkness defeated!",
+   "description": "Defeated Mr. Stitches",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/28e9599615b681bd9ae466c3e985009cf06ff8ea.jpg",
+   "hidden": true,
+   "rarity": 17.1
+  },
+  {
+   "key": "Defeated The Baron",
+   "name": "The Phantom Baron defeated!",
+   "description": "Defeated Baron van Gregory",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/3be7b00028a31e9ab2bd51961c1df3d9afbd4aa1.jpg",
+   "hidden": true,
+   "rarity": 23.7
+  },
+  {
+   "key": "Defeated The Great Salsamander",
+   "name": "Don Salserissimo defeated!",
+   "description": "Defeated El Salserissimo",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/ddfd8897e5a938f1927db915af251872393d7d5c.jpg",
+   "hidden": true,
+   "rarity": 19.2
+  },
+  {
+   "key": "Defeated The Mad Scientist",
+   "name": "Will over science!",
+   "description": "Defeated T. Bur",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/c6ddd932fc2248390c27c242c1178c8de45ced7c.jpg",
+   "hidden": true,
+   "rarity": 18.2
+  },
+  {
+   "key": "Defeated The Moth Queen",
+   "name": "Moth Queen defeated!",
+   "description": "Defeated the Moth Queen, Alexandria II",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/ffeec7775f26067b0218bd4d025977865e37faa1.jpg",
+   "hidden": true,
+   "rarity": 44.3
+  },
+  {
+   "key": "Employee of the Month",
+   "name": "Employee of the month!",
+   "description": "You deserve a raise",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/265a83218c49c61fcd5c461e2d1245ba85979c55.jpg",
+   "hidden": true,
+   "rarity": 3.1
+  },
+  {
+   "key": "First Cassette",
+   "name": "Pop it in!",
+   "description": "First music cassette",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/9ea1fdf8483ecf9e0541cacb87358f71d5c5f513.jpg",
+   "rarity": 71.8
+  },
+  {
+   "key": "First Health Upgrade",
+   "name": "Good for your health",
+   "description": "First HP upgrade!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/3ab0220c50f01f4791c76a5ef11b8c04a8ff22eb.jpg",
+   "rarity": 52.9
+  },
+  {
+   "key": "First Shield Upgrade",
+   "name": "Ready for round 2",
+   "description": "First shield upgrade",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/fc187b05e4351636dee117a38780547395e8e4ff.jpg",
+   "rarity": 25.1
+  },
+  {
+   "key": "First Side Room Explored",
+   "name": "Breaking and entering",
+   "description": "First missing key used",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/219962acbc3d29e34635aea45b44e6e4877825f5.jpg",
+   "rarity": 45.8
+  },
+  {
+   "key": "First Upgrade",
+   "name": "One small step",
+   "description": "First weapon upgrade!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/c9dea4fe1086d43cd878ac86cea013782bd6b496.jpg",
+   "rarity": 48.1
+  },
+  {
+   "key": "Flooded the Tree",
+   "name": "The sign said: DO NOT TOUCH!",
+   "description": "A tree full of beer",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/6b5462cb470524c984ba223a51ea5c111f87162b.jpg",
+   "hidden": true,
+   "rarity": 48.1
+  },
+  {
+   "key": "Gave Blowie Correct Drink",
+   "name": "Sir mix-a-lot",
+   "description": "You gave Blobber his favorite drink",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/6ab86f20c4ed118d42c5b917dc05058caa02b1c0.jpg",
+   "hidden": true,
+   "rarity": 25.9
+  },
+  {
+   "key": "Grabbed Hidden Beach Chest",
+   "name": "Sunset stroller",
+   "description": "Found the hidden treasure of the beach",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/e78d9269a924f89b45c562ba390cdded592ea4d4.jpg",
+   "hidden": true,
+   "rarity": 14.3
+  },
+  {
+   "key": "Gray Kid Night Encounter Cleared",
+   "name": "Stage can't handle you",
+   "description": "Night theater",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/d4f182a213a0fbefa7bec26d30fdbfbd9bde223e.jpg",
+   "hidden": true,
+   "rarity": 19.1
+  },
+  {
+   "key": "Half Cassettes",
+   "name": "Enough for a rave",
+   "description": "Half music cassettes",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/461647d46f7cc2dcec0bf15c1f32ee73e6a6bd83.jpg",
+   "rarity": 21.5
+  },
+  {
+   "key": "Half Health Upgrades",
+   "name": "You're looking healthy",
+   "description": "Half HP upgrades!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/0a9e371401d7d68b703aa021467d1262273a05dc.jpg",
+   "rarity": 21
+  },
+  {
+   "key": "Half Upgrades",
+   "name": "Halfway there",
+   "description": "Half weapon upgrades!",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/df57edc28b6de46dd09ca1c70dde02d60d513c9b.jpg",
+   "rarity": 21.6
+  },
+  {
+   "key": "Killed 20 Enemies",
+   "name": "Worst employee ever",
+   "description": "Killed 20 enemies",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/f8d840077cd5bd9ef7eb52ed8f6ea68f61f10b40.jpg",
+   "hidden": true,
+   "rarity": 49.3
+  },
+  {
+   "key": "Killed First Enemy",
+   "name": "Sweet experience points",
+   "description": "Killed your first enemy in combat",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/4915f672b1ecb42976b415eae1b5cd79fa13173a.jpg",
+   "rarity": 75.6
+  },
+  {
+   "key": "Last Shield Upgrade",
+   "name": "Almost untouchable",
+   "description": "All shield upgrades",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/92c72fea89dd762ca96d2d78cf9208883eceb744.jpg",
+   "rarity": 11.4
+  },
+  {
+   "key": "Made First Drink",
+   "name": "You're not old enough",
+   "description": "Made your first drink",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/210ac8d289049e06815a3270964d330ee141047c.jpg",
+   "hidden": true,
+   "rarity": 28.8
+  },
+  {
+   "key": "Made Spicy Salsa",
+   "name": "This will BURN!",
+   "description": "Cook the spiciest salsa",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/c16a034f6b07432ef0e13699e397afb2a61eebf4.jpg",
+   "hidden": true,
+   "rarity": 19.4
+  },
+  {
+   "key": "Read all T. Burs Memos",
+   "name": "Logs.txt",
+   "description": "Read all robot text logs",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/91268a49fa24d81600dca7ef315d2dc1071b747d.jpg",
+   "hidden": true,
+   "rarity": 11
+  },
+  {
+   "key": "Recruited The Baron",
+   "name": "A call to arms",
+   "description": "Recruited the Baron",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/15797085622db38d930f9ea7d3041069d4282f9f.jpg",
+   "hidden": true,
+   "rarity": 18
+  },
+  {
+   "key": "Recruited The Queen",
+   "name": "Love reunited",
+   "description": "Recruited the Moth Queen",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/689f7e21628eebf8b9b10dec167734d970ac5051.jpg",
+   "hidden": true,
+   "rarity": 18.1
+  },
+  {
+   "key": "Spared the Masked Children",
+   "name": "You have changed",
+   "description": "Spared the Masked Kids in Heroes Road",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/3fa0edef34aa2f11e8b9b612fa6c86e6d79ffa99.jpg",
+   "hidden": true,
+   "rarity": 14
+  },
+  {
+   "key": "The World will End Cutscene",
+   "name": "Truth and lies",
+   "description": "The show must go on",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/c8c80fabb5aa3293455949b6a05bdfb36fcf8cd8.jpg",
+   "hidden": true,
+   "rarity": 18.3
+  },
+  {
+   "key": "Welcome to Underhero (Killed the Hero)",
+   "name": "Heroes and villains",
+   "description": "Finish the intro",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/a600418afd1c5fe1ebe0f7a3b21348002d8edd02.jpg",
+   "hidden": true,
+   "rarity": 90
+  },
+  {
+   "key": "Won Ice Skating",
+   "name": "Masked Kid on ice",
+   "description": "Won the ice skating competition",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/4564ace9a0a57516ada69b448d6923e637db5d56.jpg",
+   "hidden": true,
+   "rarity": 17.6
+  },
+  {
+   "key": "Won the Ant-Rover Race",
+   "name": "Too fast for the naked eye",
+   "description": "Won the ant's gang race",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/573320/b3077121c0d36ebee7e6d9dd03b77b73ea30e6e1.jpg",
+   "hidden": true,
+   "rarity": 52.4
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Underhero",
+   "achievements": [
+    {
+     "apiname": "First Upgrade",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "One small step",
+     "description": "First weapon upgrade!"
+    },
+    {
+     "apiname": "Half Upgrades",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Halfway there",
+     "description": "Half weapon upgrades!"
+    },
+    {
+     "apiname": "All Upgrades",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Greatness achieved!",
+     "description": "All weapon upgrades!"
+    },
+    {
+     "apiname": "First Health Upgrade",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Good for your health",
+     "description": "First HP upgrade!"
+    },
+    {
+     "apiname": "Half Health Upgrades",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You're looking healthy",
+     "description": "Half HP upgrades!"
+    },
+    {
+     "apiname": "All Health Upgrades",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "An apple a day keeps the monsters at bay",
+     "description": "All HP upgrades!"
+    },
+    {
+     "apiname": "First Cassette",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pop it in!",
+     "description": "First music cassette"
+    },
+    {
+     "apiname": "Half Cassettes",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Enough for a rave",
+     "description": "Half music cassettes"
+    },
+    {
+     "apiname": "All Cassettes",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Too many tunes",
+     "description": "All music cassettes"
+    },
+    {
+     "apiname": "First Shield Upgrade",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ready for round 2",
+     "description": "First shield upgrade"
+    },
+    {
+     "apiname": "Last Shield Upgrade",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Almost untouchable",
+     "description": "All shield upgrades"
+    },
+    {
+     "apiname": "First Side Room Explored",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Breaking and entering",
+     "description": "First missing key used"
+    },
+    {
+     "apiname": "All Side Rooms Explored",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Key finding master",
+     "description": "All missing keys used"
+    },
+    {
+     "apiname": "Welcome to Underhero (Killed the Hero)",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Heroes and villains",
+     "description": ""
+    },
+    {
+     "apiname": "Killed First Enemy",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sweet experience points",
+     "description": "Killed your first enemy in combat"
+    },
+    {
+     "apiname": "Bribed First Enemy",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Deep pockets",
+     "description": "Your first bribe"
+    },
+    {
+     "apiname": "Killed 20 Enemies",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Worst employee ever",
+     "description": ""
+    },
+    {
+     "apiname": "Bribed 20 Enemies",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The language of money",
+     "description": ""
+    },
+    {
+     "apiname": "Won the Ant-Rover Race",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Too fast for the naked eye",
+     "description": ""
+    },
+    {
+     "apiname": "Flooded the Tree",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The sign said: DO NOT TOUCH!",
+     "description": ""
+    },
+    {
+     "apiname": "Defeated The Moth Queen",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Moth Queen defeated!",
+     "description": ""
+    },
+    {
+     "apiname": "Made First Drink",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You're not old enough",
+     "description": ""
+    },
+    {
+     "apiname": "Gave Blowie Correct Drink",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sir mix-a-lot",
+     "description": ""
+    },
+    {
+     "apiname": "Bros Quest Completed",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Honorary bro!",
+     "description": ""
+    },
+    {
+     "apiname": "Defeated Gray Kid",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A rival defeated!",
+     "description": ""
+    },
+    {
+     "apiname": "Won Ice Skating",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Masked Kid on ice",
+     "description": ""
+    },
+    {
+     "apiname": "Defeated The Baron",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Phantom Baron defeated!",
+     "description": ""
+    },
+    {
+     "apiname": "Cleared Pica Arena",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Champion of the people",
+     "description": ""
+    },
+    {
+     "apiname": "Chilli Side Quest Done",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Red hot collection",
+     "description": ""
+    },
+    {
+     "apiname": "Grabbed Hidden Beach Chest",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sunset stroller",
+     "description": ""
+    },
+    {
+     "apiname": "Made Spicy Salsa",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "This will BURN!",
+     "description": ""
+    },
+    {
+     "apiname": "Defeated The Great Salsamander",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Don Salserissimo defeated!",
+     "description": ""
+    },
+    {
+     "apiname": "Gray Kid Night Encounter Cleared",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Stage can't handle you",
+     "description": ""
+    },
+    {
+     "apiname": "Read all T. Burs Memos",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Logs.txt",
+     "description": ""
+    },
+    {
+     "apiname": "The World will End Cutscene",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Truth and lies",
+     "description": ""
+    },
+    {
+     "apiname": "Defeated The Mad Scientist",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Will over science!",
+     "description": ""
+    },
+    {
+     "apiname": "Recruited The Queen",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Love reunited",
+     "description": ""
+    },
+    {
+     "apiname": "Recruited The Baron",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A call to arms",
+     "description": ""
+    },
+    {
+     "apiname": "Spared the Masked Children",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "You have changed",
+     "description": ""
+    },
+    {
+     "apiname": "Defeated Mr. Shadows",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The King of Darkness defeated!",
+     "description": ""
+    },
+    {
+     "apiname": "Arrived at The Ends Zone",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "The Underhero",
+     "description": ""
+    },
+    {
+     "apiname": "Defeated Ends Man",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "A journeys end",
+     "description": ""
+    },
+    {
+     "apiname": "Employee of the Month",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Employee of the month!",
+     "description": ""
+    },
+    {
+     "apiname": "Bearer of Good News",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Bearer of good news",
+     "description": ""
+    }
+   ],
+   "success": true
+  }
+ }
+}

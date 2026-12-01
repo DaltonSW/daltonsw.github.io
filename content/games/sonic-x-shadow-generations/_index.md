@@ -1,20 +1,16 @@
 ---
-title: "SONIC X SHADOW GENERATIONS"
-platform: "PC"
-retroachievements_id:
+title: SONIC X SHADOW GENERATIONS
+platform: PC
+retroachievements_id: null
 steam_appid: 2513280
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["sonic-x-shadow-generations"]
+    games:
+      - sonic-x-shadow-generations
+cover: null
 ---
 
 

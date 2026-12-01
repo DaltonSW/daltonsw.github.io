@@ -1,20 +1,16 @@
 ---
-title: "Shin Megami Tensei V: Vengeance"
-platform: "PC"
-retroachievements_id:
+title: 'Shin Megami Tensei V: Vengeance'
+platform: PC
+retroachievements_id: null
 steam_appid: 1875830
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["shin-megami-tensei-v-vengeance"]
+    games:
+      - shin-megami-tensei-v-vengeance
+cover: null
 ---
 
 

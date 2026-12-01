@@ -1,20 +1,16 @@
 ---
-title: "Death Road to Canada"
-platform: "PC"
-retroachievements_id:
+title: Death Road to Canada
+platform: PC
+retroachievements_id: null
 steam_appid: 252610
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["death-road-to-canada"]
+    games:
+      - death-road-to-canada
+cover: null
 ---
 
 

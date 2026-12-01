@@ -1,20 +1,16 @@
 ---
-title: "Secrets of Rætikon"
-platform: "PC"
-retroachievements_id:
+title: Secrets of Rætikon
+platform: PC
+retroachievements_id: null
 steam_appid: 246680
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "tried"
-subgames:
-rating:
-cover:
-draft: true
+status: tried
+rating: null
+draft: false
 cascade:
   params:
-    games: ["secrets-of-raetikon"]
+    games:
+      - secrets-of-raetikon
+cover: null
 ---
 
 

@@ -1,20 +1,16 @@
 ---
-title: "The Ratline"
-platform: "PC"
-retroachievements_id:
+title: The Ratline
+platform: PC
+retroachievements_id: null
 steam_appid: 3756940
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["the-ratline"]
+    games:
+      - the-ratline
+cover: null
 ---
 
 

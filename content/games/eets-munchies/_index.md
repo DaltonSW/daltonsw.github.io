@@ -1,20 +1,16 @@
 ---
-title: "Eets Munchies"
-platform: "PC"
-retroachievements_id:
+title: Eets Munchies
+platform: PC
+retroachievements_id: null
 steam_appid: 214550
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "tried"
-subgames:
-rating:
-cover:
-draft: true
+status: tried
+rating: null
+draft: false
 cascade:
   params:
-    games: ["eets-munchies"]
+    games:
+      - eets-munchies
+cover: null
 ---
 
 

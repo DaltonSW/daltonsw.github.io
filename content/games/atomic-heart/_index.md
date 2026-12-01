@@ -1,20 +1,16 @@
 ---
-title: "Atomic Heart"
-platform: "PC"
-retroachievements_id:
+title: Atomic Heart
+platform: PC
+retroachievements_id: null
 steam_appid: 668580
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["atomic-heart"]
+    games:
+      - atomic-heart
+cover: null
 ---
 
 

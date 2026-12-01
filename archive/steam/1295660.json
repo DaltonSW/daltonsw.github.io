@@ -1,0 +1,734 @@
+{
+ "provider": "steam",
+ "title": "Sid Meier's Civilization VII",
+ "updated": "2026-11-29",
+ "id": "1295660",
+ "fetched": "2026-11-29",
+ "last_attempt": "2026-11-29",
+ "unlocked": 0,
+ "total": 47,
+ "platform": "PC",
+ "icon": "23a2f48017d676c267ed51de4ca48ec97abf7de2",
+ "achievements": [
+  {
+   "key": "CC_ACHIEVEMENT_001",
+   "name": "Ada Girl!",
+   "description": "Win the modern age as Ada Lovelace.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/b7dcf3254fec40e03c17320605cbd45cf8e84215.jpg",
+   "rarity": 0.6
+  },
+  {
+   "key": "CC_ACHIEVEMENT_002",
+   "name": "Simón Says",
+   "description": "Win the modern age as Simón Bolívar.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/38b1f328e80329ee27c068595e7557cf1057716f.jpg",
+   "rarity": 0.2
+  },
+  {
+   "key": "CC_ACHIEVEMENT_003",
+   "name": "Universal Ruler",
+   "description": "Win the modern age as Genghis Khan.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/c97c0a1ad83960f7887d5b85ecd5109acae704dc.jpg",
+   "rarity": 0.3
+  },
+  {
+   "key": "CC_ACHIEVEMENT_004",
+   "name": "Lakshmi-Bye, Losers",
+   "description": "Win the modern age as Lakshmibai.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/0a6719d64baacffac0d7cf49be8bdefd98901bac.jpg",
+   "rarity": 0.2
+  },
+  {
+   "key": "CC_ACHIEVEMENT_005",
+   "name": "Teach 'em a Lesson",
+   "description": "Win the modern age as Edward Teach.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/6b4ac3c5741aa461ecbfcf85b61c7a04998b2a86.jpg",
+   "rarity": 0.3
+  },
+  {
+   "key": "CC_ACHIEVEMENT_006",
+   "name": "Sayyida al Hero",
+   "description": "Win the modern age as Sayyida al Hurra.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/ccb51088b6ee461c879cdaf2fca179349b783e7f.jpg",
+   "rarity": 0.2
+  },
+  {
+   "key": "CC_ACHIEVEMENT_007",
+   "name": "Not Toying Around",
+   "description": "Win the modern age as Toyotomi Hideyoshi.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/6d2c140386435606db61b34d9e5b157028ccb958.jpg",
+   "rarity": 0.2
+  },
+  {
+   "key": "CC_ACHIEVEMENT_008",
+   "name": "Turtle Power",
+   "description": "Win the modern age as Yi Sun-sin.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/120f9ecf59aca7b1e25ae3501155567e340b02a7.jpg",
+   "rarity": 0.2
+  },
+  {
+   "key": "CC_ACHIEVEMENT_009",
+   "name": "Founding Father",
+   "description": "Win the modern age as George Washington.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/c533cba234796cf577988c47d14ef84c1fab19e9.jpg",
+   "rarity": 0.6
+  },
+  {
+   "key": "CC_ACHIEVEMENT_010",
+   "name": "Elizabest",
+   "description": "Win the modern age as Elizabeth.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/8d9ead5522b68acc2ec0a475eda364f83c452504.jpg",
+   "rarity": 0.5
+  },
+  {
+   "key": "INV_ACHIEVEMENT_001",
+   "name": "Shawnee Deep in Victory.",
+   "description": "Win the modern age as Tecumseh.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/3457b12215efcc36d294a13d0421a856e74d4890.jpg",
+   "rarity": 3.3
+  },
+  {
+   "key": "INV_ACHIEVEMENT_002",
+   "name": "Woman-o-war.",
+   "description": "Win the modern age as Amina.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/6526524ce0a5cbe375c741be6c3b24506ff0a39f.jpg",
+   "rarity": 4.2
+  },
+  {
+   "key": "INV_ACHIEVEMENT_003",
+   "name": "Budding Buddhist.",
+   "description": "Win the modern age as Ashoka, World Renouncer.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/b5697746ddcafa341c405d2865e919a257555bfd.jpg",
+   "rarity": 4.1
+  },
+  {
+   "key": "INV_ACHIEVEMENT_004",
+   "name": "Roman of the Hour.",
+   "description": "Win the modern age as Augustus.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/b20781ab617ef4cab7087a6f95da3d81b6c1bddc.jpg",
+   "rarity": 8.5
+  },
+  {
+   "key": "INV_ACHIEVEMENT_005",
+   "name": "Postmaster and Commander.",
+   "description": "Win the modern age as Ben Franklin.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/9a2d7206fdc0b20467dff60520399630490bc2d9.jpg",
+   "rarity": 8.6
+  },
+  {
+   "key": "INV_ACHIEVEMENT_006",
+   "name": "Lived up to the Name.",
+   "description": "Win the modern age as Catherine the Great.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/0cc349ae93d259c6441860083919c94c4740f025.jpg",
+   "rarity": 5.4
+  },
+  {
+   "key": "INV_ACHIEVEMENT_007",
+   "name": "Magne Squeeze.",
+   "description": "Win the modern age as Charlemagne.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/a148720adbf30b4dace74bff85eec6f0e8ab128f.jpg",
+   "rarity": 4.6
+  },
+  {
+   "key": "INV_ACHIEVEMENT_008",
+   "name": "Proverbial Wisdom.",
+   "description": "Win the modern age as Confucius.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/481906de9e4c7a9486da8fb9ed97c1c87e85b7d7.jpg",
+   "rarity": 10.1
+  },
+  {
+   "key": "INV_ACHIEVEMENT_009",
+   "name": "On the Fritz.",
+   "description": "Win the modern age as Friedrich, Oblique.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/c1c988b022e0639803d9fb82ebc3b7c7454410ab.jpg",
+   "rarity": 4.2
+  },
+  {
+   "key": "INV_ACHIEVEMENT_010",
+   "name": "Ground Breaker/Freedom Fighter.",
+   "description": "Win the modern age as Harriet Tubman.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/98220316680b2816965eaeef707714b749739ec4.jpg",
+   "rarity": 3.3
+  },
+  {
+   "key": "INV_ACHIEVEMENT_011",
+   "name": "Suted for Battle.",
+   "description": "Win the modern age as Hatshepsut.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/215a482a8c108c1778f7b4760bfcba33f2f568eb.jpg",
+   "rarity": 6
+  },
+  {
+   "key": "INV_ACHIEVEMENT_012",
+   "name": "Radiance of the Sun.",
+   "description": "Win the modern age as Himiko, Queen of Wa.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/af8961c003f036013639bafa3d2f48b5ead8900c.jpg",
+   "rarity": 5.8
+  },
+  {
+   "key": "INV_ACHIEVEMENT_013",
+   "name": "Son of a Duck.",
+   "description": "Win the modern age as Ibn Battuta.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/6c91201f67e3504cf538bad6739de70ace3a41af.jpg",
+   "rarity": 4.9
+  },
+  {
+   "key": "INV_ACHIEVEMENT_014",
+   "name": "Inquisitor Queen",
+   "description": "Win the modern age as Isabella.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/2c364a6a4afc1c7ee0b575783d3a0ab3525b7a3c.jpg",
+   "rarity": 7.4
+  },
+  {
+   "key": "INV_ACHIEVEMENT_015",
+   "name": "Can't Touch This.",
+   "description": "Win the modern age as Jose Rizal.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/4e4f216a873d8d1131ca176e998e1fd119ddc7a4.jpg",
+   "rarity": 3.6
+  },
+  {
+   "key": "INV_ACHIEVEMENT_016",
+   "name": "Had the last Lafayette.",
+   "description": "Win the modern age as Lafayette.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/e35916bf20afefe9557e7718c1eeb1132697609a.jpg",
+   "rarity": 3.1
+  },
+  {
+   "key": "INV_ACHIEVEMENT_017",
+   "name": "Hit Mach 10.",
+   "description": "Win the modern age as Machiavelli.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/e5aff3a1eef57378ba60becb20dd5cc22b0d25c4.jpg",
+   "rarity": 3.5
+  },
+  {
+   "key": "INV_ACHIEVEMENT_018",
+   "name": "Eat, Inca, and be Merry.",
+   "description": "Win the modern age as Pachacuti.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/279308eab386e47577fd3d1e5972f22ab0afc488.jpg",
+   "rarity": 4.4
+  },
+  {
+   "key": "INV_ACHIEVEMENT_019",
+   "name": "Sisters Before Misters.",
+   "description": "Win the modern age as Trung Trac.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/64296bd40879275306632958f140b11ed7789260.jpg",
+   "rarity": 3.8
+  },
+  {
+   "key": "INV_ACHIEVEMENT_020",
+   "name": "Sailed the Seven Xerxes.",
+   "description": "Win the modern age as Xerxes, King of kings.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/8cb2585df3068bad6ddc381eacd93b7cef4d06a2.jpg",
+   "rarity": 6.4
+  },
+  {
+   "key": "INV_ACHIEVEMENT_021",
+   "name": "Xerxing Red.",
+   "description": "Win the modern age as Xerxes, the Achaemenid.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/f68d14909740a50177a76ce99c7021fc1f566bbc.jpg",
+   "rarity": 3.2
+  },
+  {
+   "key": "INV_ACHIEVEMENT_022",
+   "name": "Sorry Not Sorrow.",
+   "description": "Win the modern age as Ashoka, World Conqueror.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/ab472220b5070c72b99a9994641e51a998b44148.jpg",
+   "rarity": 1.6
+  },
+  {
+   "key": "INV_ACHIEVEMENT_023",
+   "name": "Enlightened Rule.",
+   "description": "Win the modern age as Himiko, High Shaman.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/c5e3642f0836c5e1b76ad028ea68e7b8d221f590.jpg",
+   "rarity": 1.6
+  },
+  {
+   "key": "INV_ACHIEVEMENT_024",
+   "name": "Deep Friedrich.",
+   "description": "Win the modern age as Friedrich, Baroque.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/6e044679b1fd2bb30715c30be5d9ee3e120b3130.jpg",
+   "rarity": 1.7
+  },
+  {
+   "key": "INV_ACHIEVEMENT_027",
+   "name": "One Hit Wonder.",
+   "description": "Complete 3 Major Cultural Triumphs in a single Antiquity Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/5b8d022b57cf2b42b593079c0f9a78fdbe64ac1c.jpg",
+   "rarity": 27.9
+  },
+  {
+   "key": "INV_ACHIEVEMENT_028",
+   "name": "Trade Secret.",
+   "description": "Complete 3 Major Economic Triumphs in a single Antiquity Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/0e574dfc24caca608bfe89f37a23185930c1d81b.jpg",
+   "rarity": 25.8
+  },
+  {
+   "key": "INV_ACHIEVEMENT_029",
+   "name": "Pax a Wallop.",
+   "description": "Complete 3 Major Military Triumphs in a single Antiquity Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/caa9220c4faf235d372dac00a4a4fc04210b1835.jpg",
+   "rarity": 22.7
+  },
+  {
+   "key": "INV_ACHIEVEMENT_030",
+   "name": "Book Smart.",
+   "description": "Complete 3 Major Scientific Triumphs in a single Antiquity Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/1e61d979504fcc7ce0170d55a846b9171c6ea6ba.jpg",
+   "rarity": 25.2
+  },
+  {
+   "key": "INV_ACHIEVEMENT_031",
+   "name": "Relic Hunter.",
+   "description": "Complete 3 Major Cultural Triumphs in a single Exploration Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/273374d3d1b94647682b84156a2be3334ede8308.jpg",
+   "rarity": 20.8
+  },
+  {
+   "key": "INV_ACHIEVEMENT_032",
+   "name": "Coin Toss.",
+   "description": "Complete 3 Major Economic Triumphs in a single Exploration Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/5cc7bf982190eb4037e64cfcc521f60e83fda154.jpg",
+   "rarity": 17.2
+  },
+  {
+   "key": "INV_ACHIEVEMENT_033",
+   "name": "Settled the Score.",
+   "description": "Complete 3 Major Military Triumphs in a single Exploration Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/83b6ab7e56bd36c49ab7afc2700946f840e08c57.jpg",
+   "rarity": 15.9
+  },
+  {
+   "key": "INV_ACHIEVEMENT_034",
+   "name": "Science in the Suburbs.",
+   "description": "Complete 3 Major Scientific Triumphs in a single Exploration Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/e106d76cf216f920e1e60aba2ae402a203d45da6.jpg",
+   "rarity": 20.8
+  },
+  {
+   "key": "INV_ACHIEVEMENT_035",
+   "name": "Talk of the Towns.",
+   "description": "Complete 3 Major Diplomatic Triumphs in a single Antiquity Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/29d017cd5de67935ff4e3b037828bb0add880832.jpg",
+   "rarity": 13.3
+  },
+  {
+   "key": "INV_ACHIEVEMENT_036",
+   "name": "Paint the Map.",
+   "description": "Complete 3 Major Expansionist Triumphs in a single Antiquity Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/4b6fbdef9046fdf80fa5ecdc865a2e9595fa6b23.jpg",
+   "rarity": 15.3
+  },
+  {
+   "key": "INV_ACHIEVEMENT_037",
+   "name": "Velvet Glove.",
+   "description": "Complete 3 Major Diplomatic Triumphs in a single Exploration Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/a3a1c1533f70e12876bcd768f7c4e1114ffb2555.jpg",
+   "rarity": 21
+  },
+  {
+   "key": "INV_ACHIEVEMENT_038",
+   "name": "Beyond the Horizon.",
+   "description": "Complete 3 Major Expansionist Triumphs in a single Exploration Age.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/60f97005f35bd47f503c6c203ae362294d0dc626.jpg",
+   "rarity": 20.9
+  },
+  {
+   "key": "INV_ACHIEVEMENT_039",
+   "name": "Playing God.",
+   "description": "Win a game on Deity difficulty.",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1295660/5ebf7a7480ce3f6c0349460da8359fec03a9a28f.jpg",
+   "rarity": 4.5
+  }
+ ],
+ "stats": [
+  {
+   "key": "STAT_1",
+   "name": "Debug Achievement Stat"
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Sid Meier's Civilization VII",
+   "achievements": [
+    {
+     "apiname": "INV_ACHIEVEMENT_001",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Shawnee Deep in Victory.",
+     "description": "Win the modern age as Tecumseh."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_002",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Woman-o-war.",
+     "description": "Win the modern age as Amina."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_003",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Budding Buddhist.",
+     "description": "Win the modern age as Ashoka, World Renouncer."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_004",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Roman of the Hour.",
+     "description": "Win the modern age as Augustus."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_005",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Postmaster and Commander.",
+     "description": "Win the modern age as Ben Franklin."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_006",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Lived up to the Name.",
+     "description": "Win the modern age as Catherine the Great."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_007",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Magne Squeeze.",
+     "description": "Win the modern age as Charlemagne."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_008",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Proverbial Wisdom.",
+     "description": "Win the modern age as Confucius."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_009",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "On the Fritz.",
+     "description": "Win the modern age as Friedrich, Oblique."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_010",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ground Breaker/Freedom Fighter.",
+     "description": "Win the modern age as Harriet Tubman."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_011",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Suted for Battle.",
+     "description": "Win the modern age as Hatshepsut."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_012",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Radiance of the Sun.",
+     "description": "Win the modern age as Himiko, Queen of Wa."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_013",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Son of a Duck.",
+     "description": "Win the modern age as Ibn Battuta."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_014",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Inquisitor Queen",
+     "description": "Win the modern age as Isabella."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_015",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Can't Touch This.",
+     "description": "Win the modern age as Jose Rizal."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_016",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Had the last Lafayette.",
+     "description": "Win the modern age as Lafayette."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_017",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Hit Mach 10.",
+     "description": "Win the modern age as Machiavelli."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_018",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Eat, Inca, and be Merry.",
+     "description": "Win the modern age as Pachacuti."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_019",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sisters Before Misters.",
+     "description": "Win the modern age as Trung Trac."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_020",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sailed the Seven Xerxes.",
+     "description": "Win the modern age as Xerxes, King of kings."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_021",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Xerxing Red.",
+     "description": "Win the modern age as Xerxes, the Achaemenid."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_022",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sorry Not Sorrow.",
+     "description": "Win the modern age as Ashoka, World Conqueror."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_023",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Enlightened Rule.",
+     "description": "Win the modern age as Himiko, High Shaman."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_024",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Deep Friedrich.",
+     "description": "Win the modern age as Friedrich, Baroque."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_027",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "One Hit Wonder.",
+     "description": "Complete 3 Major Cultural Triumphs in a single Antiquity Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_028",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Trade Secret.",
+     "description": "Complete 3 Major Economic Triumphs in a single Antiquity Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_029",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pax a Wallop.",
+     "description": "Complete 3 Major Military Triumphs in a single Antiquity Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_030",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Book Smart.",
+     "description": "Complete 3 Major Scientific Triumphs in a single Antiquity Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_031",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Relic Hunter.",
+     "description": "Complete 3 Major Cultural Triumphs in a single Exploration Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_032",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Coin Toss.",
+     "description": "Complete 3 Major Economic Triumphs in a single Exploration Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_033",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Settled the Score.",
+     "description": "Complete 3 Major Military Triumphs in a single Exploration Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_034",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Science in the Suburbs.",
+     "description": "Complete 3 Major Scientific Triumphs in a single Exploration Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_035",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Talk of the Towns.",
+     "description": "Complete 3 Major Diplomatic Triumphs in a single Antiquity Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_036",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Paint the Map.",
+     "description": "Complete 3 Major Expansionist Triumphs in a single Antiquity Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_037",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Velvet Glove.",
+     "description": "Complete 3 Major Diplomatic Triumphs in a single Exploration Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_038",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Beyond the Horizon.",
+     "description": "Complete 3 Major Expansionist Triumphs in a single Exploration Age."
+    },
+    {
+     "apiname": "INV_ACHIEVEMENT_039",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Playing God.",
+     "description": "Win a game on Deity difficulty."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_001",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Ada Girl!",
+     "description": "Win the modern age as Ada Lovelace."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_002",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Simón Says",
+     "description": "Win the modern age as Simón Bolívar."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_003",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Universal Ruler",
+     "description": "Win the modern age as Genghis Khan."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_004",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Lakshmi-Bye, Losers",
+     "description": "Win the modern age as Lakshmibai."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_005",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Teach 'em a Lesson",
+     "description": "Win the modern age as Edward Teach."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_006",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sayyida al Hero",
+     "description": "Win the modern age as Sayyida al Hurra."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_007",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Not Toying Around",
+     "description": "Win the modern age as Toyotomi Hideyoshi."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_008",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Turtle Power",
+     "description": "Win the modern age as Yi Sun-sin."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_009",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Founding Father",
+     "description": "Win the modern age as George Washington."
+    },
+    {
+     "apiname": "CC_ACHIEVEMENT_010",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Elizabest",
+     "description": "Win the modern age as Elizabeth."
+    }
+   ],
+   "success": true
+  }
+ }
+}

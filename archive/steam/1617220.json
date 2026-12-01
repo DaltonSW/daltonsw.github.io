@@ -1,0 +1,425 @@
+{
+ "provider": "steam",
+ "title": "Thirsty Suitors",
+ "updated": "2026-11-29",
+ "id": "1617220",
+ "fetched": "2026-11-29",
+ "last_attempt": "2026-11-29",
+ "unlocked": 0,
+ "total": 26,
+ "platform": "PC",
+ "icon": "d45405e527f5209a49f953b4fff262085385c6dc",
+ "achievements": [
+  {
+   "key": "COOK_FOOD",
+   "name": "Cooking Lesson",
+   "description": "Cook with Mom",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/a26303a7c437e3acd9570c5b33027627aebe66b9.jpg",
+   "rarity": 60.7
+  },
+  {
+   "key": "COOK_FOOD_PERFECT",
+   "name": "Good Cook",
+   "description": "Get Three Stars on a Recipe",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/b8be3b72294463c534b1dd0bfe090ec302c9c8e6.jpg",
+   "rarity": 58.1
+  },
+  {
+   "key": "COOK_FOOD_PERFECT_5",
+   "name": "Great Chef",
+   "description": "Get Three Stars on Five Recipes",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/f00dce9818bb29f22ceb88c1742d38a8febac5f3.jpg",
+   "rarity": 35.4
+  },
+  {
+   "key": "COOK_FOOD_PERFECT_9",
+   "name": "Exceptional Chef",
+   "description": "Get Three Stars on All Recipes",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/94264a4ff8ae1dc3f5fb4c2cb6ad3c4ec80b7b58.jpg",
+   "rarity": 11.7
+  },
+  {
+   "key": "DEFEAT_BRUNO",
+   "name": "Jellybeans",
+   "description": "Battle Bruno",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/51156dfe66d12c53601d6c8b23c97646e22b198c.jpg",
+   "hidden": true,
+   "rarity": 32.6
+  },
+  {
+   "key": "DEFEAT_DAMINI",
+   "name": "Voice of Reason",
+   "description": "Battle Diya",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/ea3a7b9df2588a0714d0955f6b15945c3904475b.jpg",
+   "hidden": true,
+   "rarity": 41.9
+  },
+  {
+   "key": "DEFEAT_IRFAN",
+   "name": "Cat Fight",
+   "description": "Battle Irfan",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/56b0f99de6f0602f0fe99a4b78642370d9d830c8.jpg",
+   "hidden": true,
+   "rarity": 37.2
+  },
+  {
+   "key": "DEFEAT_KHWEZI",
+   "name": "Polygalactic",
+   "description": "Battle Andile",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/436878f7d5d7303a855556e7077bb309ca019511.jpg",
+   "hidden": true,
+   "rarity": 30.4
+  },
+  {
+   "key": "DEFEAT_NANI",
+   "name": "Generational Trauma",
+   "description": "Battle Paati",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/3432064981a1f7c93025c21dcbe3cbc4399bb43f.jpg",
+   "hidden": true,
+   "rarity": 28.1
+  },
+  {
+   "key": "DEFEAT_SERGIO",
+   "name": "Nylon Empire",
+   "description": "Battle Sergio",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/17d64fd8118394a243f8f28b379d5af53d445f25.jpg",
+   "hidden": true,
+   "rarity": 78.1
+  },
+  {
+   "key": "DEFEAT_SOUNDIE",
+   "name": "Paws and Reflect",
+   "description": "Skatepark Resolved",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/248d41e4c4e43e9ac927ca88c9079b5de555983b.jpg",
+   "hidden": true,
+   "rarity": 29.5
+  },
+  {
+   "key": "DEFEAT_TYLER",
+   "name": "Digging Up the Past",
+   "description": "Battle Tyler",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/fed2cf6a39717028ec7429f5fadf2d47c5c2b3e1.jpg",
+   "hidden": true,
+   "rarity": 28.6
+  },
+  {
+   "key": "FAVOR_ANDILE",
+   "name": "Andile Favors",
+   "description": "Do all Favors for Andile",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/56bfc438cdc65fc0705b49952cc8a448d9f2ffbd.jpg",
+   "hidden": true,
+   "rarity": 25
+  },
+  {
+   "key": "FAVOR_DIYA",
+   "name": "Diya Favors",
+   "description": "Do all Favors for Diya",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/7d8d0c1916630aedb9b84a9e04fc460110f2ee6b.jpg",
+   "hidden": true,
+   "rarity": 32.1
+  },
+  {
+   "key": "FAVOR_IRFAN",
+   "name": "Irfan Favors",
+   "description": "Do all Favors for Irfan",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/dada5c7f2c1cd68b121d7df7e251c28e6eddc30a.jpg",
+   "hidden": true,
+   "rarity": 30.7
+  },
+  {
+   "key": "FAVOR_SERGIO",
+   "name": "Sergio Favors",
+   "description": "Do all Favors for Sergio",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/69ce4233cc2f366fe9de2148dee1e7f18169a12e.jpg",
+   "hidden": true,
+   "rarity": 33.9
+  },
+  {
+   "key": "HEAL_1000_HP",
+   "name": "Self-Help Expert",
+   "description": "Heal 1000 HP During Battle",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/ed944cc6374ad41426f5722f43df727d79c5e8d0.jpg",
+   "rarity": 23.6
+  },
+  {
+   "key": "INFLICT_50_MOODS",
+   "name": "In the Mood",
+   "description": "Inflict moods 50 times",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/ea669ea8d990bf666bc604cfbebc4154bb39f6ff.jpg",
+   "rarity": 25.1
+  },
+  {
+   "key": "LEVEL_10",
+   "name": "Can I Do This?",
+   "description": "Reach level 10",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/7c60f36e934c76452abd109f9ba02d7333a72a85.jpg",
+   "rarity": 41.5
+  },
+  {
+   "key": "LEVEL_20",
+   "name": "I Can Do This",
+   "description": "Reach level 20",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/cc570148c83364c7b1ef6e990f160d0b39188599.jpg",
+   "rarity": 30.8
+  },
+  {
+   "key": "SKATE_CHALLENGE_5S",
+   "name": "Casual Skater",
+   "description": "Get an S rating on 5 different skate challenges",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/e5539c711a313cd8bf04f4cf46e0d16d4a598065.jpg",
+   "rarity": 12.3
+  },
+  {
+   "key": "SKATE_CHALLENGE_ALL",
+   "name": "Pro Skater",
+   "description": "Get an S rating on 15 different skate challenges",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/399f49510795496a3508b89c2e788c5cbbc0b4c4.jpg",
+   "rarity": 5.1
+  },
+  {
+   "key": "SKATE_CHALLENGE_COMPLETE",
+   "name": "Rookie Skater",
+   "description": "Complete a skate challenge",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/46fa74b75cf4311d9ec427784021b099583dd95d.jpg",
+   "rarity": 51.9
+  },
+  {
+   "key": "SKATE_MILLION_COMBO",
+   "name": "Millionaire",
+   "description": "Get one million points in a single skate combo",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/d853839b36479a9e3cce908a5379f18b09155d4e.jpg",
+   "rarity": 6.8
+  },
+  {
+   "key": "SPEND_10000_CURRENCY",
+   "name": "Big Spender",
+   "description": "Spend 5000 Kquenchos",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/8ee35d3b24537a874c753de9f9e7f828cb793e71.jpg",
+   "rarity": 8.9
+  },
+  {
+   "key": "WIN_50_BATTLES",
+   "name": "Scrappy",
+   "description": "Win 50 battles",
+   "unlocked": false,
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1617220/2fb6851a3e3c0f9f2f17f9c3fd47fdd53e4e93d1.jpg",
+   "rarity": 5.2
+  }
+ ],
+ "raw": {
+  "playerstats": {
+   "steamID": "76561198066238038",
+   "gameName": "Thirsty Suitors",
+   "achievements": [
+    {
+     "apiname": "DEFEAT_SERGIO",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Nylon Empire",
+     "description": ""
+    },
+    {
+     "apiname": "DEFEAT_DAMINI",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Voice of Reason",
+     "description": ""
+    },
+    {
+     "apiname": "DEFEAT_IRFAN",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Cat Fight",
+     "description": ""
+    },
+    {
+     "apiname": "DEFEAT_KHWEZI",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Polygalactic",
+     "description": ""
+    },
+    {
+     "apiname": "DEFEAT_BRUNO",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Jellybeans",
+     "description": ""
+    },
+    {
+     "apiname": "DEFEAT_TYLER",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Digging Up the Past",
+     "description": ""
+    },
+    {
+     "apiname": "DEFEAT_SOUNDIE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Paws and Reflect",
+     "description": ""
+    },
+    {
+     "apiname": "DEFEAT_NANI",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Generational Trauma",
+     "description": ""
+    },
+    {
+     "apiname": "COOK_FOOD",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Cooking Lesson",
+     "description": "Cook with Mom"
+    },
+    {
+     "apiname": "COOK_FOOD_PERFECT",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Good Cook",
+     "description": "Get Three Stars on a Recipe"
+    },
+    {
+     "apiname": "COOK_FOOD_PERFECT_5",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Great Chef",
+     "description": "Get Three Stars on Five Recipes"
+    },
+    {
+     "apiname": "COOK_FOOD_PERFECT_9",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Exceptional Chef",
+     "description": "Get Three Stars on All Recipes"
+    },
+    {
+     "apiname": "SKATE_CHALLENGE_COMPLETE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Rookie Skater",
+     "description": "Complete a skate challenge"
+    },
+    {
+     "apiname": "SKATE_CHALLENGE_5S",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Casual Skater",
+     "description": "Get an S rating on 5 different skate challenges"
+    },
+    {
+     "apiname": "SKATE_CHALLENGE_ALL",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Pro Skater",
+     "description": "Get an S rating on 15 different skate challenges"
+    },
+    {
+     "apiname": "LEVEL_10",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Can I Do This?",
+     "description": "Reach level 10"
+    },
+    {
+     "apiname": "LEVEL_20",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "I Can Do This",
+     "description": "Reach level 20"
+    },
+    {
+     "apiname": "SKATE_MILLION_COMBO",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Millionaire",
+     "description": "Get one million points in a single skate combo"
+    },
+    {
+     "apiname": "SPEND_10000_CURRENCY",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Big Spender",
+     "description": "Spend 5000 Kquenchos"
+    },
+    {
+     "apiname": "INFLICT_50_MOODS",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "In the Mood",
+     "description": "Inflict moods 50 times"
+    },
+    {
+     "apiname": "HEAL_1000_HP",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Self-Help Expert",
+     "description": "Heal 1000 HP During Battle"
+    },
+    {
+     "apiname": "WIN_50_BATTLES",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Scrappy",
+     "description": "Win 50 battles"
+    },
+    {
+     "apiname": "FAVOR_SERGIO",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Sergio Favors",
+     "description": ""
+    },
+    {
+     "apiname": "FAVOR_DIYA",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Diya Favors",
+     "description": ""
+    },
+    {
+     "apiname": "FAVOR_IRFAN",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Irfan Favors",
+     "description": ""
+    },
+    {
+     "apiname": "FAVOR_ANDILE",
+     "achieved": 0,
+     "unlocktime": 0,
+     "name": "Andile Favors",
+     "description": ""
+    }
+   ],
+   "success": true
+  }
+ }
+}

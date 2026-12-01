@@ -1,20 +1,16 @@
 ---
-title: "Psychonauts 2"
-platform: "PC"
-retroachievements_id:
+title: Psychonauts 2
+platform: PC
+retroachievements_id: null
 steam_appid: 607080
-psn_id:
-ubisoft_id:
-xbox_id:
-googleplay_id:
-status: "backlog"
-subgames:
-rating:
-cover:
-draft: true
+status: backlog
+rating: null
+draft: false
 cascade:
   params:
-    games: ["psychonauts-2"]
+    games:
+      - psychonauts-2
+cover: null
 ---
 
 
