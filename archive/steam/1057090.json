@@ -1,38 +1,143 @@
 {
  "provider": "steam",
  "title": "Ori and the Will of the Wisps",
- "updated": "2026-11-25",
+ "updated": "2026-12-09",
  "id": "1057090",
- "fetched": "2026-11-25",
- "last_attempt": "2026-11-25",
- "unlocked": 0,
+ "fetched": "2026-12-09",
+ "last_attempt": "2026-12-09",
+ "unlocked": 26,
  "total": 37,
+ "first": "2026-12-05",
+ "last": "2026-12-09",
  "platform": "PC",
  "icon": "ea50b151bb1e2c39e7bdd3ff4f8cc5e8738d6983",
+ "playtime_mins": 833,
+ "playtime": {
+  "linux": 833
+ },
+ "last_played": "2026-12-09",
  "achievements": [
   {
    "key": "1",
    "name": "Close Call",
    "description": "Fend off Howl",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-12-05T09:29:46-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/74ed77f296a8b35dbcf22b11d34231c80b9111aa.jpg",
    "hidden": true,
    "rarity": 79.6
   },
   {
+   "key": "3",
+   "name": "Take the Bug by the Horn",
+   "description": "Defeat the Horn Beetle",
+   "unlocked": true,
+   "date": "2026-12-05T20:22:23-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/e4ae6440d4fe20b685b88c3c21090f256662e178.jpg",
+   "hidden": true,
+   "rarity": 57.7
+  },
+  {
+   "key": "7",
+   "name": "Home Sweet Home",
+   "description": "Reach the Wellspring Glades",
+   "unlocked": true,
+   "date": "2026-12-05T20:37:46-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/8f88188ce4eb399dea59bdf2d948d226ec7bcee8.jpg",
+   "hidden": true,
+   "rarity": 54.5
+  },
+  {
+   "key": "37",
+   "name": "Did I Do That?",
+   "description": "Defeat 10 Enemies using Environmental Hazards",
+   "unlocked": true,
+   "date": "2026-12-06T08:53:18-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/77411c2cdc7f03cb6e3983c9a83c53b3c137cdd9.jpg",
+   "rarity": 60.4
+  },
+  {
+   "key": "8",
+   "name": "Let the Waters Flow",
+   "description": "Clear the Watermill",
+   "unlocked": true,
+   "date": "2026-12-06T09:14:06-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/f7b776dcd68d44c8da67ce438c0868ae8bd2921e.jpg",
+   "hidden": true,
+   "rarity": 50
+  },
+  {
+   "key": "32",
+   "name": "Juggling Act",
+   "description": "Juggle 3 or More Projectiles in the Air for Over 5 Seconds",
+   "unlocked": true,
+   "date": "2026-12-06T15:45:25-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/1a97b387a53a3a315382a03e3225c3d437156975.jpg",
+   "rarity": 49.2
+  },
+  {
    "key": "10",
    "name": "Dark Triumph",
    "description": "Fend off Mora",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-12-06T21:07:14-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/0746c904fe1d0b09df86b5c4c758137333a85b53.jpg",
    "hidden": true,
    "rarity": 39.5
   },
   {
+   "key": "18",
+   "name": "Fully Slotted",
+   "description": "Upgrade all Shard Slots",
+   "unlocked": true,
+   "date": "2026-12-07T17:41:56-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/5f251f70c2c510a7e4c776cbac33f8035fd68601.jpg",
+   "rarity": 30.6
+  },
+  {
+   "key": "24",
+   "name": "Shrine Bright",
+   "description": "Complete all Spirit Shrines",
+   "unlocked": true,
+   "date": "2026-12-07T17:41:56-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/ceacd673d7fcec5596349a04df7304917592b856.jpg",
+   "rarity": 30.7
+  },
+  {
+   "key": "9",
+   "name": "Icy Escape",
+   "description": "Escape the Avalanche",
+   "unlocked": true,
+   "date": "2026-12-07T19:02:27-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/852fb89bb08498c08b156a687fd8669e857f6231.jpg",
+   "hidden": true,
+   "rarity": 38.6
+  },
+  {
+   "key": "33",
+   "name": "Bring it On",
+   "description": "Defeat 5 Enemies Without Touching the Ground",
+   "unlocked": true,
+   "date": "2026-12-07T21:21:36-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/d03e4877b67033b2bde8420ed54e95e6373d8058.jpg",
+   "rarity": 37.3
+  },
+  {
+   "key": "31",
+   "name": "Timely Demise",
+   "description": "Defeat Kwolok in Under 2 Minutes",
+   "unlocked": true,
+   "date": "2026-12-07T21:26:21-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/b30bfd1ac86a8dde13b13392e73ed22dd4c272d1.jpg",
+   "hidden": true,
+   "rarity": 39.4
+  },
+  {
    "key": "11",
    "name": "Guardian's Rest",
    "description": "Fend off Kwolok",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-12-07T21:29:08-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/276b7d2794a158ac7f904c63ec232c3d57a51e83.jpg",
    "hidden": true,
    "rarity": 39.6
@@ -41,16 +146,73 @@
    "key": "12",
    "name": "Quick Sand",
    "description": "Escape the Ruins",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-12-09T14:01:12-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/ce5f6b574e97092e7eb3208e0a8ed528513bfca3.jpg",
    "hidden": true,
    "rarity": 37
   },
   {
+   "key": "19",
+   "name": "Shard Hunter",
+   "description": "Unlock all Shards",
+   "unlocked": true,
+   "date": "2026-12-09T16:26:38-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/45979f8128d6f6cb321a001fa6e2ce6827597381.jpg",
+   "rarity": 16.4
+  },
+  {
+   "key": "22",
+   "name": "Powerful",
+   "description": "Max out Energy",
+   "unlocked": true,
+   "date": "2026-12-09T16:35:54-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/da864a78f953a0a8005f912accd0ce44fe242fbb.jpg",
+   "rarity": 16.8
+  },
+  {
+   "key": "29",
+   "name": "Speed Demon",
+   "description": "Complete all Spirit Trials",
+   "unlocked": true,
+   "date": "2026-12-09T16:37:30-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/4b757fc2875e0ac25ba9804bc341d4915151c2c0.jpg",
+   "rarity": 10.9
+  },
+  {
+   "key": "21",
+   "name": "Healthy",
+   "description": "Max out Life",
+   "unlocked": true,
+   "date": "2026-12-09T16:40:21-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/2148acf9851477fdac2b02d06ad59c66024bfef5.jpg",
+   "rarity": 17.9
+  },
+  {
+   "key": "23",
+   "name": "Cartographer's Protégé",
+   "description": "Buy all Maps from Lupo",
+   "unlocked": true,
+   "date": "2026-12-09T16:41:10-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/24c2fb88591435a489dcb3e9ff55ff8790320b5a.jpg",
+   "rarity": 20
+  },
+  {
+   "key": "4",
+   "name": "Laser Brain",
+   "description": "Defeat the Willow Stone",
+   "unlocked": true,
+   "date": "2026-12-09T16:55:20-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/9855a8cbe880e47b63e9c25066c566353eaca6df.jpg",
+   "hidden": true,
+   "rarity": 36
+  },
+  {
    "key": "13",
    "name": "Stone Cold",
    "description": "Defeat Shriek",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-12-09T17:14:01-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/844551cb49466f12af50d6da161785b80188fd75.jpg",
    "hidden": true,
    "rarity": 35.4
@@ -59,9 +221,46 @@
    "key": "14",
    "name": "Destiny",
    "description": "Complete the Game",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-12-09T17:22:43-06:00",
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/cc8f182366d844e24f6086192167806296cc3e95.jpg",
    "rarity": 35.5
+  },
+  {
+   "key": "26",
+   "name": "Mark of the Trader",
+   "description": "Complete the Trade Sequence Quest",
+   "unlocked": true,
+   "date": "2026-12-09T18:19:21-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/beae6626bed5b054c17adfe34829302e63320501.jpg",
+   "rarity": 20.5
+  },
+  {
+   "key": "27",
+   "name": "Completionist",
+   "description": "Complete every Side Quest",
+   "unlocked": true,
+   "date": "2026-12-09T18:29:08-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/34008e6ea394c26dfee20bd8a4fe38025efa47ca.jpg",
+   "rarity": 17.2
+  },
+  {
+   "key": "28",
+   "name": "Fixer Upper",
+   "description": "Complete all Wellspring Glades Projects",
+   "unlocked": true,
+   "date": "2026-12-09T18:29:08-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/1a10e3b4580400c7cdcf3496d60b9a1c4a8959ce.jpg",
+   "rarity": 18.1
+  },
+  {
+   "key": "20",
+   "name": "Shard Specialist",
+   "description": "Upgrade all Shards",
+   "unlocked": true,
+   "date": "2026-12-09T18:30:09-06:00",
+   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/7795e943f3fd0297875b01a60a0079ed37932c03.jpg",
+   "rarity": 10.9
   },
   {
    "key": "15",
@@ -77,7 +276,7 @@
    "description": "Unlock all Abilities",
    "unlocked": false,
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/202fa2934452404d14ae97d5ce4b01f82b6b28f0.jpg",
-   "rarity": 25.4
+   "rarity": 25.3
   },
   {
    "key": "17",
@@ -85,63 +284,7 @@
    "description": "Upgrade all Abilities",
    "unlocked": false,
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/c2b4a352a78a26d5013876ea2b398b6f03b582f0.jpg",
-   "rarity": 20.5
-  },
-  {
-   "key": "18",
-   "name": "Fully Slotted",
-   "description": "Upgrade all Shard Slots",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/5f251f70c2c510a7e4c776cbac33f8035fd68601.jpg",
-   "rarity": 30.6
-  },
-  {
-   "key": "19",
-   "name": "Shard Hunter",
-   "description": "Unlock all Shards",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/45979f8128d6f6cb321a001fa6e2ce6827597381.jpg",
-   "rarity": 16.4
-  },
-  {
-   "key": "20",
-   "name": "Shard Specialist",
-   "description": "Upgrade all Shards",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/7795e943f3fd0297875b01a60a0079ed37932c03.jpg",
-   "rarity": 10.9
-  },
-  {
-   "key": "21",
-   "name": "Healthy",
-   "description": "Max out Life",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/2148acf9851477fdac2b02d06ad59c66024bfef5.jpg",
-   "rarity": 17.9
-  },
-  {
-   "key": "22",
-   "name": "Powerful",
-   "description": "Max out Energy",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/da864a78f953a0a8005f912accd0ce44fe242fbb.jpg",
-   "rarity": 16.9
-  },
-  {
-   "key": "23",
-   "name": "Cartographer's Protégé",
-   "description": "Buy all Maps from Lupo",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/24c2fb88591435a489dcb3e9ff55ff8790320b5a.jpg",
-   "rarity": 20
-  },
-  {
-   "key": "24",
-   "name": "Shrine Bright",
-   "description": "Complete all Spirit Shrines",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/ceacd673d7fcec5596349a04df7304917592b856.jpg",
-   "rarity": 30.8
+   "rarity": 20.4
   },
   {
    "key": "25",
@@ -152,47 +295,6 @@
    "rarity": 9.7
   },
   {
-   "key": "26",
-   "name": "Mark of the Trader",
-   "description": "Complete the Trade Sequence Quest",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/beae6626bed5b054c17adfe34829302e63320501.jpg",
-   "rarity": 20.6
-  },
-  {
-   "key": "27",
-   "name": "Completionist",
-   "description": "Complete every Side Quest",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/34008e6ea394c26dfee20bd8a4fe38025efa47ca.jpg",
-   "rarity": 17.3
-  },
-  {
-   "key": "28",
-   "name": "Fixer Upper",
-   "description": "Complete all Wellspring Glades Projects",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/1a10e3b4580400c7cdcf3496d60b9a1c4a8959ce.jpg",
-   "rarity": 18.1
-  },
-  {
-   "key": "29",
-   "name": "Speed Demon",
-   "description": "Complete all Spirit Trials",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/4b757fc2875e0ac25ba9804bc341d4915151c2c0.jpg",
-   "rarity": 10.9
-  },
-  {
-   "key": "3",
-   "name": "Take the Bug by the Horn",
-   "description": "Defeat the Horn Beetle",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/e4ae6440d4fe20b685b88c3c21090f256662e178.jpg",
-   "hidden": true,
-   "rarity": 57.8
-  },
-  {
    "key": "30",
    "name": "Untouchable",
    "description": "Defeat Mora Without Taking any Damage",
@@ -200,31 +302,6 @@
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/158e4204936c9cd6167116b5c4c4b3efcbfe1b2c.jpg",
    "hidden": true,
    "rarity": 2.3
-  },
-  {
-   "key": "31",
-   "name": "Timely Demise",
-   "description": "Defeat Kwolok in Under 2 Minutes",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/b30bfd1ac86a8dde13b13392e73ed22dd4c272d1.jpg",
-   "hidden": true,
-   "rarity": 39.5
-  },
-  {
-   "key": "32",
-   "name": "Juggling Act",
-   "description": "Juggle 3 or More Projectiles in the Air for Over 5 Seconds",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/1a97b387a53a3a315382a03e3225c3d437156975.jpg",
-   "rarity": 49.3
-  },
-  {
-   "key": "33",
-   "name": "Bring it On",
-   "description": "Defeat 5 Enemies Without Touching the Ground",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/d03e4877b67033b2bde8420ed54e95e6373d8058.jpg",
-   "rarity": 37.3
   },
   {
    "key": "34",
@@ -243,14 +320,6 @@
    "rarity": 12.6
   },
   {
-   "key": "37",
-   "name": "Did I Do That?",
-   "description": "Defeat 10 Enemies using Environmental Hazards",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/77411c2cdc7f03cb6e3983c9a83c53b3c137cdd9.jpg",
-   "rarity": 60.5
-  },
-  {
    "key": "38",
    "name": "Shardless",
    "description": "Beat the Game Without Equipping a Shard",
@@ -267,15 +336,6 @@
    "rarity": 1.5
   },
   {
-   "key": "4",
-   "name": "Laser Brain",
-   "description": "Defeat the Willow Stone",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/9855a8cbe880e47b63e9c25066c566353eaca6df.jpg",
-   "hidden": true,
-   "rarity": 36.1
-  },
-  {
    "key": "40",
    "name": "Look at the Time",
    "description": "Complete the Game in Under 4 Hours",
@@ -290,65 +350,47 @@
    "unlocked": false,
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/2bb95d094d3cf7cfcd618ee7df7bc3b94e1e1cd6.jpg",
    "rarity": 1.4
-  },
-  {
-   "key": "7",
-   "name": "Home Sweet Home",
-   "description": "Reach the Wellspring Glades",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/8f88188ce4eb399dea59bdf2d948d226ec7bcee8.jpg",
-   "hidden": true,
-   "rarity": 54.5
-  },
-  {
-   "key": "8",
-   "name": "Let the Waters Flow",
-   "description": "Clear the Watermill",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/f7b776dcd68d44c8da67ce438c0868ae8bd2921e.jpg",
-   "hidden": true,
-   "rarity": 50.1
-  },
-  {
-   "key": "9",
-   "name": "Icy Escape",
-   "description": "Escape the Avalanche",
-   "unlocked": false,
-   "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1057090/852fb89bb08498c08b156a687fd8669e857f6231.jpg",
-   "hidden": true,
-   "rarity": 38.6
   }
  ],
  "stats": [
   {
-   "key": "stat-16"
+   "key": "stat-16",
+   "value": 66
   },
   {
    "key": "stat-17"
   },
   {
-   "key": "stat-18"
+   "key": "stat-18",
+   "value": 100
   },
   {
-   "key": "stat-19"
+   "key": "stat-19",
+   "value": 100
   },
   {
-   "key": "stat-20"
+   "key": "stat-20",
+   "value": 100
   },
   {
-   "key": "stat-21"
+   "key": "stat-21",
+   "value": 100
   },
   {
-   "key": "stat-22"
+   "key": "stat-22",
+   "value": 100
   },
   {
-   "key": "stat-24"
+   "key": "stat-24",
+   "value": 100
   },
   {
-   "key": "stat-25"
+   "key": "stat-25",
+   "value": 63
   },
   {
-   "key": "stat-37"
+   "key": "stat-37",
+   "value": 100
   }
  ],
  "raw": {
@@ -358,78 +400,78 @@
    "achievements": [
     {
      "apiname": "1",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796484586,
      "name": "Close Call",
      "description": ""
     },
     {
      "apiname": "3",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796523743,
      "name": "Take the Bug by the Horn",
      "description": ""
     },
     {
      "apiname": "4",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796856920,
      "name": "Laser Brain",
      "description": ""
     },
     {
      "apiname": "7",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796524666,
      "name": "Home Sweet Home",
      "description": ""
     },
     {
      "apiname": "8",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796570046,
      "name": "Let the Waters Flow",
      "description": ""
     },
     {
      "apiname": "9",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796691747,
      "name": "Icy Escape",
      "description": ""
     },
     {
      "apiname": "10",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796612834,
      "name": "Dark Triumph",
      "description": ""
     },
     {
      "apiname": "11",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796700548,
      "name": "Guardian's Rest",
      "description": ""
     },
     {
      "apiname": "12",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796846472,
      "name": "Quick Sand",
      "description": ""
     },
     {
      "apiname": "13",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796858041,
      "name": "Stone Cold",
      "description": ""
     },
     {
      "apiname": "14",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796858563,
      "name": "Destiny",
      "description": "Complete the Game"
     },
@@ -456,43 +498,43 @@
     },
     {
      "apiname": "18",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796686916,
      "name": "Fully Slotted",
      "description": "Upgrade all Shard Slots"
     },
     {
      "apiname": "19",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796855198,
      "name": "Shard Hunter",
      "description": "Unlock all Shards"
     },
     {
      "apiname": "20",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796862609,
      "name": "Shard Specialist",
      "description": "Upgrade all Shards"
     },
     {
      "apiname": "22",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796855754,
      "name": "Powerful",
      "description": "Max out Energy"
     },
     {
      "apiname": "23",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796856070,
      "name": "Cartographer's Protégé",
      "description": "Buy all Maps from Lupo"
     },
     {
      "apiname": "24",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796686916,
      "name": "Shrine Bright",
      "description": "Complete all Spirit Shrines"
     },
@@ -505,36 +547,36 @@
     },
     {
      "apiname": "26",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796861961,
      "name": "Mark of the Trader",
      "description": "Complete the Trade Sequence Quest"
     },
     {
      "apiname": "27",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796862548,
      "name": "Completionist",
      "description": "Complete every Side Quest"
     },
     {
      "apiname": "28",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796862548,
      "name": "Fixer Upper",
      "description": "Complete all Wellspring Glades Projects"
     },
     {
      "apiname": "29",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796855850,
      "name": "Speed Demon",
      "description": "Complete all Spirit Trials"
     },
     {
      "apiname": "21",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796856021,
      "name": "Healthy",
      "description": "Max out Life"
     },
@@ -547,22 +589,22 @@
     },
     {
      "apiname": "31",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796700381,
      "name": "Timely Demise",
      "description": ""
     },
     {
      "apiname": "32",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796593525,
      "name": "Juggling Act",
      "description": "Juggle 3 or More Projectiles in the Air for Over 5 Seconds"
     },
     {
      "apiname": "33",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796700096,
      "name": "Bring it On",
      "description": "Defeat 5 Enemies Without Touching the Ground"
     },
@@ -582,8 +624,8 @@
     },
     {
      "apiname": "37",
-     "achieved": 0,
-     "unlocktime": 0,
+     "achieved": 1,
+     "unlocktime": 1796568798,
      "name": "Did I Do That?",
      "description": "Defeat 10 Enemies using Environmental Hazards"
     },

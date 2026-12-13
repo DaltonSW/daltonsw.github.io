@@ -1,14 +1,19 @@
 {
  "provider": "steam",
  "title": "Psychonauts",
- "updated": "2026-11-25",
+ "updated": "2026-12-09",
  "id": "3830",
- "fetched": "2026-11-25",
- "last_attempt": "2026-11-25",
+ "fetched": "2026-12-09",
+ "last_attempt": "2026-12-09",
  "unlocked": 0,
  "total": 37,
  "platform": "PC",
  "icon": "460b6471db7d83ee6943c1a87f7a9f2898634952",
+ "playtime_mins": 21,
+ "playtime": {
+  "linux": 21
+ },
+ "last_played": "2026-11-29",
  "achievements": [
   {
    "key": "ACH_ALL_POWERS",
@@ -57,7 +62,7 @@
    "description": "See yourself through the eyes of many others.",
    "unlocked": false,
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3830/5fc7a235c24d780ea21f8817cbb918ec448da18a.jpg",
-   "rarity": 6.9
+   "rarity": 7
   },
   {
    "key": "ACH_COACH_SPEECH_REPEATED",
@@ -121,7 +126,7 @@
    "description": "Complete Black Velvetopia.",
    "unlocked": false,
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3830/81fb9dd0130862e32bfb947029a4d8d09446ab08.jpg",
-   "rarity": 19.2
+   "rarity": 19.3
   },
   {
    "key": "ACH_COMP_LO",
@@ -241,7 +246,7 @@
    "description": "Achieve Rank 20.",
    "unlocked": false,
    "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3830/1a8a1546257167be21164dd7772f3c4687b5d1cc.jpg",
-   "rarity": 33
+   "rarity": 33.1
   },
   {
    "key": "ACH_RANK_40",

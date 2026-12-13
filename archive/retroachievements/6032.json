@@ -1,19 +1,21 @@
 {
  "provider": "retroachievements",
  "title": "Hotel Dusk: Room 215",
- "updated": "2026-11-28",
+ "updated": "2026-12-09",
  "id": "6032",
- "fetched": "2026-11-28",
- "last_attempt": "2026-11-28",
- "unlocked": 14,
+ "fetched": "2026-12-09",
+ "last_attempt": "2026-12-09",
+ "unlocked": 17,
  "total": 20,
  "first": "2026-11-16",
  "last": "2026-11-28",
+ "award_kind": "beaten-hardcore",
+ "award_date": "2026-11-28",
  "platform": "Nintendo DS",
  "icon": "/Images/117254.png",
- "completion": "70.00%",
- "playtime_mins": 895,
- "last_played": "2026-11-28",
+ "completion": "85.00%",
+ "playtime_mins": 1103,
+ "last_played": "2026-12-02",
  "achievements": [
   {
    "key": "447303",
@@ -24,7 +26,7 @@
    "points": 2,
    "hardcore": true,
    "icon": "504713",
-   "rarity": 97.0276008492569
+   "rarity": 97.1
   },
   {
    "key": "447304",
@@ -35,7 +37,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504714",
-   "rarity": 63.69426751592356
+   "rarity": 64.3
   },
   {
    "key": "447305",
@@ -46,7 +48,7 @@
    "points": 2,
    "hardcore": true,
    "icon": "504715",
-   "rarity": 54.14012738853503
+   "rarity": 54.3
   },
   {
    "key": "447306",
@@ -57,7 +59,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504716",
-   "rarity": 53.07855626326964
+   "rarity": 53
   },
   {
    "key": "447308",
@@ -68,7 +70,7 @@
    "points": 2,
    "hardcore": true,
    "icon": "504757",
-   "rarity": 43.31210191082803
+   "rarity": 43.4
   },
   {
    "key": "447310",
@@ -79,7 +81,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504762",
-   "rarity": 43.73673036093418
+   "rarity": 43.8
   },
   {
    "key": "447316",
@@ -90,7 +92,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504785",
-   "rarity": 40.976645435244166
+   "rarity": 40.9
   },
   {
    "key": "447373",
@@ -101,7 +103,7 @@
    "points": 2,
    "hardcore": true,
    "icon": "504837",
-   "rarity": 40.12738853503185
+   "rarity": 40.3
   },
   {
    "key": "447374",
@@ -112,7 +114,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504838",
-   "rarity": 39.70276008492569
+   "rarity": 39.7
   },
   {
    "key": "447386",
@@ -123,7 +125,7 @@
    "points": 1,
    "hardcore": true,
    "icon": "504846",
-   "rarity": 37.79193205944799
+   "rarity": 37.8
   },
   {
    "key": "447417",
@@ -134,7 +136,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "504895",
-   "rarity": 37.79193205944799
+   "rarity": 37.8
   },
   {
    "key": "447477",
@@ -145,7 +147,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "505132",
-   "rarity": 36.30573248407643
+   "rarity": 36.5
   },
   {
    "key": "447542",
@@ -156,7 +158,7 @@
    "points": 5,
    "hardcore": true,
    "icon": "505215",
-   "rarity": 35.6687898089172
+   "rarity": 35.7
   },
   {
    "key": "447551",
@@ -167,16 +169,40 @@
    "points": 5,
    "hardcore": true,
    "icon": "505248",
-   "rarity": 35.881104033970274
+   "rarity": 35.9
+  },
+  {
+   "key": "447558",
+   "name": "Osterzone",
+   "description": "Complete Chapter 10.",
+   "unlocked": true,
+   "date": "2026-11-28T21:14:48-06:00",
+   "points": 25,
+   "hardcore": true,
+   "icon": "505281",
+   "rarity": 35.5
   },
   {
    "key": "447315",
    "name": "Stargazer",
    "description": "Obtain the Pinkie Rabbit Doll from the vending machine in the Lounge.",
-   "unlocked": false,
+   "unlocked": true,
+   "date": "2026-11-28T21:45:25-06:00",
    "points": 3,
+   "hardcore": true,
    "icon": "504784",
-   "rarity": 28.874734607218684
+   "rarity": 29
+  },
+  {
+   "key": "447430",
+   "name": "Spirit of Giving",
+   "description": "Chapter 7 - Give the Pinkie Rabbit Doll to Melissa.",
+   "unlocked": true,
+   "date": "2026-11-28T22:18:41-06:00",
+   "points": 3,
+   "hardcore": true,
+   "icon": "504906",
+   "rarity": 26.9
   },
   {
    "key": "447385",
@@ -185,25 +211,7 @@
    "unlocked": false,
    "points": 3,
    "icon": "504843",
-   "rarity": 26.11464968152866
-  },
-  {
-   "key": "447430",
-   "name": "Spirit of Giving",
-   "description": "Chapter 7 - Give the Pinkie Rabbit Doll to Melissa.",
-   "unlocked": false,
-   "points": 3,
-   "icon": "504906",
-   "rarity": 26.751592356687897
-  },
-  {
-   "key": "447558",
-   "name": "Osterzone",
-   "description": "Complete Chapter 10.",
-   "unlocked": false,
-   "points": 25,
-   "icon": "505281",
-   "rarity": 35.24416135881104
+   "rarity": 26.1
   },
   {
    "key": "447565",
@@ -212,7 +220,7 @@
    "unlocked": false,
    "points": 3,
    "icon": "505285",
-   "rarity": 16.772823779193207
+   "rarity": 16.9
   },
   {
    "key": "447644",
@@ -221,7 +229,7 @@
    "unlocked": false,
    "points": 25,
    "icon": "505366",
-   "rarity": 16.772823779193207
+   "rarity": 16.7
   }
  ],
  "raw": {
@@ -230,15 +238,15 @@
   "ConsoleID": 18,
   "ConsoleName": "Nintendo DS",
   "ParentGameID": null,
-  "NumDistinctPlayers": 471,
-  "NumDistinctPlayersCasual": 471,
-  "NumDistinctPlayersHardcore": 471,
+  "NumDistinctPlayers": 479,
+  "NumDistinctPlayersCasual": 479,
+  "NumDistinctPlayersHardcore": 479,
   "NumAchievements": 20,
-  "NumAwardedToUser": 14,
-  "NumAwardedToUserHardcore": 14,
-  "UserCompletion": "70.00%",
-  "UserCompletionHardcore": "70.00%",
-  "UserTotalPlaytime": 53739,
+  "NumAwardedToUser": 17,
+  "NumAwardedToUserHardcore": 17,
+  "UserCompletion": "85.00%",
+  "UserCompletionHardcore": "85.00%",
+  "UserTotalPlaytime": 66193,
   "ForumTopicID": 12648,
   "Flags": 0,
   "ImageIcon": "\/Images\/117254.png",
@@ -261,8 +269,8 @@
     "TrueRatio": 2,
     "Type": "progression",
     "BadgeName": "504713",
-    "NumAwarded": 457,
-    "NumAwardedHardcore": 284,
+    "NumAwarded": 465,
+    "NumAwardedHardcore": 292,
     "DisplayOrder": 1,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -280,8 +288,8 @@
     "TrueRatio": 8,
     "Type": "progression",
     "BadgeName": "504714",
-    "NumAwarded": 300,
-    "NumAwardedHardcore": 198,
+    "NumAwarded": 308,
+    "NumAwardedHardcore": 205,
     "DisplayOrder": 2,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -299,8 +307,8 @@
     "TrueRatio": 3,
     "Type": "progression",
     "BadgeName": "504715",
-    "NumAwarded": 255,
-    "NumAwardedHardcore": 173,
+    "NumAwarded": 260,
+    "NumAwardedHardcore": 177,
     "DisplayOrder": 3,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -318,8 +326,8 @@
     "TrueRatio": 9,
     "Type": "progression",
     "BadgeName": "504716",
-    "NumAwarded": 250,
-    "NumAwardedHardcore": 170,
+    "NumAwarded": 254,
+    "NumAwardedHardcore": 174,
     "DisplayOrder": 4,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -337,8 +345,8 @@
     "TrueRatio": 4,
     "Type": "progression",
     "BadgeName": "504757",
-    "NumAwarded": 204,
-    "NumAwardedHardcore": 147,
+    "NumAwarded": 208,
+    "NumAwardedHardcore": 150,
     "DisplayOrder": 5,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -356,8 +364,8 @@
     "TrueRatio": 11,
     "Type": "missable",
     "BadgeName": "505285",
-    "NumAwarded": 79,
-    "NumAwardedHardcore": 73,
+    "NumAwarded": 81,
+    "NumAwardedHardcore": 75,
     "DisplayOrder": 6,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -373,8 +381,8 @@
     "TrueRatio": 10,
     "Type": "progression",
     "BadgeName": "504762",
-    "NumAwarded": 206,
-    "NumAwardedHardcore": 145,
+    "NumAwarded": 210,
+    "NumAwardedHardcore": 148,
     "DisplayOrder": 6,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -392,14 +400,16 @@
     "TrueRatio": 7,
     "Type": "missable",
     "BadgeName": "504784",
-    "NumAwarded": 136,
-    "NumAwardedHardcore": 115,
+    "NumAwarded": 139,
+    "NumAwardedHardcore": 119,
     "DisplayOrder": 6,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-09 18:32:04",
     "DateModified": "2024-07-10 16:49:13",
-    "MemAddr": "71c722122ec4e0950170a0c60e22fc0f"
+    "MemAddr": "71c722122ec4e0950170a0c60e22fc0f",
+    "DateEarned": "2026-11-29 03:45:25",
+    "DateEarnedHardcore": "2026-11-29 03:45:25"
    },
    "447316": {
     "ID": 447316,
@@ -409,8 +419,8 @@
     "TrueRatio": 11,
     "Type": "progression",
     "BadgeName": "504785",
-    "NumAwarded": 193,
-    "NumAwardedHardcore": 139,
+    "NumAwarded": 196,
+    "NumAwardedHardcore": 143,
     "DisplayOrder": 7,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -428,8 +438,8 @@
     "TrueRatio": 4,
     "Type": "progression",
     "BadgeName": "504837",
-    "NumAwarded": 189,
-    "NumAwardedHardcore": 136,
+    "NumAwarded": 193,
+    "NumAwardedHardcore": 141,
     "DisplayOrder": 8,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -447,8 +457,8 @@
     "TrueRatio": 11,
     "Type": "progression",
     "BadgeName": "504838",
-    "NumAwarded": 187,
-    "NumAwardedHardcore": 135,
+    "NumAwarded": 190,
+    "NumAwardedHardcore": 139,
     "DisplayOrder": 9,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -466,8 +476,8 @@
     "TrueRatio": 2,
     "Type": "missable",
     "BadgeName": "504846",
-    "NumAwarded": 178,
-    "NumAwardedHardcore": 131,
+    "NumAwarded": 181,
+    "NumAwardedHardcore": 135,
     "DisplayOrder": 11,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -482,11 +492,11 @@
     "Title": "Disappearing Act",
     "Description": "Complete Chapter 6.",
     "Points": 5,
-    "TrueRatio": 12,
+    "TrueRatio": 11,
     "Type": "progression",
     "BadgeName": "504895",
-    "NumAwarded": 178,
-    "NumAwardedHardcore": 128,
+    "NumAwarded": 181,
+    "NumAwardedHardcore": 132,
     "DisplayOrder": 12,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -504,14 +514,16 @@
     "TrueRatio": 8,
     "Type": "missable",
     "BadgeName": "504906",
-    "NumAwarded": 126,
-    "NumAwardedHardcore": 106,
+    "NumAwarded": 129,
+    "NumAwardedHardcore": 109,
     "DisplayOrder": 13,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-10 02:05:23",
     "DateModified": "2024-07-11 12:34:47",
-    "MemAddr": "aa294d89a8c08b4b6ba577936a12ad35"
+    "MemAddr": "aa294d89a8c08b4b6ba577936a12ad35",
+    "DateEarned": "2026-11-29 04:18:41",
+    "DateEarnedHardcore": "2026-11-29 04:18:41"
    },
    "447477": {
     "ID": 447477,
@@ -521,8 +533,8 @@
     "TrueRatio": 12,
     "Type": "progression",
     "BadgeName": "505132",
-    "NumAwarded": 171,
-    "NumAwardedHardcore": 121,
+    "NumAwarded": 175,
+    "NumAwardedHardcore": 125,
     "DisplayOrder": 14,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -540,8 +552,8 @@
     "TrueRatio": 8,
     "Type": "missable",
     "BadgeName": "504843",
-    "NumAwarded": 123,
-    "NumAwardedHardcore": 106,
+    "NumAwarded": 125,
+    "NumAwardedHardcore": 108,
     "DisplayOrder": 15,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -557,8 +569,8 @@
     "TrueRatio": 12,
     "Type": "progression",
     "BadgeName": "505215",
-    "NumAwarded": 168,
-    "NumAwardedHardcore": 120,
+    "NumAwarded": 171,
+    "NumAwardedHardcore": 123,
     "DisplayOrder": 17,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -576,8 +588,8 @@
     "TrueRatio": 12,
     "Type": "progression",
     "BadgeName": "505248",
-    "NumAwarded": 169,
-    "NumAwardedHardcore": 121,
+    "NumAwarded": 172,
+    "NumAwardedHardcore": 124,
     "DisplayOrder": 18,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -595,8 +607,8 @@
     "TrueRatio": 94,
     "Type": "missable",
     "BadgeName": "505366",
-    "NumAwarded": 79,
-    "NumAwardedHardcore": 73,
+    "NumAwarded": 80,
+    "NumAwardedHardcore": 74,
     "DisplayOrder": 19,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
@@ -609,20 +621,22 @@
     "Title": "Osterzone",
     "Description": "Complete Chapter 10.",
     "Points": 25,
-    "TrueRatio": 63,
+    "TrueRatio": 62,
     "Type": "win_condition",
     "BadgeName": "505281",
-    "NumAwarded": 166,
-    "NumAwardedHardcore": 119,
+    "NumAwarded": 170,
+    "NumAwardedHardcore": 123,
     "DisplayOrder": 20,
     "Author": "NeonPug",
     "AuthorULID": "01FHRQ7FEEBQPRG93WG93Z2P3C",
     "DateCreated": "2024-07-10 16:09:27",
     "DateModified": "2024-07-11 16:37:06",
-    "MemAddr": "23333b3960339b32de8044abdded97a9"
+    "MemAddr": "23333b3960339b32de8044abdded97a9",
+    "DateEarned": "2026-11-29 03:14:48",
+    "DateEarnedHardcore": "2026-11-29 03:14:48"
    }
   },
-  "HighestAwardKind": null,
-  "HighestAwardDate": null
+  "HighestAwardKind": "beaten-hardcore",
+  "HighestAwardDate": "2026-11-29T03:14:48+00:00"
  }
 }

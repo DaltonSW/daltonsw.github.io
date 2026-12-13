@@ -1,14 +1,14 @@
-unlocked: 20
+unlocked: 25
 total: 50
-playtime_mins: 2361
-last_played: "2026-11-28"
+playtime_mins: 2805
+last_played: "2026-12-03"
 providers:
     - provider: steam
       platform: PC
-      unlocked: 20
+      unlocked: 25
       total: 50
-      playtime_mins: 2361
-      last_played: "2026-11-28"
+      playtime_mins: 2805
+      last_played: "2026-12-03"
 earned:
     - id: "1875580"
       key: ThorneBeater
@@ -18,7 +18,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875580/0b2487f202b4a9f9f339761e2d044e1182aa27a8.jpg
       provider: steam
       platform: PC
-      rarity: 76.8
+      rarity: 76.7
     - id: "1875580"
       key: FirstPurchase
       name: First Purchase
@@ -191,3 +191,48 @@ earned:
       provider: steam
       platform: PC
       rarity: 5.7
+    - id: "1875580"
+      key: LeashedPhantom
+      name: Beckoning Buddy
+      description: Keep the Beckoning Collar creature active for most of a boss fight.
+      date: "2026-11-29T09:59:12-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875580/c97bd1b2179172d0a4a87c0e51751903148dbb8e.jpg
+      provider: steam
+      platform: PC
+      rarity: 12.6
+    - id: "1875580"
+      key: JumpChallenge
+      name: Opossum Impressem
+      description: Show Lena that you can clear 10 tiles without touching the ground.
+      date: "2026-12-03T18:49:04-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875580/d907d1b3132e348f4e8e34479a26049c5b6f514c.jpg
+      provider: steam
+      platform: PC
+      rarity: 5.3
+    - id: "1875580"
+      key: HauntedUrn
+      name: Haunting Reach
+      description: Hit a foe from 25 tiles away using the Gnawing Ghosts.
+      date: "2026-12-03T18:54:30-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875580/bbd9fe49354b450a2b8e5220d11c39417e851a75.jpg
+      provider: steam
+      platform: PC
+      rarity: 1.3
+    - id: "1875580"
+      key: SkippinStone
+      name: Skippin' Stone
+      description: Kill an enemy across 8 tiles of water using the Hollower's Rocks.
+      date: "2026-12-03T18:59:15-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875580/226232e6ec1843a48dba0498ffe72b0d34f40313.jpg
+      provider: steam
+      platform: PC
+      rarity: 3.6
+    - id: "1875580"
+      key: BusterBat
+      name: Buster Bounce
+      description: Defeat 3 enemies in a row with only double bank shots using the Battery Buster.
+      date: "2026-12-03T19:02:19-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1875580/e3fb978031689cf5b84ac06f039fc65524836d16.jpg
+      provider: steam
+      platform: PC
+      rarity: 1.2

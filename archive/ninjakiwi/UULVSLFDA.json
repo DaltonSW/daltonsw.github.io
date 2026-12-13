@@ -2,24 +2,25 @@
  "provider": "ninjakiwi",
  "title": "Bloons TD 6",
  "id": "UULVSLFDA",
- "updated": "2026-11-28",
- "fetched": "2026-11-28",
- "last_attempt": "2026-11-28",
- "monkey_money": 3442,
+ "updated": "2026-12-09",
+ "fetched": "2026-12-09",
+ "last_attempt": "2026-12-09",
+ "monkey_money": 4257,
  "trophies": 150,
- "xp": 114609087,
+ "xp": 114656167,
  "rank": 149,
  "lifetime_trophies": 1535,
+ "knowledge_points": 1,
  "highest_seen_round": 163,
- "games_played": 2326,
- "daily_reward_count": 361,
- "total_daily_challenges_completed": 181,
+ "games_played": 2328,
+ "daily_reward_count": 367,
+ "total_daily_challenges_completed": 186,
  "total_races_entered": 4,
- "challenges_played": 216,
+ "challenges_played": 221,
  "total_completed_odysseys": 30,
- "continues_used": 473,
+ "continues_used": 475,
  "collection_event_crates_opened": 131,
- "primary_hero": "Psi",
+ "primary_hero": "ObynGreenfoot",
  "unlocked_heroes": {
   "AdmiralBrickell": true,
   "Adora": true,
@@ -47,12 +48,12 @@
   "BeastHandler": 1101308,
   "BombShooter": 2052785,
   "BoomerangMonkey": 1077941,
-  "DartMonkey": 4289553,
-  "DartlingGunner": 774595,
+  "DartMonkey": 4306107,
+  "DartlingGunner": 798220,
   "Desperado": 1025460,
   "Druid": 7069235,
   "EngineerMonkey": 2313569,
-  "GlueGunner": 4336835,
+  "GlueGunner": 4348628,
   "HeliPilot": 2112611,
   "IceMonkey": 774066,
   "Mermonkey": 3440552,
@@ -1166,6 +1167,7 @@
    "003": 1,
    "010": 1,
    "011": 2,
+   "031": 1,
    "100": 1,
    "101": 4,
    "104": 1,
@@ -1210,7 +1212,7 @@
    "000": 1,
    "003": 3,
    "004": 1,
-   "010": 1,
+   "010": 2,
    "011": 3,
    "021": 1,
    "023": 1,
@@ -1360,6 +1362,7 @@
    "030": 2,
    "100": 3,
    "101": 1,
+   "120": 1,
    "200": 1,
    "202": 1,
    "210": 3,
@@ -1390,7 +1393,7 @@
   },
   "MonkeyBuccaneer": {
    "001": 1,
-   "010": 2,
+   "010": 3,
    "011": 1,
    "013": 2,
    "020": 1,
@@ -1475,7 +1478,8 @@
    "230": 1,
    "300": 2,
    "301": 2,
-   "302": 1
+   "302": 1,
+   "320": 1
   },
   "NinjaMonkey": {
    "000": 2,
@@ -1573,6 +1577,7 @@
    "022": 1,
    "030": 1,
    "040": 1,
+   "100": 1,
    "101": 3,
    "103": 2,
    "120": 2,
@@ -1653,7 +1658,7 @@
    "quantity": 21
   },
   "MoabMine": {
-   "quantity": 21
+   "quantity": 24
   },
   "MonkeyBoost": {
    "quantity": 45
@@ -1665,7 +1670,7 @@
    "quantity": 23
   },
   "PortableLake": {
-   "quantity": 26
+   "quantity": 27
   },
   "PortableLakePro": {
    "quantity": 1
@@ -1683,7 +1688,7 @@
    "quantity": 1
   },
   "SuperMonkeyStorm": {
-   "quantity": 50
+   "quantity": 51
   },
   "SwordOfPower": {
    "quantity": 5
@@ -1808,7 +1813,8 @@
   "Generous Benefactor",
   "25 to Life",
   "Mid Season",
-  "The greatest challenge"
+  "The greatest challenge",
+  "A year in the making"
  ],
  "map_progress": {
   "AdorasTemple": {
@@ -5236,6 +5242,29 @@
     }
    }
   },
+  "ScrapyardDerby": {
+   "complete": true,
+   "difficulty": {
+    "Easy": {
+     "single": {
+      "PrimaryOnly": {
+       "completed": true,
+       "completed_without_loading_save": true,
+       "best_round": 40,
+       "times_completed": 1
+      },
+      "Sandbox": {},
+      "Standard": {
+       "completed": true,
+       "completed_without_loading_save": true,
+       "best_round": 40,
+       "times_completed": 1
+      },
+      "SuperChimps": {}
+     }
+    }
+   }
+  },
   "Skates": {
    "complete": true,
    "difficulty": {
@@ -6867,9 +6896,9 @@
   }
  },
  "raw": {
-  "latestGameVersion": "57.4",
+  "latestGameVersion": "58.2",
   "towerXP": {
-   "DartMonkey": 4289553,
+   "DartMonkey": 4306107,
    "BombShooter": 2052785,
    "NinjaMonkey": 3790643,
    "SuperMonkey": 1732827,
@@ -6884,11 +6913,11 @@
    "MonkeyAce": 4146494,
    "BoomerangMonkey": 1077941,
    "SpikeFactory": 3410043,
-   "GlueGunner": 4336835,
+   "GlueGunner": 4348628,
    "TackShooter": 4278306,
    "MonkeyBuccaneer": 10477451,
    "MonkeySub": 5317718,
-   "DartlingGunner": 774595,
+   "DartlingGunner": 798220,
    "BeastHandler": 1101308,
    "IceMonkey": 774066,
    "SniperMonkey": 12963321,
@@ -7566,7 +7595,7 @@
    "Silas": true,
    "Sheriff": true
   },
-  "gamesPlayed": 2326,
+  "gamesPlayed": 2328,
   "instaTowers": {
    "DartMonkey": {
     "102": 1,
@@ -7760,7 +7789,7 @@
     "041": 1,
     "011": 3,
     "023": 1,
-    "010": 1,
+    "010": 2,
     "004": 1,
     "031": 1
    },
@@ -7829,7 +7858,7 @@
     "020": 1,
     "022": 1,
     "024": 1,
-    "010": 2,
+    "010": 3,
     "040": 1,
     "013": 2,
     "030": 1,
@@ -7849,6 +7878,7 @@
     "300": 2,
     "301": 2,
     "302": 1,
+    "320": 1,
     "010": 2,
     "021": 4,
     "011": 2,
@@ -7937,7 +7967,8 @@
     "000": 1,
     "011": 2,
     "010": 1,
-    "003": 1
+    "003": 1,
+    "031": 1
    },
    "HeliPilot": {
     "100": 3,
@@ -7977,6 +8008,7 @@
     "003": 1
    },
    "SuperMonkey": {
+    "100": 1,
     "101": 3,
     "103": 2,
     "120": 2,
@@ -8074,6 +8106,7 @@
    "Mermonkey": {
     "100": 3,
     "101": 1,
+    "120": 1,
     "200": 1,
     "202": 1,
     "210": 3,
@@ -8120,16 +8153,16 @@
     "010": 1
    }
   },
-  "monkeyMoney": 3442,
-  "xp": 114609087,
+  "monkeyMoney": 4257,
+  "xp": 114656167,
   "rank": 149,
   "veteranXp": 0,
   "veteranRank": 0,
   "trophies": 150,
   "lifetimeTrophies": 1535,
   "lifetimeTeamTrophies": 0,
-  "knowledgePoints": 0,
-  "primaryHero": "Psi",
+  "knowledgePoints": 1,
+  "primaryHero": "ObynGreenfoot",
   "achievementsClaimed": [
    "First Win",
    "Big Monkey",
@@ -8232,7 +8265,8 @@
    "Generous Benefactor",
    "25 to Life",
    "Mid Season",
-   "The greatest challenge"
+   "The greatest challenge",
+   "A year in the making"
   ],
   "powers": {
    "CashDrop": {
@@ -8260,7 +8294,7 @@
     "isNew": false
    },
    "SuperMonkeyStorm": {
-    "quantity": 50,
+    "quantity": 51,
     "isNew": false
    },
    "GlueTrap": {
@@ -8268,11 +8302,11 @@
     "isNew": false
    },
    "PortableLake": {
-    "quantity": 26,
+    "quantity": 27,
     "isNew": false
    },
    "MoabMine": {
-    "quantity": 21,
+    "quantity": 24,
     "isNew": false
    },
    "Thrive": {
@@ -8352,11 +8386,11 @@
    }
   },
   "highestSeenRound": 163,
-  "dailyRewardCount": 361,
-  "totalDailyChallengesCompleted": 181,
+  "dailyRewardCount": 367,
+  "totalDailyChallengesCompleted": 186,
   "consecutiveDailyChallengesCompleted": 0,
   "totalRacesEntered": 4,
-  "challengesPlayed": 216,
+  "challengesPlayed": 221,
   "challengesShared": 0,
   "totalCompletedOdysseys": 30,
   "unlockedBigBloons": true,
@@ -8410,7 +8444,7 @@
    "Skywarden": "Skywarden"
   },
   "collectionEventCratesOpened": 131,
-  "continuesUsed": 473,
+  "continuesUsed": 475,
   "trophyStoreItems": {
    "HeroesQuincyCyberQuincyPlacementFireworks": false,
    "HeroesAdoraPlacementSunbeam": false,
@@ -15730,6 +15764,40 @@
       "coop": {}
      }
     }
+   },
+   "ScrapyardDerby": {
+    "complete": true,
+    "difficulty": {
+     "Easy": {
+      "single": {
+       "Standard": {
+        "completed": true,
+        "completedWithoutLoadingSave": true,
+        "bestRound": 40,
+        "timesCompleted": 1
+       },
+       "Sandbox": {
+        "completed": false,
+        "completedWithoutLoadingSave": false,
+        "bestRound": 0,
+        "timesCompleted": 0
+       },
+       "PrimaryOnly": {
+        "completed": true,
+        "completedWithoutLoadingSave": true,
+        "bestRound": 40,
+        "timesCompleted": 1
+       },
+       "SuperChimps": {
+        "completed": false,
+        "completedWithoutLoadingSave": false,
+        "bestRound": 0,
+        "timesCompleted": 0
+       }
+      },
+      "coop": {}
+     }
+    }
    }
   },
   "rogueLegends": {
@@ -16323,6 +16391,12 @@
    },
    {
     "id": "MasteryModeQuest",
+    "complete": false,
+    "parts": 1,
+    "partsComplete": 0
+   },
+   {
+    "id": "BloonscrapperQuest",
     "complete": false,
     "parts": 1,
     "partsComplete": 0

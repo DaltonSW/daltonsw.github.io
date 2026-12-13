@@ -1,15 +1,15 @@
 user_id: UULVSLFDA
-fetched: "2026-11-28"
-xp: 114609087
+fetched: "2026-12-09"
+xp: 114656167
 rank: 149
 trophies: 150
 lifetime_trophies: 1535
-knowledge_points: 0
+knowledge_points: 1
 highest_seen_round: 163
-games_played: 2326
+games_played: 2328
 total_odysseys: 30
-achievements_count: 102
-primary_hero: Psi
+achievements_count: 103
+primary_hero: ObynGreenfoot
 towers:
     - name: Alchemist
       xp: 7935681
@@ -27,10 +27,10 @@ towers:
       xp: 1077941
       unlocked: true
     - name: DartMonkey
-      xp: 4289553
+      xp: 4306107
       unlocked: true
     - name: DartlingGunner
-      xp: 774595
+      xp: 798220
       unlocked: true
     - name: Desperado
       xp: 1025460
@@ -42,7 +42,7 @@ towers:
       xp: 2313569
       unlocked: true
     - name: GlueGunner
-      xp: 4336835
+      xp: 4348628
       unlocked: true
     - name: HeliPilot
       xp: 2112611
@@ -112,11 +112,11 @@ heroes:
       unlocked: true
     - name: ObynGreenfoot
       unlocked: true
+      primary: true
     - name: PatFusty
       unlocked: true
     - name: Psi
       unlocked: true
-      primary: true
     - name: Quincy
       unlocked: true
     - name: Rosalia
@@ -3416,6 +3416,27 @@ maps:
         - difficulty: Medium
           mode: SuperChimps
           completed: false
+    - name: ScrapyardDerby
+      complete: true
+      modes:
+        - difficulty: Easy
+          mode: PrimaryOnly
+          completed: true
+          completed_without_loading_save: true
+          best_round: 40
+          times_completed: 1
+        - difficulty: Easy
+          mode: Sandbox
+          completed: false
+        - difficulty: Easy
+          mode: Standard
+          completed: true
+          completed_without_loading_save: true
+          best_round: 40
+          times_completed: 1
+        - difficulty: Easy
+          mode: SuperChimps
+          completed: false
     - name: Skates
       complete: true
       modes:
@@ -5153,7 +5174,7 @@ insta_monkeys:
         - tier: "302"
           quantity: 2
     - tower: BoomerangMonkey
-      total: 24
+      total: 25
       tiers:
         - tier: "000"
           quantity: 1
@@ -5165,6 +5186,8 @@ insta_monkeys:
           quantity: 1
         - tier: "011"
           quantity: 2
+        - tier: "031"
+          quantity: 1
         - tier: "100"
           quantity: 1
         - tier: "101"
@@ -5241,7 +5264,7 @@ insta_monkeys:
         - tier: "402"
           quantity: 1
     - tower: DartlingGunner
-      total: 33
+      total: 34
       tiers:
         - tier: "000"
           quantity: 1
@@ -5250,7 +5273,7 @@ insta_monkeys:
         - tier: "004"
           quantity: 1
         - tier: "010"
-          quantity: 1
+          quantity: 2
         - tier: "011"
           quantity: 3
         - tier: "021"
@@ -5520,7 +5543,7 @@ insta_monkeys:
         - tier: "400"
           quantity: 1
     - tower: Mermonkey
-      total: 26
+      total: 27
       tiers:
         - tier: "002"
           quantity: 1
@@ -5541,6 +5564,8 @@ insta_monkeys:
         - tier: "100"
           quantity: 3
         - tier: "101"
+          quantity: 1
+        - tier: "120"
           quantity: 1
         - tier: "200"
           quantity: 1
@@ -5596,12 +5621,12 @@ insta_monkeys:
         - tier: "310"
           quantity: 1
     - tower: MonkeyBuccaneer
-      total: 26
+      total: 27
       tiers:
         - tier: "001"
           quantity: 1
         - tier: "010"
-          quantity: 2
+          quantity: 3
         - tier: "011"
           quantity: 1
         - tier: "013"
@@ -5727,7 +5752,7 @@ insta_monkeys:
         - tier: "420"
           quantity: 1
     - tower: MortarMonkey
-      total: 31
+      total: 32
       tiers:
         - tier: "001"
           quantity: 1
@@ -5766,6 +5791,8 @@ insta_monkeys:
         - tier: "301"
           quantity: 2
         - tier: "302"
+          quantity: 1
+        - tier: "320"
           quantity: 1
     - tower: NinjaMonkey
       total: 26
@@ -5938,7 +5965,7 @@ insta_monkeys:
         - tier: "410"
           quantity: 2
     - tower: SuperMonkey
-      total: 24
+      total: 25
       tiers:
         - tier: "011"
           quantity: 1
@@ -5953,6 +5980,8 @@ insta_monkeys:
         - tier: "030"
           quantity: 1
         - tier: "040"
+          quantity: 1
+        - tier: "100"
           quantity: 1
         - tier: "101"
           quantity: 3
@@ -6062,4 +6091,4 @@ insta_monkeys:
           quantity: 2
         - tier: "402"
           quantity: 1
-insta_monkeys_total: 709
+insta_monkeys_total: 715
