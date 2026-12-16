@@ -789,13 +789,26 @@ achievements[]            key, name, description, unlocked, date, points, hardco
 raw                       the provider's verbatim response
 ```
 
-**Steam hidden achievements.** The Web API returns hidden achievements with a blank description.
-On fetch, `steam.LoadLocalSchema` fills those blanks (English name and description only) from the
-Steam client's own cache, `appcache/stats/UserGameStatsSchema_<appid>.bin` — binary VDF, found at
-`~/.local/share/Steam/` or `~/.steam/steam/`, or wherever `STEAM_STATS_DIR` points. It only exists
-for games the client has fetched a schema for; when it's missing or unreadable the record is just
-what the API returned, and descriptions already archived are kept by the merge. API text is never
-overwritten, and it needs no extra request, so a refresh-all sweep backfills existing games.
+**Steam hidden achievements.** `GetPlayerAchievements` and `GetSchemaForGame` both return hidden
+achievements with a blank description, even ones the player has unlocked. Each fetch therefore
+also calls `IPlayerService/GetGameAchievements/v1?appid=…&language=english`, the endpoint the
+Steam store itself uses. It needs no key, isn't documented by Valve, and returns `localized_desc`
+for hidden achievements whether locked or unlocked. Checked live on 2026-12-16: it filled all
+1,128 hidden descriptions then blank in the archive (89 games), and matched every description
+previously taken from the Steam client's local cache. Only blanks are filled (and a name that fell
+back to the API key); API text is never overwritten. A failed call is best-effort, like the
+schema: the record keeps the API's values, and descriptions already archived are kept by the
+merge. Refresh-all's unchanged-game skip doesn't apply to a record with a blank hidden
+description fetched before this call existed, so the next run backfills it.
+
+A Steam record's `raw` holds both verbatim bodies, `{"player_achievements": …,
+"game_achievements": …}` (`steam.RecordRaw`). `game_achievements` also carries fields not modelled
+yet: `archived`, `groupid` with a `groups` list naming each group's `dlcappid`, `progress_type`
+and min/max progress, and `player_percent_unlocked`. Archived and grouped achievements are a
+recent Steam addition. Nothing here reads them yet, so "Mastery milestones" below still treats
+Steam as having only an `all` scope. `raw` is only written when both calls succeeded, so a failed one never
+replaces a complete pair. Records fetched earlier hold the older shape, `GetPlayerAchievements`'
+body alone, until their next refresh.
 
 **Steam per-game stats.** Steam games can define stats beside (or instead of) achievements: Don't
 Starve's `furlongs_travelled`, Stardew's `crops`, Team Fortress 2's 247 per-class counters. Each
@@ -1322,6 +1335,8 @@ produced wrong or missing output before it was found by running against live dat
   the body matters more than the status.
 - Steam's API only accepts a 17-digit SteamID64; a vanity name must go through
   `ISteamUser/ResolveVanityURL` first.
+- Steam's documented achievement endpoints blank hidden achievements' descriptions; only the
+  undocumented `IPlayerService/GetGameAchievements` has them. See "Steam hidden achievements".
 - Exophase 403s Go's default User-Agent (Cloudflare), omits `canonical_id` from its JSON API,
   and only exposes per-service player ids on the account page. See "Ubisoft, via Exophase". Its
   games list needs `?environment=` for Google Play, and the HTML payload holding `canonical_id`

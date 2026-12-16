@@ -25,6 +25,7 @@ var (
 	SchemaForGameURL      = "https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/"
 	GlobalPercentagesURL  = "https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v0002/"
 	UserStatsURL          = "https://api.steampowered.com/ISteamUserStats/GetUserStatsForGame/v0002/"
+	GameAchievementsURL   = "https://api.steampowered.com/IPlayerService/GetGameAchievements/v1/"
 )
 
 // SteamClient talks to the Steam Web API.
@@ -327,6 +328,65 @@ func (c *SteamClient) GetGameSchema(ctx context.Context, appID string) (SteamSch
 		Achievements: parsed.Game.AvailableGameStats.Achievements,
 		Stats:        parsed.Game.AvailableGameStats.Stats,
 	}, nil
+}
+
+// SteamGameAchievement is one definition from GetGameAchievements, the same for every player.
+type SteamGameAchievement struct {
+	APIName     string `json:"internal_name"`
+	Name        string `json:"localized_name"`
+	Description string `json:"localized_desc"`
+	Hidden      bool   `json:"hidden"`
+}
+
+type steamGameAchievementsResponse struct {
+	Response struct {
+		Achievements []SteamGameAchievement `json:"achievements"`
+	} `json:"response"`
+}
+
+// GetGameAchievements fetches a game's definitions from the endpoint the Steam store uses; unlike the
+// two above it includes hidden achievements' descriptions. No key needed; an unknown app has no list.
+func (c *SteamClient) GetGameAchievements(ctx context.Context, appID string) ([]SteamGameAchievement, json.RawMessage, error) {
+	q := url.Values{}
+	q.Set("appid", appID)
+	q.Set("language", "english")
+
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, GameAchievementsURL+"?"+q.Encode(), nil)
+	if err != nil {
+		return nil, nil, err
+	}
+	resp, err := c.httpClient().Do(req)
+	if err != nil {
+		return nil, nil, fmt.Errorf("steam: game achievements request for appid %s: %w", appID, err)
+	}
+	defer resp.Body.Close()
+
+	body, err := io.ReadAll(resp.Body)
+	if err != nil {
+		return nil, nil, fmt.Errorf("steam: reading game achievements for appid %s: %w", appID, err)
+	}
+	if resp.StatusCode != http.StatusOK {
+		return nil, nil, fmt.Errorf("steam: game achievements for appid %s: unexpected status %s", appID, resp.Status)
+	}
+	var parsed steamGameAchievementsResponse
+	if err := json.Unmarshal(body, &parsed); err != nil {
+		return nil, nil, fmt.Errorf("steam: decoding game achievements for appid %s: %w", appID, err)
+	}
+	return parsed.Response.Achievements, json.RawMessage(body), nil
+}
+
+// RecordRaw is a Steam record's Raw: both verbatim responses, keyed by endpoint.
+type RecordRaw struct {
+	PlayerAchievements json.RawMessage `json:"player_achievements"`
+	GameAchievements   json.RawMessage `json:"game_achievements,omitempty"`
+}
+
+func (r RecordRaw) marshal() json.RawMessage {
+	b, err := json.Marshal(r)
+	if err != nil {
+		return nil
+	}
+	return b
 }
 
 // SteamUserStat is one reading from GetUserStatsForGame.
@@ -658,13 +718,13 @@ func FetchRecord(ctx context.Context, client *SteamClient, appID string, owned *
 		rec.LastError = err.Error()
 		return rec, nil
 	}
-	rec.Raw = res.Raw
 	// "No stats" means the app has no achievements to fetch — an answer, not a
 	// failure, so it's dated like any successful fetch (steamUnchanged needs
 	// that to skip it). The empty achievement list still keeps a merge from
 	// touching anything already archived.
 	if !res.Success && res.Error == noStatsError {
 		rec.Fetched = today()
+		rec.Raw = RecordRaw{PlayerAchievements: res.Raw}.marshal()
 		return rec, nil
 	}
 	if !res.Success {
@@ -714,23 +774,26 @@ func FetchRecord(ctx context.Context, client *SteamClient, appID string, owned *
 		}
 	}
 
-	// The API withholds hidden achievements' text; the Steam client's local
-	// cache has it. Only blanks are filled, and a missing cache changes nothing.
-	var local map[string]LocalAchievement
-	for i := range rec.Achievements {
-		a := &rec.Achievements[i]
-		if !a.Hidden || a.Description != "" {
-			continue
+	// GetPlayerAchievements blanks hidden achievements' text; GetGameAchievements has it. Only blanks are filled.
+	// Raw is only set when both responses are in hand, so a failed call leaves the archived pair as it was.
+	defs, defsRaw, defsErr := client.GetGameAchievements(ctx, appID)
+	if defsErr == nil {
+		rec.Raw = RecordRaw{PlayerAchievements: res.Raw, GameAchievements: defsRaw}.marshal()
+		byName := make(map[string]SteamGameAchievement, len(defs))
+		for _, d := range defs {
+			byName[d.APIName] = d
 		}
-		if local == nil {
-			if local = LoadLocalSchema(appID); local == nil {
-				break
+		for i := range rec.Achievements {
+			a := &rec.Achievements[i]
+			d, ok := byName[a.Key]
+			if !ok {
+				continue
 			}
-		}
-		if l, ok := local[a.Key]; ok {
-			a.Description = l.Description
-			if a.Name == a.Key && l.Name != "" {
-				a.Name = l.Name // DisplayName fell back to the API key
+			if a.Description == "" {
+				a.Description = d.Description
+			}
+			if a.Name == a.Key && d.Name != "" {
+				a.Name = d.Name // DisplayName fell back to the API key
 			}
 		}
 	}

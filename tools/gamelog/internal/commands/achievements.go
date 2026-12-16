@@ -2,6 +2,7 @@ package commands
 
 import (
 	"context"
+	"encoding/json"
 	"fmt"
 	"os"
 	"slices"
@@ -303,26 +304,21 @@ func steamUnchanged(prev *model.ArchiveRecord, owned *steam.SteamOwnedGame) bool
 	return prev.LastPlayed == lastPlayed
 }
 
-// hiddenGapsFillable reports whether the record has a hidden achievement with
-// no description that the Steam client's local cache can now supply — e.g. the
-// game was launched, so Steam fetched its schema, after the last fetch. Without
-// this a bulk refresh would skip the game forever, as playtime hasn't moved.
+// hiddenGapsFillable reports a hidden achievement still missing its description on a record fetched before
+// GetGameAchievements was. Without it a bulk refresh would skip the game for as long as playtime doesn't move.
 func hiddenGapsFillable(prev *model.ArchiveRecord) bool {
-	var local map[string]steam.LocalAchievement
+	blank := false
 	for _, a := range prev.Achievements {
-		if !a.Hidden || a.Description != "" {
-			continue
-		}
-		if local == nil {
-			if local = steam.LoadLocalSchema(prev.ID); local == nil {
-				return false
-			}
-		}
-		if local[a.Key].Description != "" {
-			return true
+		if a.Hidden && a.Description == "" {
+			blank = true
+			break
 		}
 	}
-	return false
+	if !blank {
+		return false
+	}
+	var raw steam.RecordRaw
+	return json.Unmarshal(prev.Raw, &raw) != nil || len(raw.GameAchievements) == 0
 }
 
 // DescribeUnlocks is a record's unlock count for a refresh report. A record

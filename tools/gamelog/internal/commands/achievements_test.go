@@ -30,7 +30,7 @@ func resetProviderCaches(t *testing.T) {
 
 // steamStub points the per-game achievements endpoint at handler, the library
 // listing at an empty library (ownedStub replaces that with a game), and the
-// schema and global-percentage endpoints at empty answers.
+// schema, global-percentage and game-achievements endpoints at empty answers.
 func steamStub(t *testing.T, handler http.HandlerFunc) {
 	t.Helper()
 	resetProviderCaches(t)
@@ -52,7 +52,7 @@ func steamStub(t *testing.T, handler http.HandlerFunc) {
 	}))
 	t.Cleanup(noUserStats.Close)
 
-	urls := []*string{&steam.PlayerAchievementsURL, &steam.OwnedGamesURL, &steam.SchemaForGameURL, &steam.GlobalPercentagesURL, &steam.UserStatsURL}
+	urls := []*string{&steam.PlayerAchievementsURL, &steam.OwnedGamesURL, &steam.SchemaForGameURL, &steam.GlobalPercentagesURL, &steam.UserStatsURL, &steam.GameAchievementsURL}
 	saved := make([]string, len(urls))
 	for i, u := range urls {
 		saved[i] = *u
@@ -63,7 +63,7 @@ func steamStub(t *testing.T, handler http.HandlerFunc) {
 		}
 	})
 	steam.PlayerAchievementsURL, steam.OwnedGamesURL = srv.URL, owned.URL
-	steam.SchemaForGameURL, steam.GlobalPercentagesURL = empty.URL, empty.URL
+	steam.SchemaForGameURL, steam.GlobalPercentagesURL, steam.GameAchievementsURL = empty.URL, empty.URL, empty.URL
 	steam.UserStatsURL = noUserStats.URL
 }
 

@@ -19,15 +19,16 @@ func steamStub(t *testing.T, handler http.HandlerFunc) {
 	srv := httptest.NewServer(handler)
 	t.Cleanup(srv.Close)
 
-	oldAch, oldOwned, oldVanity, oldSchema, oldGlobal, oldStats := PlayerAchievementsURL, OwnedGamesURL, ResolveVanityURL, SchemaForGameURL, GlobalPercentagesURL, UserStatsURL
+	oldAch, oldOwned, oldVanity, oldSchema, oldGlobal, oldStats, oldGame := PlayerAchievementsURL, OwnedGamesURL, ResolveVanityURL, SchemaForGameURL, GlobalPercentagesURL, UserStatsURL, GameAchievementsURL
 	PlayerAchievementsURL = srv.URL + "/achievements"
 	OwnedGamesURL = srv.URL + "/owned"
 	ResolveVanityURL = srv.URL + "/vanity"
 	SchemaForGameURL = srv.URL + "/schema"
 	GlobalPercentagesURL = srv.URL + "/global"
 	UserStatsURL = srv.URL + "/userstats"
+	GameAchievementsURL = srv.URL + "/gameachievements"
 	t.Cleanup(func() {
-		PlayerAchievementsURL, OwnedGamesURL, ResolveVanityURL, SchemaForGameURL, GlobalPercentagesURL, UserStatsURL = oldAch, oldOwned, oldVanity, oldSchema, oldGlobal, oldStats
+		PlayerAchievementsURL, OwnedGamesURL, ResolveVanityURL, SchemaForGameURL, GlobalPercentagesURL, UserStatsURL, GameAchievementsURL = oldAch, oldOwned, oldVanity, oldSchema, oldGlobal, oldStats, oldGame
 	})
 }
 
@@ -299,6 +300,8 @@ func TestFetchSteamRecord_AttachesIconsFromSchema(t *testing.T) {
 			w.Write([]byte(`{"game":{"availableGameStats":{"achievements":[
 			  {"name":"A","displayName":"Escaped","icon":"https://cdn.example/a.jpg","icongray":"https://cdn.example/a-gray.jpg"}
 			]}}}`))
+		case "/gameachievements":
+			w.Write([]byte(`{"response":{}}`))
 		default:
 			t.Errorf("unexpected path %s", r.URL.Path)
 		}
@@ -328,7 +331,7 @@ func TestFetchSteamRecord_SchemaFailureIsNotFatal(t *testing.T) {
 			]}}`))
 		case "/userstats":
 			w.Write([]byte(`{"playerstats":{"achievements":[{"name":"A","achieved":1}]}}`))
-		case "/schema", "/global":
+		case "/schema", "/global", "/gameachievements":
 			w.WriteHeader(http.StatusInternalServerError)
 		default:
 			t.Errorf("unexpected path %s", r.URL.Path)
