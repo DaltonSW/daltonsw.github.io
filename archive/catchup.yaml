@@ -1,9 +1,14 @@
 # gamelog Catch up state: when "Load what's new" last ran, and provider
 # activity reviewed and deliberately left unlogged (through the given day).
 # Remove a reviewed entry and that activity is offered again.
-last_run: "2026-12-09T19:25:25-06:00"
-previous_run: "2026-11-28T17:56:00-06:00"
+last_run: "2026-12-13T11:50:46-06:00"
+previous_run: "2026-12-09T19:25:25-06:00"
 reviewed:
+    - provider: retroachievements
+      id: "9564"
+      title: Professor Layton and the Diabolical Box
+      through: "2026-12-06"
+      reviewed_on: "2026-12-13"
     - provider: steam
       id: "105600"
       title: Terraria
@@ -42,8 +47,8 @@ reviewed:
     - provider: steam
       id: "367520"
       title: Hollow Knight
-      through: "2026-05-02"
-      reviewed_on: "2026-11-28"
+      through: "2026-12-05"
+      reviewed_on: "2026-12-13"
     - provider: steam
       id: "40800"
       title: Super Meat Boy

@@ -1,19 +1,23 @@
-unlocked: 52
-total: 52
-playtime_mins: 6178
-last_played: "2025-10-03"
+unlocked: 56
+total: 56
+playtime_mins: 6778
+last_played: "2026-12-13"
 mastered: "2025-10-03"
 providers:
     - provider: steam
       platform: PC
-      unlocked: 52
-      total: 52
-      playtime_mins: 6178
-      last_played: "2025-10-03"
+      unlocked: 56
+      total: 56
+      playtime_mins: 6778
+      last_played: "2026-12-13"
       mastery:
         - scope: all
           date: "2025-10-03"
           unlocked: 52
+          basis: 100%
+        - scope: all
+          date: "2026-12-13"
+          unlocked: 56
           basis: 100%
 earned:
     - id: "1030300"
@@ -24,7 +28,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/42d64a86bb4d50c2574612892ccdde465a020a54.jpg
       provider: steam
       platform: PC
-      rarity: 89.6
+      rarity: 89.5
     - id: "1030300"
       key: FIRST_SILK_SKILL
       name: Bound
@@ -33,7 +37,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/a34b4da6c1652ec31603b82de0e983173917b2ad.jpg
       provider: steam
       platform: PC
-      rarity: 87.2
+      rarity: 87
     - id: "1030300"
       key: DEFEATED_BELLBEAST
       name: Liberated
@@ -42,7 +46,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/a3806725642c2918243b8db87d3e99a49e1f16e4.jpg
       provider: steam
       platform: PC
-      rarity: 85.3
+      rarity: 85
     - id: "1030300"
       key: FIRST_WISH
       name: Granted
@@ -51,7 +55,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/4cae086731038d810d9df5af8977a24b4dc87a44.jpg
       provider: steam
       platform: PC
-      rarity: 81.6
+      rarity: 81.4
     - id: "1030300"
       key: DEFEATED_LACE_1
       name: Pharloom's Welcome
@@ -60,7 +64,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/3851723da35a65dae364366513aaa32297ccb537.jpg
       provider: steam
       platform: PC
-      rarity: 76.9
+      rarity: 76.6
     - id: "1030300"
       key: DEFEATED_SONG_GOLEM
       name: Servant
@@ -69,7 +73,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/62d9be89e0362b89d4e63632cb00c4584970c098.jpg
       provider: steam
       platform: PC
-      rarity: 74.8
+      rarity: 74.4
     - id: "1030300"
       key: FIRST_SILK_SPOOL
       name: Restored
@@ -78,7 +82,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/5c23c27ee2ca186fa35ac7e74fd027dd3507f834.jpg
       provider: steam
       platform: PC
-      rarity: 66.3
+      rarity: 65.9
     - id: "1030300"
       key: FIRST_CREST
       name: Claimed
@@ -87,7 +91,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/78a69856138d377fe00fd3c988960f795391fb5c.jpg
       provider: steam
       platform: PC
-      rarity: 70.8
+      rarity: 70.4
     - id: "1030300"
       key: FIRST_MASK
       name: Protected
@@ -96,7 +100,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/25e4cf2ca80fc6fab8695433378aada8f4efbe03.jpg
       provider: steam
       platform: PC
-      rarity: 62.6
+      rarity: 62.1
     - id: "1030300"
       key: DEFEATED_WIDOW
       name: Fanatic
@@ -105,7 +109,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/27d60711d57bc5e263ba787f731be7fc5d8b17c7.jpg
       provider: steam
       platform: PC
-      rarity: 65.1
+      rarity: 64.6
     - id: "1030300"
       key: DEFEATED_PHANTOM_1
       name: Grey Ghost
@@ -115,7 +119,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 47.7
+      rarity: 47.3
     - id: "1030300"
       key: DEFEATED_COGWORK_DANCERS
       name: Last Dance
@@ -124,7 +128,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/7f8569d8a92aa94317ca9500d3ce0956d1ab3fb5.jpg
       provider: steam
       platform: PC
-      rarity: 57.5
+      rarity: 57
     - id: "1030300"
       key: DEFEATED_LAST_JUDGE_1
       name: Judge
@@ -133,7 +137,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/c9adb431ea87c9912d58166bde7acbf9c52c8659.jpg
       provider: steam
       platform: PC
-      rarity: 59.6
+      rarity: 59.1
     - id: "1030300"
       key: JOURNAL_HALF
       name: Keen Hunter
@@ -142,7 +146,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/43386e420aedc8ed92ef286c4b7ccabc91b6a9f4.jpg
       provider: steam
       platform: PC
-      rarity: 54.2
+      rarity: 53.8
     - id: "1030300"
       key: DEFEATED_TROBBIO
       name: Tragedian
@@ -151,7 +155,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/1b40a2e64093d4fa38218d61e0980970ac143b80.jpg
       provider: steam
       platform: PC
-      rarity: 52.2
+      rarity: 51.7
     - id: "1030300"
       key: FLEAS_HALF
       name: Flea Finder
@@ -160,7 +164,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/981a17e1f83061b2dd64724b1b9bb6a3bb8de471.jpg
       provider: steam
       platform: PC
-      rarity: 50.7
+      rarity: 50.3
     - id: "1030300"
       key: CITADEL_SONG
       name: Harmonious
@@ -169,7 +173,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/ecd88a236d01de183278805373acfc4e65c3784e.jpg
       provider: steam
       platform: PC
-      rarity: 48.4
+      rarity: 48
     - id: "1030300"
       key: DEFEATED_LACE_2
       name: White Knight
@@ -178,7 +182,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/150935e5e3a5b1000e83032829a693f871326e34.jpg
       provider: steam
       platform: PC
-      rarity: 46.8
+      rarity: 46.4
     - id: "1030300"
       key: ALL_SILK_HEARTS
       name: Regenerated
@@ -187,7 +191,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/1148e53d5794f5e5666c5bc2e0a8f82e2be93e2e.jpg
       provider: steam
       platform: PC
-      rarity: 34.1
+      rarity: 33.9
     - id: "1030300"
       key: ENDING_A
       name: Weaver Queen
@@ -197,7 +201,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 41.1
+      rarity: 40.8
     - id: "1030300"
       key: BELLHOME
       name: Resident
@@ -206,7 +210,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/7e34a5cdb17062b939748eb15066a44d5b0114f0.jpg
       provider: steam
       platform: PC
-      rarity: 46.8
+      rarity: 46.5
     - id: "1030300"
       key: TUBES_FULL
       name: Transported
@@ -215,7 +219,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/797f04d75564c683ed7fa51ac6b66e922a2ad84f.jpg
       provider: steam
       platform: PC
-      rarity: 46
+      rarity: 45.7
     - id: "1030300"
       key: SHAKRA_FINAL_QUEST
       name: Trail's End
@@ -224,7 +228,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/63c76c65e6e05301678fc1a3c528045a8cc54575.jpg
       provider: steam
       platform: PC
-      rarity: 42.8
+      rarity: 42.4
     - id: "1030300"
       key: DEFEATED_FIRST_SINNER
       name: Heretic
@@ -234,7 +238,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 40.9
+      rarity: 40.6
     - id: "1030300"
       key: BELLWAYS_FULL
       name: Connected
@@ -243,7 +247,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/22af3edce928bb5e213d5db3ef03e5a7bf6be9d5.jpg
       provider: steam
       platform: PC
-      rarity: 44.3
+      rarity: 44
     - id: "1030300"
       key: GOURMAND_WISH
       name: Glutton
@@ -252,7 +256,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/550244d631259d001fbc57aa772628691d4894ae.jpg
       provider: steam
       platform: PC
-      rarity: 42.8
+      rarity: 42.5
     - id: "1030300"
       key: ENDING_D
       name: Twisted Child
@@ -272,7 +276,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 39.7
+      rarity: 39.4
     - id: "1030300"
       key: BELLWAY_MELODY
       name: Bonded
@@ -282,7 +286,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 39.3
+      rarity: 39
     - id: "1030300"
       key: FLEAS_ALL
       name: Fleafriend
@@ -291,7 +295,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/85d79e525987607b323cb7ba2f1177c70d921d84.jpg
       provider: steam
       platform: PC
-      rarity: 35.5
+      rarity: 35.3
     - id: "1030300"
       key: ALL_CRESTS
       name: Consumed
@@ -300,7 +304,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/8868a841d9f6cda1174a3e0c9337920cd6b6996b.jpg
       provider: steam
       platform: PC
-      rarity: 31.6
+      rarity: 31.4
     - id: "1030300"
       key: DEFEATED_HUNTER_QUEEN
       name: Diva
@@ -310,7 +314,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 32.9
+      rarity: 32.7
     - id: "1030300"
       key: DEFEATED_CORAL_KING
       name: Tyrant
@@ -320,7 +324,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 34
+      rarity: 33.8
     - id: "1030300"
       key: DEFEATED_FLOWER_QUEEN
       name: Seed
@@ -330,7 +334,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 33.8
+      rarity: 33.6
     - id: "1030300"
       key: PINSTRESS_WISH
       name: Fatal Resolve
@@ -340,7 +344,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 32.5
+      rarity: 32.4
     - id: "1030300"
       key: WHITE_FLOWER_GAINED
       name: Remembrance
@@ -350,7 +354,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 32.7
+      rarity: 32.6
     - id: "1030300"
       key: ALL_MAPS
       name: Cartographer
@@ -359,7 +363,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/5274283d871a3a1726a2db9710eb4093631de268.jpg
       provider: steam
       platform: PC
-      rarity: 29.7
+      rarity: 29.6
     - id: "1030300"
       key: DEFEATED_GREEN_PRINCE
       name: Lamenter
@@ -369,7 +373,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 29.4
+      rarity: 29.2
     - id: "1030300"
       key: GARMOND_FINAL_QUEST
       name: Hero's Call
@@ -379,7 +383,7 @@ earned:
       provider: steam
       platform: PC
       hidden: true
-      rarity: 30.9
+      rarity: 30.8
     - id: "1030300"
       key: ALL_TOOLS
       name: Arsenal
@@ -397,7 +401,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/711c759ff9066ed10c39f3075d169f6970fe670f.jpg
       provider: steam
       platform: PC
-      rarity: 30.6
+      rarity: 30.5
     - id: "1030300"
       key: ALL_MASKS
       name: Masked
@@ -453,7 +457,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/fcd08c0f5be4e5bc6480af70dbee8e33400c718d.jpg
       provider: steam
       platform: PC
-      rarity: 5
+      rarity: 5.1
     - id: "1030300"
       key: JOURNAL_FULL
       name: True Hunter
@@ -462,7 +466,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/4f3ae319b2de8f5fa45ac62e4f7e5c3d635df74c.jpg
       provider: steam
       platform: PC
-      rarity: 9.5
+      rarity: 9.6
     - id: "1030300"
       key: HERALD_WISH
       name: Passing of the Age
@@ -481,7 +485,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/6bc8705906994bba2b2e6503e9dcd2ebb387ffc2.jpg
       provider: steam
       platform: PC
-      rarity: 3.9
+      rarity: 4
     - id: "1030300"
       key: SPEED_COMPLETION
       name: Speed Completion
@@ -490,7 +494,7 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/6fd567069975279fb7a406804bbae1b14cd96fc5.jpg
       provider: steam
       platform: PC
-      rarity: 4.1
+      rarity: 4.2
     - id: "1030300"
       key: STEEL_SOUL_FULL
       name: Steel Heart
@@ -499,4 +503,41 @@ earned:
       icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/1587857823d216422f7566872eb963484758fb10.jpg
       provider: steam
       platform: PC
-      rarity: 3.1
+      rarity: 3.2
+    - id: "1030300"
+      key: BAY_GET_SUB
+      name: Voyager
+      description: Acquire the Seaswimmer
+      date: "2026-12-12T10:18:02-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/ccc3290b1936bbe76c565eafdf92f3b1cf1b2ec8.jpg
+      provider: steam
+      platform: PC
+      rarity: 7.4
+    - id: "1030300"
+      key: BAY_DEFEAT_BLUEBLOOD
+      name: Marauder
+      description: Defeat Captain Blueblood
+      date: "2026-12-12T12:57:40-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/19fede5ccb968097ddcf8ed8956cb18b740ff7f8.jpg
+      provider: steam
+      platform: PC
+      rarity: 3.4
+    - id: "1030300"
+      key: BAY_GET_MEMENTO
+      name: Angler
+      description: Receive the Reeler's Memento
+      date: "2026-12-13T11:38:11-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/5b901b14e7e74330fd2719a7931d737b1dfa3e9b.jpg
+      provider: steam
+      platform: PC
+      rarity: 0.2
+    - id: "1030300"
+      key: BAY_DEFEAT_ANGEL
+      name: Daughter of the Depths
+      description: Defeat Plasmidia
+      date: "2026-12-13T11:46:16-06:00"
+      icon: https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1030300/eda5e24cad48e870d0b21059cd92510644d12717.jpg
+      provider: steam
+      platform: PC
+      hidden: true
+      rarity: 0.5

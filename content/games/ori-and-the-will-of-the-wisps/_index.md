@@ -3,7 +3,7 @@ title: Ori and the Will of the Wisps
 platform: PC
 retroachievements_id: null
 steam_appid: 1057090
-status: dropped
+status: playing
 rating: null
 draft: false
 cascade:

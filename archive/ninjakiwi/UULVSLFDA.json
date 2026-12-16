@@ -2,23 +2,23 @@
  "provider": "ninjakiwi",
  "title": "Bloons TD 6",
  "id": "UULVSLFDA",
- "updated": "2026-12-09",
- "fetched": "2026-12-09",
- "last_attempt": "2026-12-09",
- "monkey_money": 4257,
+ "updated": "2026-12-13",
+ "fetched": "2026-12-13",
+ "last_attempt": "2026-12-13",
+ "monkey_money": 4852,
  "trophies": 150,
- "xp": 114656167,
+ "xp": 114827877,
  "rank": 149,
  "lifetime_trophies": 1535,
  "knowledge_points": 1,
  "highest_seen_round": 163,
- "games_played": 2328,
- "daily_reward_count": 367,
- "total_daily_challenges_completed": 186,
+ "games_played": 2333,
+ "daily_reward_count": 369,
+ "total_daily_challenges_completed": 188,
  "total_races_entered": 4,
- "challenges_played": 221,
+ "challenges_played": 223,
  "total_completed_odysseys": 30,
- "continues_used": 475,
+ "continues_used": 476,
  "collection_event_crates_opened": 131,
  "primary_hero": "ObynGreenfoot",
  "unlocked_heroes": {
@@ -48,12 +48,12 @@
   "BeastHandler": 1101308,
   "BombShooter": 2052785,
   "BoomerangMonkey": 1077941,
-  "DartMonkey": 4306107,
+  "DartMonkey": 4444841,
   "DartlingGunner": 798220,
   "Desperado": 1025460,
   "Druid": 7069235,
   "EngineerMonkey": 2313569,
-  "GlueGunner": 4348628,
+  "GlueGunner": 4367675,
   "HeliPilot": 2112611,
   "IceMonkey": 774066,
   "Mermonkey": 3440552,
@@ -68,7 +68,7 @@
   "SpikeFactory": 3410043,
   "SuperMonkey": 1732827,
   "TackShooter": 4278306,
-  "WizardMonkey": 15108307
+  "WizardMonkey": 15121174
  },
  "unlocked_towers": {
   "Alchemist": true,
@@ -1104,6 +1104,7 @@
    "000": 3,
    "001": 2,
    "003": 1,
+   "010": 1,
    "012": 2,
    "013": 1,
    "020": 2,
@@ -1274,7 +1275,7 @@
   },
   "EngineerMonkey": {
    "000": 1,
-   "001": 2,
+   "001": 3,
    "003": 1,
    "004": 2,
    "011": 2,
@@ -1495,6 +1496,7 @@
    "102": 1,
    "103": 1,
    "110": 2,
+   "120": 1,
    "130": 2,
    "200": 1,
    "202": 1,
@@ -1658,7 +1660,8 @@
    "quantity": 21
   },
   "MoabMine": {
-   "quantity": 24
+   "quantity": 25,
+   "is_new": true
   },
   "MonkeyBoost": {
    "quantity": 45
@@ -2034,6 +2037,24 @@
   "AncientPortal": {
    "complete": true,
    "difficulty": {
+    "Easy": {
+     "single": {
+      "PrimaryOnly": {
+       "completed": true,
+       "completed_without_loading_save": true,
+       "best_round": 40,
+       "times_completed": 1
+      },
+      "Sandbox": {},
+      "Standard": {
+       "completed": true,
+       "completed_without_loading_save": true,
+       "best_round": 40,
+       "times_completed": 1
+      },
+      "SuperChimps": {}
+     }
+    },
     "Hard": {
      "single": {
       "AlternateBloonsRounds": {},
@@ -3984,12 +4005,26 @@
    "difficulty": {
     "Easy": {
      "single": {
+      "Deflation": {
+       "completed": true,
+       "completed_without_loading_save": true,
+       "best_round": 60,
+       "times_completed": 1
+      },
+      "PrimaryOnly": {
+       "completed": true,
+       "completed_without_loading_save": true,
+       "best_round": 40,
+       "times_completed": 1
+      },
+      "Sandbox": {},
       "Standard": {
        "completed": true,
        "completed_without_loading_save": true,
        "best_round": 40,
        "times_completed": 1
-      }
+      },
+      "SuperChimps": {}
      }
     },
     "Medium": {
@@ -5247,6 +5282,12 @@
    "difficulty": {
     "Easy": {
      "single": {
+      "Deflation": {
+       "completed": true,
+       "completed_without_loading_save": true,
+       "best_round": 60,
+       "times_completed": 1
+      },
       "PrimaryOnly": {
        "completed": true,
        "completed_without_loading_save": true,
@@ -6898,11 +6939,11 @@
  "raw": {
   "latestGameVersion": "58.2",
   "towerXP": {
-   "DartMonkey": 4306107,
+   "DartMonkey": 4444841,
    "BombShooter": 2052785,
    "NinjaMonkey": 3790643,
    "SuperMonkey": 1732827,
-   "WizardMonkey": 15108307,
+   "WizardMonkey": 15121174,
    "BananaFarm": 2850432,
    "MonkeyVillage": 4360290,
    "HeliPilot": 2112611,
@@ -6913,14 +6954,14 @@
    "MonkeyAce": 4146494,
    "BoomerangMonkey": 1077941,
    "SpikeFactory": 3410043,
-   "GlueGunner": 4348628,
+   "GlueGunner": 4367675,
    "TackShooter": 4278306,
    "MonkeyBuccaneer": 10477451,
    "MonkeySub": 5317718,
    "DartlingGunner": 798220,
    "BeastHandler": 1101308,
    "IceMonkey": 774066,
-   "SniperMonkey": 12963321,
+   "SniperMonkey": 12978360,
    "Mermonkey": 3440552,
    "Desperado": 1025460,
    "Skywarden": 25292
@@ -7595,7 +7636,7 @@
    "Silas": true,
    "Sheriff": true
   },
-  "gamesPlayed": 2328,
+  "gamesPlayed": 2333,
   "instaTowers": {
    "DartMonkey": {
     "102": 1,
@@ -7903,7 +7944,7 @@
     "401": 1,
     "022": 2,
     "000": 1,
-    "001": 2,
+    "001": 3,
     "042": 2,
     "004": 2,
     "040": 1,
@@ -7915,6 +7956,7 @@
     "102": 1,
     "103": 1,
     "110": 2,
+    "120": 1,
     "130": 2,
     "200": 1,
     "202": 1,
@@ -8005,7 +8047,8 @@
     "013": 1,
     "001": 2,
     "022": 1,
-    "003": 1
+    "003": 1,
+    "010": 1
    },
    "SuperMonkey": {
     "100": 1,
@@ -8153,8 +8196,8 @@
     "010": 1
    }
   },
-  "monkeyMoney": 4257,
-  "xp": 114656167,
+  "monkeyMoney": 4852,
+  "xp": 114827877,
   "rank": 149,
   "veteranXp": 0,
   "veteranRank": 0,
@@ -8306,8 +8349,8 @@
     "isNew": false
    },
    "MoabMine": {
-    "quantity": 24,
-    "isNew": false
+    "quantity": 25,
+    "isNew": true
    },
    "Thrive": {
     "quantity": 12,
@@ -8386,11 +8429,11 @@
    }
   },
   "highestSeenRound": 163,
-  "dailyRewardCount": 367,
-  "totalDailyChallengesCompleted": 186,
+  "dailyRewardCount": 369,
+  "totalDailyChallengesCompleted": 188,
   "consecutiveDailyChallengesCompleted": 0,
   "totalRacesEntered": 4,
-  "challengesPlayed": 221,
+  "challengesPlayed": 223,
   "challengesShared": 0,
   "totalCompletedOdysseys": 30,
   "unlockedBigBloons": true,
@@ -8444,7 +8487,7 @@
    "Skywarden": "Skywarden"
   },
   "collectionEventCratesOpened": 131,
-  "continuesUsed": 475,
+  "continuesUsed": 476,
   "trophyStoreItems": {
    "HeroesQuincyCyberQuincyPlacementFireworks": false,
    "HeroesAdoraPlacementSunbeam": false,
@@ -15198,6 +15241,35 @@
        }
       },
       "coop": {}
+     },
+     "Easy": {
+      "single": {
+       "Standard": {
+        "completed": true,
+        "completedWithoutLoadingSave": true,
+        "bestRound": 40,
+        "timesCompleted": 1
+       },
+       "Sandbox": {
+        "completed": false,
+        "completedWithoutLoadingSave": false,
+        "bestRound": 0,
+        "timesCompleted": 0
+       },
+       "PrimaryOnly": {
+        "completed": true,
+        "completedWithoutLoadingSave": true,
+        "bestRound": 40,
+        "timesCompleted": 1
+       },
+       "SuperChimps": {
+        "completed": false,
+        "completedWithoutLoadingSave": false,
+        "bestRound": 0,
+        "timesCompleted": 0
+       }
+      },
+      "coop": {}
      }
     }
    },
@@ -15428,6 +15500,30 @@
         "completed": true,
         "completedWithoutLoadingSave": true,
         "bestRound": 40,
+        "timesCompleted": 1
+       },
+       "Sandbox": {
+        "completed": false,
+        "completedWithoutLoadingSave": false,
+        "bestRound": 0,
+        "timesCompleted": 0
+       },
+       "PrimaryOnly": {
+        "completed": true,
+        "completedWithoutLoadingSave": true,
+        "bestRound": 40,
+        "timesCompleted": 1
+       },
+       "SuperChimps": {
+        "completed": false,
+        "completedWithoutLoadingSave": false,
+        "bestRound": 0,
+        "timesCompleted": 0
+       },
+       "Deflation": {
+        "completed": true,
+        "completedWithoutLoadingSave": true,
+        "bestRound": 60,
         "timesCompleted": 1
        }
       },
@@ -15793,6 +15889,12 @@
         "completedWithoutLoadingSave": false,
         "bestRound": 0,
         "timesCompleted": 0
+       },
+       "Deflation": {
+        "completed": true,
+        "completedWithoutLoadingSave": true,
+        "bestRound": 60,
+        "timesCompleted": 1
        }
       },
       "coop": {}

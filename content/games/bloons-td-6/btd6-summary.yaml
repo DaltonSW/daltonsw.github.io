@@ -1,12 +1,12 @@
 user_id: UULVSLFDA
-fetched: "2026-12-09"
-xp: 114656167
+fetched: "2026-12-13"
+xp: 114827877
 rank: 149
 trophies: 150
 lifetime_trophies: 1535
 knowledge_points: 1
 highest_seen_round: 163
-games_played: 2328
+games_played: 2333
 total_odysseys: 30
 achievements_count: 103
 primary_hero: ObynGreenfoot
@@ -27,7 +27,7 @@ towers:
       xp: 1077941
       unlocked: true
     - name: DartMonkey
-      xp: 4306107
+      xp: 4444841
       unlocked: true
     - name: DartlingGunner
       xp: 798220
@@ -42,7 +42,7 @@ towers:
       xp: 2313569
       unlocked: true
     - name: GlueGunner
-      xp: 4348628
+      xp: 4367675
       unlocked: true
     - name: HeliPilot
       xp: 2112611
@@ -87,7 +87,7 @@ towers:
       xp: 4278306
       unlocked: true
     - name: WizardMonkey
-      xp: 15108307
+      xp: 15121174
       unlocked: true
 heroes:
     - name: AdmiralBrickell
@@ -343,6 +343,24 @@ maps:
     - name: AncientPortal
       complete: true
       modes:
+        - difficulty: Easy
+          mode: PrimaryOnly
+          completed: true
+          completed_without_loading_save: true
+          best_round: 40
+          times_completed: 1
+        - difficulty: Easy
+          mode: Sandbox
+          completed: false
+        - difficulty: Easy
+          mode: Standard
+          completed: true
+          completed_without_loading_save: true
+          best_round: 40
+          times_completed: 1
+        - difficulty: Easy
+          mode: SuperChimps
+          completed: false
         - difficulty: Hard
           mode: AlternateBloonsRounds
           completed: false
@@ -2203,11 +2221,29 @@ maps:
       complete: true
       modes:
         - difficulty: Easy
+          mode: Deflation
+          completed: true
+          completed_without_loading_save: true
+          best_round: 60
+          times_completed: 1
+        - difficulty: Easy
+          mode: PrimaryOnly
+          completed: true
+          completed_without_loading_save: true
+          best_round: 40
+          times_completed: 1
+        - difficulty: Easy
+          mode: Sandbox
+          completed: false
+        - difficulty: Easy
           mode: Standard
           completed: true
           completed_without_loading_save: true
           best_round: 40
           times_completed: 1
+        - difficulty: Easy
+          mode: SuperChimps
+          completed: false
         - difficulty: Medium
           mode: Standard
           completed: true
@@ -3419,6 +3455,12 @@ maps:
     - name: ScrapyardDerby
       complete: true
       modes:
+        - difficulty: Easy
+          mode: Deflation
+          completed: true
+          completed_without_loading_save: true
+          best_round: 60
+          times_completed: 1
         - difficulty: Easy
           mode: PrimaryOnly
           completed: true
@@ -5057,13 +5099,15 @@ insta_monkeys:
         - tier: "420"
           quantity: 2
     - tower: BananaFarm
-      total: 27
+      total: 28
       tiers:
         - tier: "000"
           quantity: 3
         - tier: "001"
           quantity: 2
         - tier: "003"
+          quantity: 1
+        - tier: "010"
           quantity: 1
         - tier: "012"
           quantity: 2
@@ -5389,12 +5433,12 @@ insta_monkeys:
         - tier: "320"
           quantity: 1
     - tower: EngineerMonkey
-      total: 29
+      total: 30
       tiers:
         - tier: "000"
           quantity: 1
         - tier: "001"
-          quantity: 2
+          quantity: 3
         - tier: "003"
           quantity: 1
         - tier: "004"
@@ -5795,7 +5839,7 @@ insta_monkeys:
         - tier: "320"
           quantity: 1
     - tower: NinjaMonkey
-      total: 26
+      total: 27
       tiers:
         - tier: "000"
           quantity: 2
@@ -5823,6 +5867,8 @@ insta_monkeys:
           quantity: 1
         - tier: "110"
           quantity: 2
+        - tier: "120"
+          quantity: 1
         - tier: "130"
           quantity: 2
         - tier: "200"
@@ -6091,4 +6137,4 @@ insta_monkeys:
           quantity: 2
         - tier: "402"
           quantity: 1
-insta_monkeys_total: 715
+insta_monkeys_total: 718

@@ -1,17 +1,17 @@
 providers:
     - provider: steam
       platform: PC
-      fetched: "2026-11-25"
+      fetched: "2026-12-13"
       stats:
         - key: ALL_TOOLS_STAT
           name: Arsenal
-          value: 51
+          value: 56
         - key: ALL_SILK_SKILLS_STAT
           name: Woven
           value: 6
         - key: ALL_CRESTS_STAT
           name: Consumed
-          value: 7
+          value: 8
         - key: FIRST_MASK_STAT
           name: Protected
           value: 4
@@ -29,7 +29,7 @@ providers:
           value: 3
         - key: ALL_MAPS_STAT
           name: Cartographer
-          value: 28
+          value: 33
         - key: BELLWAYS_FULL_STAT
           name: Connected
           value: 10
